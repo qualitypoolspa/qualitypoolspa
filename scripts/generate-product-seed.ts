@@ -232,8 +232,9 @@ where brand = ${`'${list[0]?.brand ?? ""}'`} and category = ${`'${list[0]?.categ
 --
 -- 1. Adds four pool covers: Le Banc and Coverly Battery (slatted covers), Roussillon
 --    (submerged cover) and the Tramontane+ bar cover. Skipped if already in the table.
--- 2. "Hot tub" -> "spa" in the Aquavia product names and English texts. Only where the
---    name or text is still the original, so anything rewritten in /admin stays as it is.
+-- 2. "Hot tub" / "jacuzzi" -> "spa" in the Aquavia product names and English texts (only
+--    where the name or text is still the original, so anything rewritten in /admin stays
+--    as it is), and "jacuzzi" -> "spa" in all Spanish product texts.
 -- 3. Mosaic Line (Tiled 190/220/280/300): Aquavia's own photos instead of the red and
 --    blue mosaic ones, where the product still has its one original photo.
 -- 4. Bubble cover: a photo (where it has none) and three made-to-measure spec rows
@@ -259,6 +260,19 @@ ${wording
   .map((w) => `update public.products set ${w.col} = ${lit(w.to)}\n  where category = 'spas' and slug = ${lit(w.slug)} and ${w.col} = ${lit(w.from)};`)
   .join("\n")}
 
+-- 2b ------------------------------------------------------------------------
+-- Spanish: "jacuzzi" -> "spa" ("un jacuzzi" -> "un spa", "los jacuzzis" -> "los spas"),
+-- in every product's Spanish texts and spec rows, edited ones included (the client's wish).
+update public.products set
+  tagline_es = regexp_replace(regexp_replace(tagline_es, '\\mJacuzzi', 'Spa', 'g'), '\\mjacuzzi', 'spa', 'g'),
+  description_es = regexp_replace(regexp_replace(description_es, '\\mJacuzzi', 'Spa', 'g'), '\\mjacuzzi', 'spa', 'g'),
+  specs = regexp_replace(regexp_replace(specs::text, '\\mJacuzzi', 'Spa', 'g'), '\\mjacuzzi', 'spa', 'g')::jsonb
+  where tagline_es ~* 'jacuzzi' or description_es ~* 'jacuzzi' or specs::text ~* 'jacuzzi';
+-- English spec rows ("hot tub waterfalls" -> "spa waterfalls"); no other language uses the words.
+update public.products set
+  specs = regexp_replace(regexp_replace(specs::text, '\\mHot[ -][Tt]ub', 'Spa', 'g'), '\\mhot[ -]tub', 'spa', 'g')::jsonb
+  where category = 'spas' and specs::text ~* 'hot[ -]tub';
+
 -- 3 -------------------------------------------------------------------------
 ${tiled
   .map(
@@ -277,7 +291,8 @@ update public.products set specs = specs || ${quote(extraSpecs)}::jsonb
 
 select
   (select count(*) from public.products where category = 'pool-covers') as pool_covers,
-  (select count(*) from public.products where category = 'spas' and name ~* 'hot ?tub') as names_still_hot_tub;
+  (select count(*) from public.products where category = 'spas' and name ~* 'hot ?tub') as names_still_hot_tub,
+  (select count(*) from public.products where description_es ~* 'jacuzzi' or tagline_es ~* 'jacuzzi') as spanish_still_jacuzzi;
 `;
   writeFileSync(new URL(`../supabase/migrations/${file}`, import.meta.url), sql);
   written.push(`${file} (${coverRows.length} covers, ${wording.length} wording updates)`);

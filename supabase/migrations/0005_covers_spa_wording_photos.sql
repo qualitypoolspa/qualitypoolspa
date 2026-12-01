@@ -3,8 +3,9 @@
 --
 -- 1. Adds four pool covers: Le Banc and Coverly Battery (slatted covers), Roussillon
 --    (submerged cover) and the Tramontane+ bar cover. Skipped if already in the table.
--- 2. "Hot tub" -> "spa" in the Aquavia product names and English texts. Only where the
---    name or text is still the original, so anything rewritten in /admin stays as it is.
+-- 2. "Hot tub" / "jacuzzi" -> "spa" in the Aquavia product names and English texts (only
+--    where the name or text is still the original, so anything rewritten in /admin stays
+--    as it is), and "jacuzzi" -> "spa" in all Spanish product texts.
 -- 3. Mosaic Line (Tiled 190/220/280/300): Aquavia's own photos instead of the red and
 --    blue mosaic ones, where the product still has its one original photo.
 -- 4. Bubble cover: a photo (where it has none) and three made-to-measure spec rows
@@ -1112,8 +1113,16 @@ update public.products set description = 'The Spa Touch is an ideal spa for coup
   where category = 'spas' and slug = 'spa-touch-pro' and description = 'The Spa Touch is an ideal hot tub for couples, suitable for indoor and outdoor use, with capacity for 4 people. Discover it now!';
 update public.products set name = 'Feel Spa'
   where category = 'spas' and slug = 'spa-feel' and name = 'Feel Hot Tub';
+update public.products set tagline = 'The Spa Feel is a high-performance family spa with capacity for 5 people.'
+  where category = 'spas' and slug = 'spa-feel' and tagline = 'The Spa Feel is a high-performance family jacuzzi with capacity for 5 people.';
+update public.products set description = 'The Spa Feel is a high-performance family spa with capacity for 5 people. Unbeatable value for money. Discover it!'
+  where category = 'spas' and slug = 'spa-feel' and description = 'The Spa Feel is a high-performance family jacuzzi with capacity for 5 people. Unbeatable value for money. Discover it!';
 update public.products set name = 'Essence Spa'
   where category = 'spas' and slug = 'spa-essence' and name = 'Essence Hot Tub';
+update public.products set tagline = 'The Essence Spa is an indoor and outdoor spa, suitable for built-in installation and with capacity for 5 people.'
+  where category = 'spas' and slug = 'spa-essence' and tagline = 'The Essence Spa is an indoor and outdoor jacuzzi, suitable for built-in installation and with capacity for 5 people.';
+update public.products set description = 'The Essence Spa is an indoor and outdoor spa, suitable for built-in installation and with capacity for 5 people. Up to 15 years warranty.'
+  where category = 'spas' and slug = 'spa-essence' and description = 'The Essence Spa is an indoor and outdoor jacuzzi, suitable for built-in installation and with capacity for 5 people. Up to 15 years warranty.';
 update public.products set name = 'Touch 5 Pro Spa'
   where category = 'spas' and slug = 'spa-touch-5-pro' and name = 'Touch 5 Pro Hot Tub';
 update public.products set tagline = 'The Touch 5 is a multi-functional 5-person spa , ideal for families looking for a spa with excellent massage features.'
@@ -1186,10 +1195,22 @@ update public.products set name = 'Velvet Aurora Spa'
   where category = 'spas' and slug = 'velvet-aurora-spa-5-seats-hydrotherapy-efficiency' and name = 'Velvet Aurora Hot Tub';
 update public.products set name = 'Soft Aurora Spa'
   where category = 'spas' and slug = 'soft-aurora-jacuzzi-6-seats-hydromassage-luxury' and name = 'Soft Aurora Hot Tub';
+update public.products set tagline = 'Transform your garden with the Soft Spa by Aquavia Spa.'
+  where category = 'spas' and slug = 'soft-aurora-jacuzzi-6-seats-hydromassage-luxury' and tagline = 'Transform your garden with the Soft Jacuzzi by Aquavia Spa.';
+update public.products set description = 'Transform your garden with the Soft Spa by Aquavia Spa. 6 seats, 60 jets, chromotherapy, bluetooth audio, and exceptional performance.'
+  where category = 'spas' and slug = 'soft-aurora-jacuzzi-6-seats-hydromassage-luxury' and description = 'Transform your garden with the Soft Jacuzzi by Aquavia Spa. 6 seats, 60 jets, chromotherapy, bluetooth audio, and exceptional performance.';
 update public.products set name = 'Essence Aurora Spa'
   where category = 'spas' and slug = 'essence-outdoor-jacuzzi-5-seats-hydromassage' and name = 'Essence Aurora Hot Tub';
+update public.products set tagline = 'Transform your home with the Essence Outdoor Spa by Aquavia.'
+  where category = 'spas' and slug = 'essence-outdoor-jacuzzi-5-seats-hydromassage' and tagline = 'Transform your home with the Essence Outdoor Jacuzzi by Aquavia.';
+update public.products set description = 'Transform your home with the Essence Outdoor Spa by Aquavia. 5 seats, 65 jets, chromotherapy, and optional audio for ultimate comfort and style.'
+  where category = 'spas' and slug = 'essence-outdoor-jacuzzi-5-seats-hydromassage' and description = 'Transform your home with the Essence Outdoor Jacuzzi by Aquavia. 5 seats, 65 jets, chromotherapy, and optional audio for ultimate comfort and style.';
 update public.products set name = 'Lineon Spa'
   where category = 'spas' and slug = 'lineon' and name = 'Lineon Hot Tub';
+update public.products set tagline = 'Extend the lifespan of your spa and ensure optimal maintenance during periods of inactivity.'
+  where category = 'spas' and slug = 'protective-cover-for-spa' and tagline = 'Extend the lifespan of your jacuzzi and ensure optimal maintenance during periods of inactivity.';
+update public.products set description = 'Extend the lifespan of your spa and ensure optimal maintenance during periods of inactivity. Custom protective cover for Aquavia spas.'
+  where category = 'spas' and slug = 'protective-cover-for-spa' and description = 'Extend the lifespan of your jacuzzi and ensure optimal maintenance during periods of inactivity. Custom protective cover for Aquavia spas.';
 update public.products set name = 'InnoVibe 10 Spa'
   where category = 'spas' and slug = 'innovibe-10' and name = 'InnoVibe 10 Hot Tub';
 update public.products set name = 'InnoVibe 8 Spa'
@@ -1198,6 +1219,10 @@ update public.products set name = 'InnoVibe 6 Spa'
   where category = 'spas' and slug = 'innovibe-6' and name = 'InnoVibe 6 Hot Tub';
 update public.products set name = 'Orbion Spa'
   where category = 'spas' and slug = 'orbion-spa' and name = 'Orbion Hot Tub';
+update public.products set tagline = 'The Orbion Spa is a circular, stainless steel Spa for 6 people.'
+  where category = 'spas' and slug = 'orbion-spa' and tagline = 'The Orbion Spa is a circular, stainless steel Jacuzzi for 6 people.';
+update public.products set description = 'The Orbion Spa is a circular, stainless steel Spa for 6 people. Designed for both indoor and outdoor use.'
+  where category = 'spas' and slug = 'orbion-spa' and description = 'The Orbion Spa is a circular, stainless steel Jacuzzi for 6 people. Designed for both indoor and outdoor use.';
 update public.products set name = 'Touch 5 Spa'
   where category = 'spas' and slug = 'spa-touch-5' and name = 'Touch 5 Hot Tub';
 update public.products set tagline = 'The Touch 5 is a versatile spa suitable for 5 people aimed at a family audience looking to purchase a spa with excellent massage features.'
@@ -1216,8 +1241,16 @@ update public.products set description = 'The Aqua 8 Spa is the most powerful 5-
   where category = 'spas' and slug = 'spa-aqua-8' and description = 'The Aqua 8 Spa is the most powerful 5-person built-in hot tub for residential use. Up to 15 years warranty.';
 update public.products set name = 'Soft Spa'
   where category = 'spas' and slug = 'spa-soft' and name = 'Soft Hot Tub';
+update public.products set tagline = 'The Spa Soft is an indoor and outdoor spa, suitable for built-in installation and with capacity for 6 people.'
+  where category = 'spas' and slug = 'spa-soft' and tagline = 'The Spa Soft is an indoor and outdoor jacuzzi, suitable for built-in installation and with capacity for 6 people.';
+update public.products set description = 'The Spa Soft is an indoor and outdoor spa, suitable for built-in installation and with capacity for 6 people. Up to 15 years warranty.'
+  where category = 'spas' and slug = 'spa-soft' and description = 'The Spa Soft is an indoor and outdoor jacuzzi, suitable for built-in installation and with capacity for 6 people. Up to 15 years warranty.';
 update public.products set name = 'Pulse Spa'
   where category = 'spas' and slug = 'spa-pulse' and name = 'Pulse Hot Tub';
+update public.products set tagline = 'The Spa Pulse is an indoor and outdoor spa for 6 people.'
+  where category = 'spas' and slug = 'spa-pulse' and tagline = 'The Spa Pulse is an indoor and outdoor jacuzzi for 6 people.';
+update public.products set description = 'The Spa Pulse is an indoor and outdoor spa for 6 people. It stands out for its spaciousness and efficiency. Up to 15 years warranty.'
+  where category = 'spas' and slug = 'spa-pulse' and description = 'The Spa Pulse is an indoor and outdoor jacuzzi for 6 people. It stands out for its spaciousness and efficiency. Up to 15 years warranty.';
 update public.products set name = 'Suite Spa'
   where category = 'spas' and slug = 'spa-suite' and name = 'Suite Hot Tub';
 update public.products set tagline = 'The Suite Spa is a 4-seater indoor and outdoor spa, ideal for home or hotel suites.'
@@ -1226,6 +1259,10 @@ update public.products set description = 'The Suite Spa is a 4-seater indoor and
   where category = 'spas' and slug = 'spa-suite' and description = 'The Suite Spa is a 4-seater indoor and outdoor hot tub, ideal for home or hotel suites. Up to 15 years warranty.';
 update public.products set name = 'Home Spa'
   where category = 'spas' and slug = 'spa-home' and name = 'Home Hot Tub';
+update public.products set tagline = 'The Home Spa is a spa designed for couples, ideal for hotel suites or for a private home.'
+  where category = 'spas' and slug = 'spa-home' and tagline = 'The Home Spa is a jacuzzi designed for couples, ideal for hotel suites or for a private home.';
+update public.products set description = 'The Home Spa is a spa designed for couples, ideal for hotel suites or for a private home. Spa for 4 people with a 15-year guarantee.'
+  where category = 'spas' and slug = 'spa-home' and description = 'The Home Spa is a jacuzzi designed for couples, ideal for hotel suites or for a private home. Jacuzzi for 4 people with a 15-year guarantee.';
 update public.products set name = 'Capri Spa'
   where category = 'spas' and slug = 'capri-spa' and name = 'Capri Hot Tub';
 update public.products set tagline = 'The Capri Spa is a circular, overflowing spa for 5 people and for commercial, indoor and outdoor use.'
@@ -1240,6 +1277,10 @@ update public.products set description = 'The Bali Spa is a round 9-person spa, 
   where category = 'spas' and slug = 'spa-bali' and description = 'The Bali Spa is a round 9-person hot tub, suitable for commercial use and easy to install. Up to 15 years warranty,';
 update public.products set name = 'Oasis 40 Spa'
   where category = 'spas' and slug = 'spa-oasis-40' and name = 'Oasis 40 Hot Tub';
+update public.products set tagline = 'The Spa Oasis 40 is a round indoor/outdoor spa for 6 people with glass mosaic tiles.'
+  where category = 'spas' and slug = 'spa-oasis-40' and tagline = 'The Spa Oasis 40 is a round indoor/outdoor jacuzzi for 6 people with glass mosaic tiles.';
+update public.products set description = 'The Spa Oasis 40 is a round indoor/outdoor spa for 6 people with glass mosaic tiles. Up to 15 years warranty.'
+  where category = 'spas' and slug = 'spa-oasis-40' and description = 'The Spa Oasis 40 is a round indoor/outdoor jacuzzi for 6 people with glass mosaic tiles. Up to 15 years warranty.';
 update public.products set name = 'Martinique Spa'
   where category = 'spas' and slug = 'spa-martinique' and name = 'Martinique Hot Tub';
 update public.products set tagline = 'The Martinique Spa is a circular spa for professional use, for 6 people, easy to install and with a 15-year warranty.'
@@ -1248,8 +1289,16 @@ update public.products set description = 'The Martinique Spa is a circular spa f
   where category = 'spas' and slug = 'spa-martinique' and description = 'The Martinique Spa is a circular hot tub for professional use, for 6 people, easy to install and with a 15-year warranty. Discover it!';
 update public.products set name = 'Hydra Spa'
   where category = 'spas' and slug = 'hydra-spa' and name = 'Hydra Hot Tub';
+update public.products set tagline = 'The Hydra Spa is a 10-person spa, ideal for wellness and sports spaces, suitable for indoor and outdoor use.'
+  where category = 'spas' and slug = 'hydra-spa' and tagline = 'The Hydra Spa is a 10-person jacuzzi, ideal for wellness and sports spaces, suitable for indoor and outdoor use.';
+update public.products set description = 'The Hydra Spa is a 10-person spa, ideal for wellness and sports spaces, suitable for indoor and outdoor use. 15-year warranty!'
+  where category = 'spas' and slug = 'hydra-spa' and description = 'The Hydra Spa is a 10-person jacuzzi, ideal for wellness and sports spaces, suitable for indoor and outdoor use. 15-year warranty!';
 update public.products set name = 'Elegant Spa'
   where category = 'spas' and slug = 'spa-elegant' and name = 'Elegant Hot Tub';
+update public.products set tagline = 'The Elegant Spa is a 4-person, indoor/outdoor stainless steel overflow spa.'
+  where category = 'spas' and slug = 'spa-elegant' and tagline = 'The Elegant Spa is a 4-person, indoor/outdoor stainless steel overflow jacuzzi.';
+update public.products set description = 'The Elegant Spa is a 4-person, indoor/outdoor stainless steel overflow spa. Up to 15 years warranty.'
+  where category = 'spas' and slug = 'spa-elegant' and description = 'The Elegant Spa is a 4-person, indoor/outdoor stainless steel overflow jacuzzi. Up to 15 years warranty.';
 update public.products set name = 'Mallorca Spa'
   where category = 'spas' and slug = 'spa-mallorca' and name = 'Mallorca Hot Tub';
 update public.products set tagline = 'The Mallorca Spa is the built-in 6-person spa for residential use with the highest performance.'
@@ -1258,12 +1307,28 @@ update public.products set description = 'The Mallorca Spa is the built-in 6-per
   where category = 'spas' and slug = 'spa-mallorca' and description = 'The Mallorca Spa is the built-in 6-person hot tub for residential use with the highest performance. Up to 15 years warranty.';
 update public.products set name = 'Round 2 Spa'
   where category = 'spas' and slug = 'spa-round-2' and name = 'Round 2 Hot Tub';
+update public.products set tagline = 'The Spa Round 2 is a built-in or semi-built-in spa for 5 people and for private or residential use.'
+  where category = 'spas' and slug = 'spa-round-2' and tagline = 'The Spa Round 2 is a built-in or semi-built-in jacuzzi for 5 people and for private or residential use.';
+update public.products set description = 'The Spa Round 2 is a built-in or semi-built-in spa for 5 people and for private or residential use. Ideal for small spaces.'
+  where category = 'spas' and slug = 'spa-round-2' and description = 'The Spa Round 2 is a built-in or semi-built-in jacuzzi for 5 people and for private or residential use. Ideal for small spaces.';
 update public.products set name = 'Touch Spa'
   where category = 'spas' and slug = 'spa-touch' and name = 'Touch Hot Tub';
+update public.products set tagline = 'The Spa Touch is a small spa, ideal for couples, for indoor and outdoor use and with capacity for 4 people.'
+  where category = 'spas' and slug = 'spa-touch' and tagline = 'The Spa Touch is a small jacuzzi, ideal for couples, for indoor and outdoor use and with capacity for 4 people.';
+update public.products set description = 'The Spa Touch is a small spa, ideal for couples, for indoor and outdoor use and with capacity for 4 people.'
+  where category = 'spas' and slug = 'spa-touch' and description = 'The Spa Touch is a small jacuzzi, ideal for couples, for indoor and outdoor use and with capacity for 4 people.';
 update public.products set name = 'Sundown Spa'
   where category = 'spas' and slug = 'spa-sundown' and name = 'Sundown Hot Tub';
+update public.products set tagline = 'The Spa Sundown is a circular, built-in spa, for indoor and outdoor use and with capacity for 5 people.'
+  where category = 'spas' and slug = 'spa-sundown' and tagline = 'The Spa Sundown is a circular, built-in jacuzzi, for indoor and outdoor use and with capacity for 5 people.';
+update public.products set description = 'The Spa Sundown is a circular, built-in spa, for indoor and outdoor use and with capacity for 5 people.'
+  where category = 'spas' and slug = 'spa-sundown' and description = 'The Spa Sundown is a circular, built-in jacuzzi, for indoor and outdoor use and with capacity for 5 people.';
 update public.products set name = 'Aqualife 5 Spa'
   where category = 'spas' and slug = 'spa-aqualife-5' and name = 'Aqualife 5 Hot Tub';
+update public.products set tagline = 'The Aqualife 5 Spa is an easily accessible spa ideal for the home, indoors and outdoors, built-in and for up to 5 people.'
+  where category = 'spas' and slug = 'spa-aqualife-5' and tagline = 'The Aqualife 5 Spa is an easily accessible jacuzzi ideal for the home, indoors and outdoors, built-in and for up to 5 people.';
+update public.products set description = 'The Aqualife 5 Spa is an easily accessible spa ideal for the home, indoors and outdoors, built-in and for up to 5 people.'
+  where category = 'spas' and slug = 'spa-aqualife-5' and description = 'The Aqualife 5 Spa is an easily accessible jacuzzi ideal for the home, indoors and outdoors, built-in and for up to 5 people.';
 update public.products set name = 'Velvet Spa'
   where category = 'spas' and slug = 'spa-velvet' and name = 'Velvet Hot Tub';
 update public.products set tagline = 'The Spa Velvet is a 5-seater spa for indoor and outdoor use, ideal for tall and large users.'
@@ -1278,6 +1343,10 @@ update public.products set description = 'The Spa Quantum is a spa for home use,
   where category = 'spas' and slug = 'spa-quantum' and description = 'The Spa Quantum is a hot tub for home use, with capacity for 4 people and a minimalist design. Up to 15 years warranty.';
 update public.products set name = 'Cube Spa'
   where category = 'spas' and slug = 'spa-cube' and name = 'Cube Hot Tub';
+update public.products set tagline = 'Spa Cube is an indoor and outdoor spa with capacity for 4 people and a minimalist design.'
+  where category = 'spas' and slug = 'spa-cube' and tagline = 'Spa Cube is an indoor and outdoor jacuzzi with capacity for 4 people and a minimalist design.';
+update public.products set description = 'Spa Cube is an indoor and outdoor spa with capacity for 4 people and a minimalist design. Up to 15 years warranty.'
+  where category = 'spas' and slug = 'spa-cube' and description = 'Spa Cube is an indoor and outdoor jacuzzi with capacity for 4 people and a minimalist design. Up to 15 years warranty.';
 update public.products set tagline = 'Automate the cleaning of your spa with Aquavia pool cleaning robots, the most convenient solution to always have the water ready.'
   where category = 'spas' and slug = 'robot-pool-cleaner' and tagline = 'Automate the cleaning of your hot tub with Aquavia pool cleaning robots, the most convenient solution to always have the water ready.';
 update public.products set description = 'Automate the cleaning of your spa with Aquavia pool cleaning robots, the most convenient solution to always have the water ready.'
@@ -1342,6 +1411,19 @@ update public.products set tagline = 'Transform your spa into an oasis of relaxa
   where category = 'spas' and slug = 'venice-pergola' and tagline = 'Transform your hot tub into an oasis of relaxation with the Aquavia Venice Pergola.';
 update public.products set description = 'Transform your spa into an oasis of relaxation with the Aquavia Venice Pergola. Elegant design and sun protection to make the most of your spa'
   where category = 'spas' and slug = 'venice-pergola' and description = 'Transform your hot tub into an oasis of relaxation with the Aquavia Venice Pergola. Elegant design and sun protection to make the most of your hot tub';
+
+-- 2b ------------------------------------------------------------------------
+-- Spanish: "jacuzzi" -> "spa" ("un jacuzzi" -> "un spa", "los jacuzzis" -> "los spas"),
+-- in every product's Spanish texts and spec rows, edited ones included (the client's wish).
+update public.products set
+  tagline_es = regexp_replace(regexp_replace(tagline_es, '\mJacuzzi', 'Spa', 'g'), '\mjacuzzi', 'spa', 'g'),
+  description_es = regexp_replace(regexp_replace(description_es, '\mJacuzzi', 'Spa', 'g'), '\mjacuzzi', 'spa', 'g'),
+  specs = regexp_replace(regexp_replace(specs::text, '\mJacuzzi', 'Spa', 'g'), '\mjacuzzi', 'spa', 'g')::jsonb
+  where tagline_es ~* 'jacuzzi' or description_es ~* 'jacuzzi' or specs::text ~* 'jacuzzi';
+-- English spec rows ("hot tub waterfalls" -> "spa waterfalls"); no other language uses the words.
+update public.products set
+  specs = regexp_replace(regexp_replace(specs::text, '\mHot[ -][Tt]ub', 'Spa', 'g'), '\mhot[ -]tub', 'spa', 'g')::jsonb
+  where category = 'spas' and specs::text ~* 'hot[ -]tub';
 
 -- 3 -------------------------------------------------------------------------
 update public.products set images = $data$[
@@ -1531,4 +1613,5 @@ update public.products set specs = specs || $data$[
 
 select
   (select count(*) from public.products where category = 'pool-covers') as pool_covers,
-  (select count(*) from public.products where category = 'spas' and name ~* 'hot ?tub') as names_still_hot_tub;
+  (select count(*) from public.products where category = 'spas' and name ~* 'hot ?tub') as names_still_hot_tub,
+  (select count(*) from public.products where description_es ~* 'jacuzzi' or tagline_es ~* 'jacuzzi') as spanish_still_jacuzzi;

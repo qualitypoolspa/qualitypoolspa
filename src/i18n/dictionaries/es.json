@@ -84,7 +84,7 @@
     },
     "spas": {
       "name": "Spas",
-      "blurb": "Jacuzzis y spas de nado para relajarse, entrenar y disfrutar en familia."
+      "blurb": "Spas y spas de nado para relajarse, entrenar y disfrutar en familia."
     },
     "saunas-hammam": {
       "name": "Saunas",
@@ -319,8 +319,8 @@
         "intro": "Un spa es para relajarse, recuperarse y pasar tiempo juntos. La elección adecuada depende del espacio, el uso y el entorno.",
         "sections": [
           {
-            "h": "Jacuzzi o spa de nado",
-            "p": "Un jacuzzi es para relajarse y compartir. Un spa de nado añade una corriente contra la que nadar y sirve tanto para entrenar como para el ocio, pero necesita más espacio."
+            "h": "Spa clásico o spa de nado",
+            "p": "Un spa clásico es para relajarse y compartir. Un spa de nado añade una corriente contra la que nadar y sirve tanto para entrenar como para el ocio, pero necesita más espacio."
           },
           {
             "h": "Tamaño y plazas",

@@ -74,7 +74,7 @@ const withSpaWording = (p: Product): Product => {
     ...p,
     tagline: en(p.tagline),
     description: en(p.description),
-    specs: p.specs?.map((s) => ({ ...s, value: en(s.value) })),
+    specs: p.specs?.map((s) => ({ ...s, group: s.group && en(s.group), label: en(s.label), value: en(s.value) })),
   };
 };
 

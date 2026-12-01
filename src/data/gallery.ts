@@ -16,7 +16,7 @@ export type GalleryItem = {
 // To add a project: drop the photo in /public/gallery and add an entry here.
 // TODO(client): replace the sample entries with real installation photos.
 export const gallery: GalleryItem[] = [
-  { id: "g1", category: "spas", title: { en: "Hot tub on a terrace", es: "Jacuzzi en una terraza", sv: "Bubbelpool på en terrass", de: "Whirlpool auf einer Terrasse", fr: "Jacuzzi sur une terrasse", ru: "Джакузи на террасе" }, location: "Marbella", sample: true },
+  { id: "g1", category: "spas", title: { en: "Spa on a terrace", es: "Spa en una terraza", sv: "Bubbelpool på en terrass", de: "Whirlpool auf einer Terrasse", fr: "Jacuzzi sur une terrasse", ru: "Джакузи на террасе" }, location: "Marbella", sample: true },
   { id: "g2", category: "saunas-hammam", title: { en: "Garden barrel sauna", es: "Sauna barril en el jardín", sv: "Tunnbastu i trädgården", de: "Fasssauna im Garten", fr: "Sauna tonneau au jardin", ru: "Сауна-бочка в саду" }, location: "Mallorca", sample: true },
   { id: "g3", category: "pool-covers", title: { en: "Automatic pool cover", es: "Cubierta automática de piscina", sv: "Automatiskt poolskydd", de: "Automatische Poolabdeckung", fr: "Couverture de piscine automatique", ru: "Автоматическое покрытие бассейна" }, location: "Costa del Sol", sample: true },
   { id: "g4", category: "fibreglass-pools", title: { en: "Fibreglass pool installation", es: "Instalación de piscina de fibra de vidrio", sv: "Installation av glasfiberpool", de: "Installation eines GFK-Pools", fr: "Installation d’une piscine coque", ru: "Установка композитного бассейна" }, location: "Marbella", sample: true },
