@@ -84,11 +84,11 @@
     },
     "spas": {
       "name": "Spas",
-      "blurb": "Jacuzzis y spas de nado para relajarse, entrenar y disfrutar en familia."
+      "blurb": "Spas y spas de nado para relajarse, entrenar y disfrutar en familia."
     },
     "saunas-hammam": {
       "name": "Saunas",
-      "blurb": "Saunas de interior para el bienestar diario en casa."
+      "blurb": "Saunas de interior y de exterior para el bienestar diario en casa."
     },
     "ep-pools": {
       "name": "Piscinas EP",
@@ -136,11 +136,13 @@
     "infinity-line": "Infinity Line",
     "steel-line": "Steel Line",
     "mosaic-line": "Mosaic Line",
-    "hot-tubs": "Más jacuzzis",
+    "hot-tubs": "Más spas",
     "professional-spas": "Spas profesionales",
     "accessories": "Accesorios para spa",
     "slatted-covers": "Cubiertas de lamas",
+    "submerged-covers": "Cubiertas sumergidas",
     "solar-covers": "Mantas de burbujas",
+    "bar-covers": "Cubiertas de barras",
     "inverter-heat-pumps": "Bombas de calor inverter",
     "on-off-heat-pumps": "Bombas de calor clásicas",
     "large-pool-heat-pumps": "Para piscinas grandes",
@@ -317,8 +319,8 @@
         "intro": "Un spa es para relajarse, recuperarse y pasar tiempo juntos. La elección adecuada depende del espacio, el uso y el entorno.",
         "sections": [
           {
-            "h": "Jacuzzi o spa de nado",
-            "p": "Un jacuzzi es para relajarse y compartir. Un spa de nado añade una corriente contra la que nadar y sirve tanto para entrenar como para el ocio, pero necesita más espacio."
+            "h": "Spa clásico o spa de nado",
+            "p": "Un spa clásico es para relajarse y compartir. Un spa de nado añade una corriente contra la que nadar y sirve tanto para entrenar como para el ocio, pero necesita más espacio."
           },
           {
             "h": "Tamaño y plazas",
@@ -416,6 +418,41 @@
     "subject": "Solicitud de Thermopool",
     "greeting": "Hola, me gustaría recibir una oferta para una Thermopool con estas opciones:",
     "drawing": "Vista superior (no a escala)"
+  },
+  "saunaOptions": {
+    "title": "¿Interior o exterior?",
+    "indoor": "Saunas de interior",
+    "indoorText": "Cabinas de sauna para una habitación de tu casa, un sótano o una zona de spa, desde cabinas individuales hasta saunas familiares con frontal de cristal.",
+    "indoorCta": "Ver los {n} modelos",
+    "outdoor": "Saunas de exterior",
+    "outdoorText": "Una sauna independiente en el jardín o junto a la piscina: saunas barril, cubo y panorámicas pensadas para el exterior.",
+    "outdoorCta": "Saunas de exterior",
+    "outdoorTitle": "Una sauna en el jardín",
+    "outdoorBody": "Una sauna de exterior es una construcción independiente en el jardín o junto a la piscina, a pocos pasos de un baño refrescante. Suministramos las saunas de exterior de Harvia, desde saunas compactas tipo barril o cubo hasta cabinas con un gran frontal panorámico de cristal, con estufa eléctrica o de leña. Cuéntanos cómo es tu jardín y para cuántas personas la quieres, y te recomendaremos el modelo adecuado con una oferta personalizada, entrega e instalación incluidas.",
+    "outdoorPhoto": "Sauna de exterior Harvia en un jardín"
+  },
+  "thermopoolIntro": {
+    "eyebrow": "Novedad en España",
+    "title": "¿Qué es una Thermopool?",
+    "p1": "Thermopool es un sistema escandinavo para construir piscinas enterradas. Las paredes se levantan con bloques aislantes de poliestireno expandido (EPS), que se arman con acero y se rellenan de hormigón, y la piscina se termina con un liner a medida.",
+    "p2": "El resultado es una sólida piscina de hormigón con el aislamiento ya integrado. El poliestireno mantiene el calor del agua dentro y el frío del terreno fuera, así que el agua se calienta antes, se mantiene caliente más tiempo y la bomba de calor trabaja menos. Se construye de forma más rápida y sencilla que una piscina de obra tradicional y, cuando algún día haya que cambiar el liner, la piscina queda como nueva en pocos días.",
+    "points": [
+      "Paredes aislantes: agua más caliente y menos gasto en calefacción",
+      "Núcleo de hormigón armado: resistente y duradero",
+      "Liner a medida en muchos colores, fácil de renovar",
+      "Más rápida de construir que una piscina de obra tradicional",
+      "Cuatro tamaños, con la profundidad, la escalera y los extras que elijas"
+    ],
+    "cta": "Diseña tu Thermopool",
+    "diagramTitle": "La pared, en sección",
+    "layers": {
+      "ground": "Terreno",
+      "eps": "Bloque aislante de EPS",
+      "concrete": "Hormigón armado",
+      "liner": "Liner",
+      "water": "Agua de la piscina"
+    },
+    "photo": "Piscina con liner en un jardín"
   },
   "campaigns": {
     "title": "Ofertas y paquetes",

@@ -88,7 +88,7 @@
     },
     "saunas-hammam": {
       "name": "Saunas",
-      "blurb": "Indoor saunas for everyday wellness at home."
+      "blurb": "Indoor and outdoor saunas for everyday wellness at home."
     },
     "ep-pools": {
       "name": "EP pools",
@@ -136,11 +136,13 @@
     "infinity-line": "Infinity Line",
     "steel-line": "Steel Line",
     "mosaic-line": "Mosaic Line",
-    "hot-tubs": "More hot tubs",
+    "hot-tubs": "More spas",
     "professional-spas": "Professional spas",
     "accessories": "Spa accessories",
     "slatted-covers": "Slatted covers",
+    "submerged-covers": "Submerged covers",
     "solar-covers": "Bubble covers",
+    "bar-covers": "Bar covers",
     "inverter-heat-pumps": "Inverter heat pumps",
     "on-off-heat-pumps": "Classic heat pumps",
     "large-pool-heat-pumps": "For large pools",
@@ -416,6 +418,41 @@
     "subject": "Thermopool request",
     "greeting": "Hello, I would like an offer for a Thermopool with these choices:",
     "drawing": "Top view (not to scale)"
+  },
+  "saunaOptions": {
+    "title": "Indoor or outdoor?",
+    "indoor": "Indoor saunas",
+    "indoorText": "Sauna cabins for a room in your home, a basement or a spa area, from a one-person cabin to family saunas with a glass front.",
+    "indoorCta": "See the {n} models",
+    "outdoor": "Outdoor saunas",
+    "outdoorText": "A sauna of its own in the garden or by the pool: barrel, cube and panoramic saunas built for outdoor use.",
+    "outdoorCta": "Outdoor saunas",
+    "outdoorTitle": "A sauna in the garden",
+    "outdoorBody": "An outdoor sauna stands on its own in the garden or by the pool, a few steps from a cool dip. We supply Harvia's outdoor saunas, from compact barrel and cube saunas to cabins with a large panoramic glass front, with an electric or wood-burning heater. Tell us about your garden and how many people you would like room for, and we will suggest the right model and send you a personal offer, delivery and installation included.",
+    "outdoorPhoto": "Harvia outdoor sauna in a garden"
+  },
+  "thermopoolIntro": {
+    "eyebrow": "New in Spain",
+    "title": "What is a Thermopool?",
+    "p1": "Thermopool is a Scandinavian way of building an in-ground pool. The walls are made of insulated blocks of expanded polystyrene (EPS), reinforced with steel and filled with concrete, and the pool is finished with a made-to-measure liner.",
+    "p2": "The result is a solid concrete pool with the insulation built in. The polystyrene keeps the warmth of the water in and the cold of the ground out, so the water heats up faster, stays warm longer and a heat pump has less work to do. It is quicker and simpler to build than a traditional concrete pool, and when the liner one day needs replacing, the pool gets a new look in a few days.",
+    "points": [
+      "Insulated walls: warmer water and lower heating costs",
+      "A reinforced-concrete core: strong and built to last",
+      "A made-to-measure liner in many colours, easy to renew",
+      "Faster to build than a traditional concrete pool",
+      "Four sizes, with your choice of depth, stairs and extras"
+    ],
+    "cta": "Design your Thermopool",
+    "diagramTitle": "The wall, in cross-section",
+    "layers": {
+      "ground": "Ground",
+      "eps": "Insulating EPS block",
+      "concrete": "Reinforced concrete",
+      "liner": "Liner",
+      "water": "Pool water"
+    },
+    "photo": "A liner pool in a garden"
   },
   "campaigns": {
     "title": "Campaigns & packages",

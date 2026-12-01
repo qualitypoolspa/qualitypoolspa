@@ -88,7 +88,7 @@
     },
     "saunas-hammam": {
       "name": "Saunen",
-      "blurb": "Innensaunen für tägliches Wohlbefinden zu Hause."
+      "blurb": "Innen- und Außensaunen für tägliches Wohlbefinden zu Hause."
     },
     "ep-pools": {
       "name": "EP-Pools",
@@ -136,11 +136,13 @@
     "infinity-line": "Infinity Line",
     "steel-line": "Steel Line",
     "mosaic-line": "Mosaic Line",
-    "hot-tubs": "Weitere Whirlpools",
+    "hot-tubs": "Weitere Spas",
     "professional-spas": "Profi-Whirlpools",
     "accessories": "Whirlpool-Zubehör",
     "slatted-covers": "Lamellenabdeckungen",
+    "submerged-covers": "Unterflur-Abdeckungen",
     "solar-covers": "Solarplanen",
+    "bar-covers": "Stangenabdeckungen",
     "inverter-heat-pumps": "Inverter-Wärmepumpen",
     "on-off-heat-pumps": "Klassische Wärmepumpen",
     "large-pool-heat-pumps": "Für große Pools",
@@ -416,6 +418,41 @@
     "subject": "Thermopool-Anfrage",
     "greeting": "Hallo, ich hätte gern ein Angebot für einen Thermopool mit dieser Auswahl:",
     "drawing": "Draufsicht (nicht maßstabsgetreu)"
+  },
+  "saunaOptions": {
+    "title": "Drinnen oder draußen?",
+    "indoor": "Innensaunen",
+    "indoorText": "Saunakabinen für einen Raum im Haus, den Keller oder einen Wellnessbereich, von der Einpersonenkabine bis zur Familiensauna mit Glasfront.",
+    "indoorCta": "Die {n} Modelle ansehen",
+    "outdoor": "Außensaunen",
+    "outdoorText": "Eine eigene Sauna im Garten oder am Pool: Fass-, Würfel- und Panoramasaunen für den Außenbereich.",
+    "outdoorCta": "Außensaunen",
+    "outdoorTitle": "Eine Sauna im Garten",
+    "outdoorBody": "Eine Außensauna steht frei im Garten oder am Pool, nur wenige Schritte von einer Abkühlung entfernt. Wir liefern die Außensaunen von Harvia, von kompakten Fass- und Würfelsaunen bis zu Saunahäusern mit großer Panorama-Glasfront, mit Elektro- oder Holzofen. Erzählen Sie uns von Ihrem Garten und für wie viele Personen die Sauna Platz bieten soll, dann empfehlen wir Ihnen das passende Modell mit einem persönlichen Angebot, Lieferung und Montage inklusive.",
+    "outdoorPhoto": "Harvia-Außensauna in einem Garten"
+  },
+  "thermopoolIntro": {
+    "eyebrow": "Neu in Spanien",
+    "title": "Was ist ein Thermopool?",
+    "p1": "Thermopool ist eine skandinavische Bauweise für eingelassene Pools. Die Wände entstehen aus isolierenden Steinen aus expandiertem Polystyrol (EPS), die bewehrt und mit Beton gefüllt werden. Zum Schluss erhält das Becken eine maßgefertigte Folie (Liner).",
+    "p2": "Das Ergebnis ist ein solides Betonbecken mit eingebauter Dämmung. Das Polystyrol hält die Wärme im Wasser und die Kälte des Erdreichs draußen: Das Wasser wird schneller warm, bleibt länger warm, und die Wärmepumpe hat weniger zu tun. Der Bau geht schneller und einfacher als bei einem klassischen Betonbecken, und wenn die Folie eines Tages erneuert werden muss, sieht der Pool in wenigen Tagen wieder wie neu aus.",
+    "points": [
+      "Gedämmte Wände: wärmeres Wasser, geringere Heizkosten",
+      "Ein Kern aus Stahlbeton: stabil und langlebig",
+      "Maßgefertigte Folie in vielen Farben, leicht zu erneuern",
+      "Schneller gebaut als ein klassisches Betonbecken",
+      "Vier Größen, mit Tiefe, Treppe und Extras nach Wahl"
+    ],
+    "cta": "Ihren Thermopool gestalten",
+    "diagramTitle": "Die Wand im Querschnitt",
+    "layers": {
+      "ground": "Erdreich",
+      "eps": "Dämmstein aus EPS",
+      "concrete": "Stahlbeton",
+      "liner": "Folie (Liner)",
+      "water": "Poolwasser"
+    },
+    "photo": "Ein Folienpool in einem Garten"
   },
   "campaigns": {
     "title": "Angebote & Pakete",

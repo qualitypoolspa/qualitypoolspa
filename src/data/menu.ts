@@ -64,6 +64,19 @@ export function productNav(lang: Locale, dict: Dictionary, catalog: Catalog): Na
       };
     }
 
+    // Sauna: two options, indoor cabins (by family) and outdoor saunas.
+    if (g === "sauna") {
+      return {
+        key: g,
+        name: groupLabel(g, dict),
+        href: first,
+        columns: [
+          { title: dict.saunaOptions.indoor, links: categoryLinks(cats[0], lang, dict, catalog) },
+          { title: dict.saunaOptions.outdoor, links: [{ name: dict.saunaOptions.outdoorTitle, href: `${first}#outdoor` }] },
+        ],
+      };
+    }
+
     // Several categories (Pool, Pool accessories): one link per category, or per collection
     // for categories split into collections (e.g. Ladders & handrails, Solar showers).
     // A single category (Pool covers): its collections. Sauna: a plain link.

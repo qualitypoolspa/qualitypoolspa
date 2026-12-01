@@ -42,4 +42,6 @@ export const categoryImages: Record<string, string> = {
   "pool-robots": "/products/zodiac/voyager-re-4300/2.webp",
   "pool-accessories": "/site/garden-pool.webp",
   "pool-renovation-liners": "/products/astralpool/alkorplan-3010/1.webp",
+  thermopool: "/site/garden-pool.webp",
+  "saunas-hammam": "/products/harvia/utu-vision-medium/2.webp",
 };

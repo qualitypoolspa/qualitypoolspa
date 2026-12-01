@@ -2,6 +2,7 @@
 // Re-run the script to refresh; this file maps its output onto our SupplierProduct shape.
 import type { SupplierProduct } from "../products";
 import raw from "../imported/aquavia.json";
+import { spaWording } from "../wording";
 
 type Imported = {
   slug: string;
@@ -19,8 +20,8 @@ const coverPhoto: Record<string, number> = {
   "spa-cube-ergo": 2,
 };
 
-// Consistent naming: "Cube Ergo hot tub" -> "Cube Ergo Hot Tub".
-const tidyName = (s: string) => s.replace(/\bhot tub\b/gi, "Hot Tub").trim();
+// The client calls them spas, never hot tubs: "Cube Ergo hot tub" -> "Cube Ergo Spa".
+const tidyName = (s: string) => spaWording(s).replace(/\bspa$/, "Spa").trim();
 
 // Drop the supplier's own sales phrases ("Request a quote.", "Find out more!") from their descriptions.
 const tidy = (s: string) =>
