@@ -1,5 +1,6 @@
 import { pick, type Locale, type Localized } from "@/i18n/config";
 import { translateProduct } from "@/i18n/product-text";
+import { spaWording } from "./wording";
 import type { CategorySlug } from "./categories";
 import { aquaviaProducts } from "./suppliers/aquavia";
 import { astralpoolProducts } from "./suppliers/astralpool";
@@ -66,6 +67,17 @@ export const selectionSlugs = ["spa-touch-pro", "spa-feel", "spa-essence", "spa-
 // Home page "Popular products": the priority categories, pool covers and spas, mixed.
 export const featuredSlugs = ["octeo", "spa-touch-pro", "bellasun", "spa-feel", "sveltea", "spa-essence"];
 
+/** "Hot tub" -> "spa" in the English texts (translations are already looked up). */
+const withSpaWording = (p: Product): Product => {
+  const en = <T extends Localized>(v: T): T => ({ ...v, en: spaWording(v.en) });
+  return {
+    ...p,
+    tagline: en(p.tagline),
+    description: en(p.description),
+    specs: p.specs?.map((s) => ({ ...s, value: en(s.value) })),
+  };
+};
+
 export const bundledProducts: Product[] = [
   ...manualProducts,
   ...astralpoolProducts,
@@ -74,11 +86,14 @@ export const bundledProducts: Product[] = [
   ...aquaviaProducts,
   ...fibreglassProducts,
   ...harviaProducts,
-].map((p) => ({
-  ...translateProduct(p),
-  featured: featuredSlugs.includes(p.slug),
-  selection: selectionSlugs.includes(p.slug),
-}));
+]
+  .map(translateProduct)
+  .map(withSpaWording)
+  .map((p) => ({
+    ...p,
+    featured: featuredSlugs.includes(p.slug),
+    selection: selectionSlugs.includes(p.slug),
+  }));
 
 /** The light version of a product used by product cards (also in client components). */
 export type ProductCardData = {

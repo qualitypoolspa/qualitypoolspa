@@ -88,7 +88,7 @@
     },
     "saunas-hammam": {
       "name": "Saunas",
-      "blurb": "Saunas d’intérieur pour un bien-être quotidien à la maison."
+      "blurb": "Saunas d’intérieur et d’extérieur pour un bien-être quotidien à la maison."
     },
     "ep-pools": {
       "name": "Piscines EP",
@@ -136,11 +136,13 @@
     "infinity-line": "Infinity Line",
     "steel-line": "Steel Line",
     "mosaic-line": "Mosaic Line",
-    "hot-tubs": "Autres jacuzzis",
+    "hot-tubs": "Autres spas",
     "professional-spas": "Spas professionnels",
     "accessories": "Accessoires de spa",
     "slatted-covers": "Volets à lames",
+    "submerged-covers": "Volets immergés",
     "solar-covers": "Bâches à bulles",
+    "bar-covers": "Bâches à barres",
     "inverter-heat-pumps": "Pompes à chaleur inverter",
     "on-off-heat-pumps": "Pompes à chaleur classiques",
     "large-pool-heat-pumps": "Pour grandes piscines",
@@ -416,6 +418,41 @@
     "subject": "Demande Thermopool",
     "greeting": "Bonjour, je souhaiterais une offre pour une Thermopool avec ces choix :",
     "drawing": "Vue de dessus (pas à l’échelle)"
+  },
+  "saunaOptions": {
+    "title": "Intérieur ou extérieur ?",
+    "indoor": "Saunas d’intérieur",
+    "indoorText": "Des cabines de sauna pour une pièce de la maison, un sous-sol ou un espace bien-être, de la cabine individuelle au sauna familial à façade vitrée.",
+    "indoorCta": "Voir les {n} modèles",
+    "outdoor": "Saunas d’extérieur",
+    "outdoorText": "Un sauna à part entière dans le jardin ou au bord de la piscine : saunas tonneau, cube et panoramiques conçus pour l’extérieur.",
+    "outdoorCta": "Saunas d’extérieur",
+    "outdoorTitle": "Un sauna au jardin",
+    "outdoorBody": "Un sauna d’extérieur se dresse dans le jardin ou au bord de la piscine, à quelques pas d’une baignade rafraîchissante. Nous proposons les saunas d’extérieur Harvia, des saunas tonneau et cube compacts aux cabines dotées d’une grande façade vitrée panoramique, avec poêle électrique ou à bois. Parlez-nous de votre jardin et du nombre de personnes à accueillir : nous vous conseillerons le bon modèle avec une offre personnalisée, livraison et installation comprises.",
+    "outdoorPhoto": "Sauna d’extérieur Harvia dans un jardin"
+  },
+  "thermopoolIntro": {
+    "eyebrow": "Nouveau en Espagne",
+    "title": "Qu’est-ce qu’une Thermopool ?",
+    "p1": "Thermopool est une méthode scandinave de construction de piscine enterrée. Les murs sont montés en blocs isolants de polystyrène expansé (EPS), armés d’acier et remplis de béton, puis la piscine est habillée d’un liner sur mesure.",
+    "p2": "Le résultat : une piscine en béton solide, avec l’isolation intégrée. Le polystyrène garde la chaleur de l’eau et bloque le froid du sol : l’eau chauffe plus vite, reste chaude plus longtemps et la pompe à chaleur travaille moins. La construction est plus rapide et plus simple qu’une piscine maçonnée traditionnelle, et le jour où le liner doit être changé, la piscine retrouve une nouvelle jeunesse en quelques jours.",
+    "points": [
+      "Murs isolés : une eau plus chaude et moins de frais de chauffage",
+      "Un cœur en béton armé : solide et durable",
+      "Un liner sur mesure dans de nombreuses couleurs, facile à renouveler",
+      "Plus rapide à construire qu’une piscine maçonnée traditionnelle",
+      "Quatre tailles, avec la profondeur, l’escalier et les options de votre choix"
+    ],
+    "cta": "Concevoir votre Thermopool",
+    "diagramTitle": "Le mur, en coupe",
+    "layers": {
+      "ground": "Terrain",
+      "eps": "Bloc isolant en EPS",
+      "concrete": "Béton armé",
+      "liner": "Liner",
+      "water": "Eau de la piscine"
+    },
+    "photo": "Une piscine avec liner dans un jardin"
   },
   "campaigns": {
     "title": "Offres & packs",

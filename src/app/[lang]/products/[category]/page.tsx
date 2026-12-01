@@ -5,6 +5,8 @@ import { notFound } from "next/navigation";
 import { CategoryBrowser } from "@/components/CategoryBrowser";
 import { ContactButtons } from "@/components/ContactButtons";
 import { PoolBuilder } from "@/components/PoolBuilder";
+import { OutdoorSaunas, SaunaOptions } from "@/components/SaunaOptions";
+import { ThermopoolIntro } from "@/components/ThermopoolIntro";
 import { builderCategories, categories, getCategory } from "@/data/categories";
 import { categoryImages } from "@/data/home";
 import { toCard } from "@/data/products";
@@ -58,6 +60,8 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
   }
   const seats = [...new Set(items.flatMap((p) => p.seats ?? []))].sort((a, b) => a - b);
   const isBuilder = builderCategories.includes(cat.slug);
+  // Saunas: two options, indoor cabins (the list) and outdoor saunas (on request, below it).
+  const isSauna = cat.slug === "saunas-hammam";
   const heroImg = categoryImages[cat.slug];
 
   return (
@@ -85,20 +89,28 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
       </section>
 
       <section className="mx-auto max-w-[90rem] px-5 py-16 md:px-8 md:py-20">
+        {isSauna && <SaunaOptions t={dict.saunaOptions} count={items.length} />}
         {isBuilder ? (
-          <PoolBuilder lang={lang} t={dict.builder} />
+          <>
+            {cat.slug === "thermopool" && <ThermopoolIntro t={dict.thermopoolIntro} />}
+            <div id="design" className="scroll-mt-24">
+              <PoolBuilder lang={lang} t={dict.builder} />
+            </div>
+          </>
         ) : items.length > 0 ? (
-          <CategoryBrowser
-            groups={groups}
-            seats={seats}
-            lang={lang}
-            labels={{
-              sample: dict.products.sample,
-              allSizes: dict.products.allSizes,
-              forPeopleShort: dict.products.forPeopleShort,
-              showing: dict.products.showing,
-            }}
-          />
+          <div id={isSauna ? "indoor" : undefined} className="scroll-mt-24">
+            <CategoryBrowser
+              groups={groups}
+              seats={seats}
+              lang={lang}
+              labels={{
+                sample: dict.products.sample,
+                allSizes: dict.products.allSizes,
+                forPeopleShort: dict.products.forPeopleShort,
+                showing: dict.products.showing,
+              }}
+            />
+          </div>
         ) : (
           <div className="max-w-xl">
             <p className="text-navy/75">{dict.products.empty}</p>
@@ -106,6 +118,7 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
           </div>
         )}
       </section>
+      {isSauna && <OutdoorSaunas t={dict.saunaOptions} contact={dict.contact} />}
     </>
   );
 }

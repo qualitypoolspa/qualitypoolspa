@@ -28,10 +28,10 @@ Supabase dashboard → **SQL Editor → New query**. Paste in and run each file,
    columns for product texts.
 3. `supabase/migrations/0003_more_languages.sql`: the German, French and
    Russian columns.
-4. `supabase/seed.sql`: the current catalogue, all 225 products with their
+4. `supabase/seed.sql`: the current catalogue, all 229 products with their
    texts, specs and photos, in all six languages (the Harvia saunas included).
 
-Under **Table Editor** you should now see `products` with 225 rows.
+Under **Table Editor** you should now see `products` with 229 rows.
 
 The migrations are safe to re-run. `seed.sql` is **not**: it stops with an
 error if the table already has products, so pasting it a second time can't
@@ -52,6 +52,14 @@ names the file still to run.
 Harvia sauna cabins to the Saunas category, after any saunas already there.
 Safe to re-run: saunas already in the table are skipped, so nothing edited in
 `/admin` changes.
+
+**Already set up before December 2026's changes?** Run
+`supabase/migrations/0005_covers_spa_wording_photos.sql` (after 0004). It adds four pool
+covers (Le Banc, Coverly Battery, Roussillon submerged cover, Tramontane+ bar cover),
+renames "hot tub" to "spa" in the Aquavia product names and English texts, gives the
+Mosaic Line Aquavia's own photos, and adds a photo and made-to-measure options to the
+bubble cover. Safe to re-run: each change only applies where the product still has its
+original content, so anything edited in `/admin` stays as it is.
 
 Supabase may warn that the query "creates tables without enabling Row Level
 Security". That's a false alarm: the file turns RLS on itself. Choose **Run
