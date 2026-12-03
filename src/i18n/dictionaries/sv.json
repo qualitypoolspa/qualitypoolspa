@@ -69,7 +69,7 @@
       "Professionell installation",
       "Eftervård och service"
     ],
-    "builderEyebrow": "Thermopool",
+    "builderEyebrow": "Betongpooler",
     "builderTitle": "Designa din egen pool",
     "builderText": "Välj storlek, djup, trappa, färg och tillval. Skicka oss din design så återkommer vi med råd och ett personligt erbjudande.",
     "builderCta": "Börja designa",
@@ -92,15 +92,15 @@
     },
     "ep-pools": {
       "name": "EP-pooler",
-      "blurb": "Lätta, isolerade pooler för terrasser och trädgårdar."
+      "blurb": "Lätta, isolerade pooler måttanpassade för takterrasser, balkonger, trädgårdar och inomhus."
     },
     "fibreglass-pools": {
       "name": "Glasfiberpooler",
       "blurb": "Färdiga glasfiberpooler i många former och storlekar, snabba att installera."
     },
-    "thermopool": {
-      "name": "Thermopool",
-      "blurb": "Designa din egen isolerade pool i fyra storlekar och skicka oss din förfrågan."
+    "concrete-pools": {
+      "name": "Betongpooler",
+      "blurb": "Designa din egen betongpool, byggd på plats i fyra storlekar, och skicka oss din förfrågan."
     },
     "heat-pumps": {
       "name": "Värmepumpar",
@@ -393,15 +393,9 @@
   "builder": {
     "intro": "Välj storlek och detaljerna nedan och skicka oss din förfrågan. Vi återkommer med råd och ett personligt erbjudande. Helt utan förpliktelser.",
     "steps": {
-      "size": "Storlek",
-      "depth": "Djup",
-      "stairs": "Trappa",
-      "finish": "Linerfärg",
-      "extras": "Tillval",
       "project": "Ditt projekt",
       "contact": "Dina uppgifter"
     },
-    "extrasHint": "Välj så många du vill.",
     "location": "Plats",
     "timeframe": "När",
     "notes": "Något mer vi bör veta?",
@@ -415,9 +409,10 @@
     "send": "Skicka förfrågan via e-post",
     "sendWhatsapp": "Skicka via WhatsApp",
     "sendNote": "Öppnar din e-post eller WhatsApp med dina val ifyllda, redo att skicka till oss.",
-    "subject": "Förfrågan om Thermopool",
-    "greeting": "Hej, jag vill gärna ha ett erbjudande på en Thermopool med dessa val:",
-    "drawing": "Vy ovanifrån (ej skalenlig)"
+    "subject": "Poolförfrågan",
+    "greeting": "Hej, jag vill gärna ha ett erbjudande på en pool med dessa val:",
+    "drawing": "Vy ovanifrån (ej skalenlig)",
+    "epIntro": "Berätta var poolen ska stå och ungefär hur stor den ska vara. Vi kontrollerar vad din terrass eller ditt tak klarar och återkommer med råd och ett personligt erbjudande. Helt utan förpliktelser."
   },
   "saunaOptions": {
     "title": "Inomhus eller utomhus?",
@@ -431,10 +426,10 @@
     "outdoorBody": "En utomhusbastu står fritt i trädgården eller vid poolen, några steg från ett svalkande dopp. Vi levererar Harvias utomhusbastur, från kompakta tunn- och kubbastur till stugor med stor panoramafront i glas, med el- eller vedeldat aggregat. Berätta om din trädgård och hur många ni vill få plats, så föreslår vi rätt modell och skickar ett personligt erbjudande, leverans och installation inräknade.",
     "outdoorPhoto": "Harvia utomhusbastu i en trädgård"
   },
-  "thermopoolIntro": {
+  "concretePoolIntro": {
     "eyebrow": "Nyhet i Spanien",
-    "title": "Vad är en Thermopool?",
-    "p1": "Thermopool är ett skandinaviskt sätt att bygga en nedgrävd pool. Väggarna byggs av isolerande block av expanderad polystyren (cellplast, EPS) som armeras och fylls med betong, och poolen kläs med en måttanpassad liner.",
+    "title": "Vad gör våra betongpooler annorlunda?",
+    "p1": "Våra betongpooler byggs på skandinaviskt sätt. Väggarna byggs av isolerande block av expanderad polystyren (cellplast, EPS) som armeras och fylls med betong, och poolen kläs med en måttanpassad liner.",
     "p2": "Resultatet är en stabil betongpool med isoleringen inbyggd. Cellplasten håller kvar vattnets värme och stänger ute kylan från marken, så vattnet blir varmt snabbare, håller värmen längre och värmepumpen får mindre att göra. Den är snabbare och enklare att bygga än en traditionell gjuten pool, och när linern en dag behöver bytas får poolen ett nytt utseende på några dagar.",
     "points": [
       "Isolerade väggar: varmare vatten och lägre uppvärmningskostnad",
@@ -443,7 +438,7 @@
       "Snabbare att bygga än en traditionell gjuten pool",
       "Fyra storlekar, med valfritt djup, trappa och tillval"
     ],
-    "cta": "Designa din Thermopool",
+    "cta": "Designa din betongpool",
     "diagramTitle": "Väggen i genomskärning",
     "layers": {
       "ground": "Mark",
@@ -469,5 +464,50 @@
     "title": "Köpvillkor",
     "updated": "Senast uppdaterad {date}",
     "draft": "Utkast: villkoren håller på att granskas och fastställs inom kort."
+  },
+  "epPools": {
+    "eyebrow": "Därför en EP-pool",
+    "title": "En riktig pool där en betongpool blir för tung",
+    "points": [
+      {
+        "title": "Lätt från grunden",
+        "text": "Väggar och botten byggs av expanderad polystyren (EPS), som väger en bråkdel av betong. Det gör en pool möjlig på många takterrasser och övre våningar."
+      },
+      {
+        "title": "Varmare vatten",
+        "text": "EPS isolerar på alla sidor, så vattnet håller värmen längre och värmepumpen behöver jobba mindre."
+      },
+      {
+        "title": "Måttanpassad",
+        "text": "Varje pool formas efter din plats: plaskpool, motionspool, bänkar, trappsteg eller överfallskant."
+      },
+      {
+        "title": "Du väljer ytskiktet",
+        "text": "Kakel, glasmosaik, natursten eller mikrocement invändigt, och en utvändig beklädnad som matchar terrassen."
+      }
+    ],
+    "processTitle": "Från första besöket till första doppet",
+    "process": [
+      {
+        "title": "Platsbesök",
+        "text": "Vi besöker, mäter och kontrollerar bärförmåga, åtkomst och anslutningar."
+      },
+      {
+        "title": "Design och offert",
+        "text": "Du får en ritning, en tidsplan och en fast offert."
+      },
+      {
+        "title": "Förberedelser",
+        "text": "Eventuell förstärkning, rör och el förbereds på plats."
+      },
+      {
+        "title": "Installation",
+        "text": "Poolen byggs och installeras, med kran om det behövs."
+      },
+      {
+        "title": "Överlämning",
+        "text": "Vi fyller, testar och visar hur allt fungerar."
+      }
+    ]
   }
 }

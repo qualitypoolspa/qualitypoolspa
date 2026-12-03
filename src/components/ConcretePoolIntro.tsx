@@ -2,10 +2,11 @@ import Image from "next/image";
 import type { Dictionary } from "@/i18n/dictionaries";
 
 /**
- * "What is a Thermopool?": the system is little known in Spain, so the builder page
+ * How our concrete pools are built (insulated EPS blocks around a concrete core): the system is
+ * little known in Spain, so the builder page
  * starts by explaining it, with a photo and a cross-section of the wall.
  */
-export function ThermopoolIntro({ t }: { t: Dictionary["thermopoolIntro"] }) {
+export function ConcretePoolIntro({ t }: { t: Dictionary["concretePoolIntro"] }) {
   return (
     <div className="mb-20 md:mb-28">
       <div className="grid gap-12 md:grid-cols-[1.1fr_1fr] md:gap-16">
@@ -43,8 +44,8 @@ export function ThermopoolIntro({ t }: { t: Dictionary["thermopoolIntro"] }) {
   );
 }
 
-/** Cross-section of a Thermopool wall: ground | EPS | reinforced concrete | EPS | liner | water. */
-function WallSection({ layers }: { layers: Dictionary["thermopoolIntro"]["layers"] }) {
+/** Cross-section of the pool wall: ground | EPS | reinforced concrete | EPS | liner | water. */
+function WallSection({ layers }: { layers: Dictionary["concretePoolIntro"]["layers"] }) {
   // Layer bands, left to right (x, width).
   const ground = [0, 70];
   const epsOut = [70, 44];

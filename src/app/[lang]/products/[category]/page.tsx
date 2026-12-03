@@ -6,9 +6,11 @@ import { CategoryBrowser } from "@/components/CategoryBrowser";
 import { ContactButtons } from "@/components/ContactButtons";
 import { PoolBuilder } from "@/components/PoolBuilder";
 import { OutdoorSaunas, SaunaOptions } from "@/components/SaunaOptions";
-import { ThermopoolIntro } from "@/components/ThermopoolIntro";
-import { builderCategories, categories, getCategory } from "@/data/categories";
+import { ConcretePoolIntro } from "@/components/ConcretePoolIntro";
+import { EpPoolsIntro } from "@/components/EpPoolsIntro";
+import { categories, getCategory } from "@/data/categories";
 import { categoryImages } from "@/data/home";
+import { builders } from "@/data/poolBuilder";
 import { toCard } from "@/data/products";
 import { hasLocale, href, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
@@ -59,7 +61,7 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
     });
   }
   const seats = [...new Set(items.flatMap((p) => p.seats ?? []))].sort((a, b) => a - b);
-  const isBuilder = builderCategories.includes(cat.slug);
+  const builder = builders[cat.slug];
   // Saunas: two options, indoor cabins (the list) and outdoor saunas (on request, below it).
   const isSauna = cat.slug === "saunas-hammam";
   const heroImg = categoryImages[cat.slug];
@@ -88,13 +90,15 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
         </div>
       </section>
 
+      {cat.slug === "ep-pools" && <EpPoolsIntro t={dict.epPools} />}
+
       <section className="mx-auto max-w-[90rem] px-5 py-16 md:px-8 md:py-20">
         {isSauna && <SaunaOptions t={dict.saunaOptions} count={items.length} />}
-        {isBuilder ? (
+        {builder ? (
           <>
-            {cat.slug === "thermopool" && <ThermopoolIntro t={dict.thermopoolIntro} />}
+            {cat.slug === "concrete-pools" && <ConcretePoolIntro t={dict.concretePoolIntro} />}
             <div id="design" className="scroll-mt-24">
-              <PoolBuilder lang={lang} t={dict.builder} />
+              <PoolBuilder lang={lang} t={dict.builder} config={builder} intro={cat.slug === "ep-pools" ? dict.builder.epIntro : undefined} />
             </div>
           </>
         ) : items.length > 0 ? (

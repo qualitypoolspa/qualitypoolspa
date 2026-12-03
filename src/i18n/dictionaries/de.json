@@ -69,7 +69,7 @@
       "Professionelle Installation",
       "Nachbetreuung und Service"
     ],
-    "builderEyebrow": "Thermopool",
+    "builderEyebrow": "Betonpools",
     "builderTitle": "Gestalten Sie Ihren eigenen Pool",
     "builderText": "Wählen Sie Größe, Tiefe, Treppe, Farbe und Extras. Senden Sie uns Ihren Entwurf, und wir melden uns mit Beratung und einem persönlichen Angebot.",
     "builderCta": "Jetzt gestalten",
@@ -92,15 +92,15 @@
     },
     "ep-pools": {
       "name": "EP-Pools",
-      "blurb": "Leichte, isolierte Pools für Terrassen und Gärten."
+      "blurb": "Leichte, isolierte Pools nach Maß für Dachterrassen, Balkone, Gärten und Innenräume."
     },
     "fibreglass-pools": {
       "name": "GFK-Pools",
       "blurb": "Fertige Glasfaserpools in vielen Formen und Größen, schnell installiert."
     },
-    "thermopool": {
-      "name": "Thermopool",
-      "blurb": "Gestalten Sie Ihren eigenen isolierten Pool in vier Größen und senden Sie uns Ihre Anfrage."
+    "concrete-pools": {
+      "name": "Betonpools",
+      "blurb": "Gestalten Sie Ihren eigenen Betonpool, vor Ort gebaut in vier Größen, und senden Sie uns Ihre Anfrage."
     },
     "heat-pumps": {
       "name": "Wärmepumpen",
@@ -393,15 +393,9 @@
   "builder": {
     "intro": "Wählen Sie eine Größe und die Details unten und senden Sie uns Ihre Anfrage. Wir melden uns mit Beratung und einem persönlichen Angebot. Unverbindlich.",
     "steps": {
-      "size": "Größe",
-      "depth": "Tiefe",
-      "stairs": "Treppe",
-      "finish": "Folienfarbe",
-      "extras": "Extras",
       "project": "Ihr Projekt",
       "contact": "Ihre Kontaktdaten"
     },
-    "extrasHint": "Wählen Sie so viele, wie Sie möchten.",
     "location": "Standort",
     "timeframe": "Wann",
     "notes": "Sollten wir noch etwas wissen?",
@@ -415,9 +409,10 @@
     "send": "Anfrage per E-Mail senden",
     "sendWhatsapp": "Per WhatsApp senden",
     "sendNote": "Öffnet Ihr E-Mail-Programm oder WhatsApp mit Ihrer Auswahl, bereit zum Senden an uns.",
-    "subject": "Thermopool-Anfrage",
-    "greeting": "Hallo, ich hätte gern ein Angebot für einen Thermopool mit dieser Auswahl:",
-    "drawing": "Draufsicht (nicht maßstabsgetreu)"
+    "subject": "Poolanfrage",
+    "greeting": "Hallo, ich hätte gern ein Angebot für einen Pool mit dieser Auswahl:",
+    "drawing": "Draufsicht (nicht maßstabsgetreu)",
+    "epIntro": "Sagen Sie uns, wo der Pool stehen soll und wie groß er ungefähr sein soll. Wir prüfen, was Ihre Terrasse oder Ihr Dach tragen kann, und melden uns mit Beratung und einem persönlichen Angebot. Unverbindlich."
   },
   "saunaOptions": {
     "title": "Drinnen oder draußen?",
@@ -431,10 +426,10 @@
     "outdoorBody": "Eine Außensauna steht frei im Garten oder am Pool, nur wenige Schritte von einer Abkühlung entfernt. Wir liefern die Außensaunen von Harvia, von kompakten Fass- und Würfelsaunen bis zu Saunahäusern mit großer Panorama-Glasfront, mit Elektro- oder Holzofen. Erzählen Sie uns von Ihrem Garten und für wie viele Personen die Sauna Platz bieten soll, dann empfehlen wir Ihnen das passende Modell mit einem persönlichen Angebot, Lieferung und Montage inklusive.",
     "outdoorPhoto": "Harvia-Außensauna in einem Garten"
   },
-  "thermopoolIntro": {
+  "concretePoolIntro": {
     "eyebrow": "Neu in Spanien",
-    "title": "Was ist ein Thermopool?",
-    "p1": "Thermopool ist eine skandinavische Bauweise für eingelassene Pools. Die Wände entstehen aus isolierenden Steinen aus expandiertem Polystyrol (EPS), die bewehrt und mit Beton gefüllt werden. Zum Schluss erhält das Becken eine maßgefertigte Folie (Liner).",
+    "title": "Was unsere Betonpools besonders macht",
+    "p1": "Unsere Betonpools bauen wir nach skandinavischer Bauweise. Die Wände entstehen aus isolierenden Steinen aus expandiertem Polystyrol (EPS), die bewehrt und mit Beton gefüllt werden. Zum Schluss erhält das Becken eine maßgefertigte Folie (Liner).",
     "p2": "Das Ergebnis ist ein solides Betonbecken mit eingebauter Dämmung. Das Polystyrol hält die Wärme im Wasser und die Kälte des Erdreichs draußen: Das Wasser wird schneller warm, bleibt länger warm, und die Wärmepumpe hat weniger zu tun. Der Bau geht schneller und einfacher als bei einem klassischen Betonbecken, und wenn die Folie eines Tages erneuert werden muss, sieht der Pool in wenigen Tagen wieder wie neu aus.",
     "points": [
       "Gedämmte Wände: wärmeres Wasser, geringere Heizkosten",
@@ -443,7 +438,7 @@
       "Schneller gebaut als ein klassisches Betonbecken",
       "Vier Größen, mit Tiefe, Treppe und Extras nach Wahl"
     ],
-    "cta": "Ihren Thermopool gestalten",
+    "cta": "Ihren Betonpool gestalten",
     "diagramTitle": "Die Wand im Querschnitt",
     "layers": {
       "ground": "Erdreich",
@@ -469,5 +464,50 @@
     "title": "Kaufbedingungen",
     "updated": "Zuletzt aktualisiert am {date}",
     "draft": "Entwurf: Diese Bedingungen werden derzeit geprüft und in Kürze fertiggestellt."
+  },
+  "epPools": {
+    "eyebrow": "Warum ein EP-Pool",
+    "title": "Ein echter Pool, wo ein Betonpool zu schwer wäre",
+    "points": [
+      {
+        "title": "Leicht gebaut",
+        "text": "Wände und Boden bestehen aus expandiertem Polystyrol (EPS), das nur einen Bruchteil von Beton wiegt. So wird ein Pool auf vielen Dachterrassen und oberen Etagen möglich."
+      },
+      {
+        "title": "Wärmeres Wasser",
+        "text": "EPS dämmt von allen Seiten, das Wasser hält die Wärme länger und die Wärmepumpe hat weniger zu tun."
+      },
+      {
+        "title": "Nach Maß",
+        "text": "Jeder Pool wird an Ihren Platz angepasst: Tauchbecken, Schwimmbecken, Bänke, Stufen oder Überlaufkante."
+      },
+      {
+        "title": "Ihre Wahl der Oberfläche",
+        "text": "Fliesen, Glasmosaik, Naturstein oder Mikrozement innen, außen eine Verkleidung passend zur Terrasse."
+      }
+    ],
+    "processTitle": "Vom ersten Besuch bis zum ersten Bad",
+    "process": [
+      {
+        "title": "Besichtigung",
+        "text": "Wir kommen vorbei, messen und prüfen Tragfähigkeit, Zugang und Anschlüsse."
+      },
+      {
+        "title": "Entwurf und Angebot",
+        "text": "Sie erhalten eine Zeichnung, einen Zeitplan und ein Festpreisangebot."
+      },
+      {
+        "title": "Vorbereitung",
+        "text": "Verstärkungen, Leitungen und Elektrik werden vor Ort vorbereitet."
+      },
+      {
+        "title": "Einbau",
+        "text": "Der Pool wird gebaut und eingesetzt, bei Bedarf mit dem Kran."
+      },
+      {
+        "title": "Übergabe",
+        "text": "Wir befüllen, testen und zeigen Ihnen, wie alles funktioniert."
+      }
+    ]
   }
 }

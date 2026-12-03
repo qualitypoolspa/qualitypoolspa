@@ -69,7 +69,7 @@
       "Instalación profesional",
       "Atención posventa y servicio"
     ],
-    "builderEyebrow": "Thermopool",
+    "builderEyebrow": "Piscinas de hormigón",
     "builderTitle": "Diseña tu propia piscina",
     "builderText": "Elige el tamaño, la profundidad, la escalera, el color y los extras. Envíanos tu diseño y te responderemos con asesoramiento y una oferta personalizada.",
     "builderCta": "Empezar a diseñar",
@@ -92,15 +92,15 @@
     },
     "ep-pools": {
       "name": "Piscinas EP",
-      "blurb": "Piscinas ligeras y aisladas para terrazas y jardines."
+      "blurb": "Piscinas ligeras y aisladas, a medida para áticos, terrazas, balcones, jardines e interiores."
     },
     "fibreglass-pools": {
       "name": "Piscinas de fibra de vidrio",
       "blurb": "Piscinas prefabricadas de fibra de vidrio en muchas formas y tamaños, de instalación rápida."
     },
-    "thermopool": {
-      "name": "Thermopool",
-      "blurb": "Diseña tu propia piscina aislada en cuatro tamaños y envíanos tu solicitud."
+    "concrete-pools": {
+      "name": "Piscinas de hormigón",
+      "blurb": "Diseña tu propia piscina de hormigón, construida en obra en cuatro tamaños, y envíanos tu solicitud."
     },
     "heat-pumps": {
       "name": "Bombas de calor",
@@ -393,15 +393,9 @@
   "builder": {
     "intro": "Elige un tamaño y los detalles de abajo y envíanos tu solicitud. Te responderemos con asesoramiento y una oferta personalizada. Sin compromiso.",
     "steps": {
-      "size": "Tamaño",
-      "depth": "Profundidad",
-      "stairs": "Escalera",
-      "finish": "Color del liner",
-      "extras": "Extras",
       "project": "Tu proyecto",
       "contact": "Tus datos"
     },
-    "extrasHint": "Elige tantos como quieras.",
     "location": "Ubicación",
     "timeframe": "Cuándo",
     "notes": "¿Algo más que debamos saber?",
@@ -415,9 +409,10 @@
     "send": "Enviar solicitud por correo",
     "sendWhatsapp": "Enviar por WhatsApp",
     "sendNote": "Abre tu correo o WhatsApp con tus opciones ya rellenadas, listo para enviárnoslo.",
-    "subject": "Solicitud de Thermopool",
-    "greeting": "Hola, me gustaría recibir una oferta para una Thermopool con estas opciones:",
-    "drawing": "Vista superior (no a escala)"
+    "subject": "Solicitud de piscina",
+    "greeting": "Hola, me gustaría recibir una oferta para una piscina con estas opciones:",
+    "drawing": "Vista superior (no a escala)",
+    "epIntro": "Cuéntanos dónde irá la piscina y qué tamaño aproximado debe tener. Comprobamos cuánto peso soporta tu terraza o cubierta y te respondemos con asesoramiento y una oferta personalizada. Sin compromiso."
   },
   "saunaOptions": {
     "title": "¿Interior o exterior?",
@@ -431,10 +426,10 @@
     "outdoorBody": "Una sauna de exterior es una construcción independiente en el jardín o junto a la piscina, a pocos pasos de un baño refrescante. Suministramos las saunas de exterior de Harvia, desde saunas compactas tipo barril o cubo hasta cabinas con un gran frontal panorámico de cristal, con estufa eléctrica o de leña. Cuéntanos cómo es tu jardín y para cuántas personas la quieres, y te recomendaremos el modelo adecuado con una oferta personalizada, entrega e instalación incluidas.",
     "outdoorPhoto": "Sauna de exterior Harvia en un jardín"
   },
-  "thermopoolIntro": {
+  "concretePoolIntro": {
     "eyebrow": "Novedad en España",
-    "title": "¿Qué es una Thermopool?",
-    "p1": "Thermopool es un sistema escandinavo para construir piscinas enterradas. Las paredes se levantan con bloques aislantes de poliestireno expandido (EPS), que se arman con acero y se rellenan de hormigón, y la piscina se termina con un liner a medida.",
+    "title": "¿Qué hace diferentes a nuestras piscinas de hormigón?",
+    "p1": "Construimos nuestras piscinas de hormigón con un sistema escandinavo. Las paredes se levantan con bloques aislantes de poliestireno expandido (EPS), que se arman con acero y se rellenan de hormigón, y la piscina se termina con un liner a medida.",
     "p2": "El resultado es una sólida piscina de hormigón con el aislamiento ya integrado. El poliestireno mantiene el calor del agua dentro y el frío del terreno fuera, así que el agua se calienta antes, se mantiene caliente más tiempo y la bomba de calor trabaja menos. Se construye de forma más rápida y sencilla que una piscina de obra tradicional y, cuando algún día haya que cambiar el liner, la piscina queda como nueva en pocos días.",
     "points": [
       "Paredes aislantes: agua más caliente y menos gasto en calefacción",
@@ -443,7 +438,7 @@
       "Más rápida de construir que una piscina de obra tradicional",
       "Cuatro tamaños, con la profundidad, la escalera y los extras que elijas"
     ],
-    "cta": "Diseña tu Thermopool",
+    "cta": "Diseña tu piscina de hormigón",
     "diagramTitle": "La pared, en sección",
     "layers": {
       "ground": "Terreno",
@@ -469,5 +464,50 @@
     "title": "Condiciones de compra",
     "updated": "Última actualización: {date}",
     "draft": "Borrador: estas condiciones se están revisando y se publicarán en su versión final en breve."
+  },
+  "epPools": {
+    "eyebrow": "Por qué una piscina EP",
+    "title": "Una piscina de verdad donde una de hormigón pesaría demasiado",
+    "points": [
+      {
+        "title": "Ligera por diseño",
+        "text": "Las paredes y el fondo se construyen con poliestireno expandido (EPS), que pesa una fracción del hormigón. Así es posible tener piscina en muchos áticos y plantas altas."
+      },
+      {
+        "title": "Agua más cálida",
+        "text": "El EPS aísla por todos los lados, así que el agua conserva el calor más tiempo y la bomba de calor trabaja menos."
+      },
+      {
+        "title": "A medida",
+        "text": "Cada piscina se adapta a tu espacio: minipiscina, piscina de nado, bancos, escalones o borde desbordante."
+      },
+      {
+        "title": "Tú eliges el acabado",
+        "text": "Azulejo, gresite, piedra natural o microcemento por dentro, y un revestimiento exterior a juego con tu terraza."
+      }
+    ],
+    "processTitle": "De la primera visita al primer baño",
+    "process": [
+      {
+        "title": "Visita técnica",
+        "text": "Visitamos, medimos y comprobamos la capacidad de carga, el acceso y las conexiones."
+      },
+      {
+        "title": "Diseño y oferta",
+        "text": "Recibes un plano, un calendario y una oferta cerrada."
+      },
+      {
+        "title": "Preparación",
+        "text": "Se preparan en obra los refuerzos, la fontanería y la electricidad necesarios."
+      },
+      {
+        "title": "Instalación",
+        "text": "Se construye e instala la piscina, con grúa si hace falta."
+      },
+      {
+        "title": "Entrega",
+        "text": "Llenamos, probamos y te enseñamos cómo funciona todo."
+      }
+    ]
   }
 }

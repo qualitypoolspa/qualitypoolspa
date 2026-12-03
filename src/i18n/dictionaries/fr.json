@@ -69,7 +69,7 @@
       "Installation professionnelle",
       "Suivi et service après-vente"
     ],
-    "builderEyebrow": "Thermopool",
+    "builderEyebrow": "Piscines béton",
     "builderTitle": "Concevez votre propre piscine",
     "builderText": "Choisissez la taille, la profondeur, l’escalier, la couleur et les options. Envoyez-nous votre projet et nous reviendrons vers vous avec des conseils et une offre personnalisée.",
     "builderCta": "Commencer",
@@ -92,15 +92,15 @@
     },
     "ep-pools": {
       "name": "Piscines EP",
-      "blurb": "Piscines légères et isolées pour terrasses et jardins."
+      "blurb": "Piscines légères et isolées, sur mesure pour toits-terrasses, balcons, jardins et intérieurs."
     },
     "fibreglass-pools": {
       "name": "Piscines coque",
       "blurb": "Piscines coque en fibre de verre prêtes à poser, dans de nombreuses formes et tailles, rapides à installer."
     },
-    "thermopool": {
-      "name": "Thermopool",
-      "blurb": "Concevez votre propre piscine isolée en quatre tailles et envoyez-nous votre demande."
+    "concrete-pools": {
+      "name": "Piscines béton",
+      "blurb": "Concevez votre propre piscine béton, construite sur place en quatre tailles, et envoyez-nous votre demande."
     },
     "heat-pumps": {
       "name": "Pompes à chaleur",
@@ -393,15 +393,9 @@
   "builder": {
     "intro": "Choisissez une taille et les détails ci-dessous, puis envoyez-nous votre demande. Nous reviendrons vers vous avec des conseils et une offre personnalisée. Sans engagement.",
     "steps": {
-      "size": "Taille",
-      "depth": "Profondeur",
-      "stairs": "Escalier",
-      "finish": "Couleur du liner",
-      "extras": "Options",
       "project": "Votre projet",
       "contact": "Vos coordonnées"
     },
-    "extrasHint": "Choisissez-en autant que vous voulez.",
     "location": "Lieu",
     "timeframe": "Quand",
     "notes": "Autre chose à nous signaler ?",
@@ -415,9 +409,10 @@
     "send": "Envoyer la demande par e-mail",
     "sendWhatsapp": "Envoyer via WhatsApp",
     "sendNote": "Ouvre votre messagerie ou WhatsApp avec vos choix déjà remplis, prêt à nous être envoyé.",
-    "subject": "Demande Thermopool",
-    "greeting": "Bonjour, je souhaiterais une offre pour une Thermopool avec ces choix :",
-    "drawing": "Vue de dessus (pas à l’échelle)"
+    "subject": "Demande de piscine",
+    "greeting": "Bonjour, je souhaiterais une offre pour une piscine avec ces choix :",
+    "drawing": "Vue de dessus (pas à l’échelle)",
+    "epIntro": "Dites-nous où la piscine sera installée et quelle taille elle doit avoir à peu près. Nous vérifions ce que votre terrasse ou votre toit peut supporter, puis revenons vers vous avec des conseils et une offre personnalisée. Sans engagement."
   },
   "saunaOptions": {
     "title": "Intérieur ou extérieur ?",
@@ -431,10 +426,10 @@
     "outdoorBody": "Un sauna d’extérieur se dresse dans le jardin ou au bord de la piscine, à quelques pas d’une baignade rafraîchissante. Nous proposons les saunas d’extérieur Harvia, des saunas tonneau et cube compacts aux cabines dotées d’une grande façade vitrée panoramique, avec poêle électrique ou à bois. Parlez-nous de votre jardin et du nombre de personnes à accueillir : nous vous conseillerons le bon modèle avec une offre personnalisée, livraison et installation comprises.",
     "outdoorPhoto": "Sauna d’extérieur Harvia dans un jardin"
   },
-  "thermopoolIntro": {
+  "concretePoolIntro": {
     "eyebrow": "Nouveau en Espagne",
-    "title": "Qu’est-ce qu’une Thermopool ?",
-    "p1": "Thermopool est une méthode scandinave de construction de piscine enterrée. Les murs sont montés en blocs isolants de polystyrène expansé (EPS), armés d’acier et remplis de béton, puis la piscine est habillée d’un liner sur mesure.",
+    "title": "Ce qui distingue nos piscines béton",
+    "p1": "Nos piscines béton sont construites selon une méthode scandinave. Les murs sont montés en blocs isolants de polystyrène expansé (EPS), armés d’acier et remplis de béton, puis la piscine est habillée d’un liner sur mesure.",
     "p2": "Le résultat : une piscine en béton solide, avec l’isolation intégrée. Le polystyrène garde la chaleur de l’eau et bloque le froid du sol : l’eau chauffe plus vite, reste chaude plus longtemps et la pompe à chaleur travaille moins. La construction est plus rapide et plus simple qu’une piscine maçonnée traditionnelle, et le jour où le liner doit être changé, la piscine retrouve une nouvelle jeunesse en quelques jours.",
     "points": [
       "Murs isolés : une eau plus chaude et moins de frais de chauffage",
@@ -443,7 +438,7 @@
       "Plus rapide à construire qu’une piscine maçonnée traditionnelle",
       "Quatre tailles, avec la profondeur, l’escalier et les options de votre choix"
     ],
-    "cta": "Concevoir votre Thermopool",
+    "cta": "Concevoir votre piscine béton",
     "diagramTitle": "Le mur, en coupe",
     "layers": {
       "ground": "Terrain",
@@ -469,5 +464,50 @@
     "title": "Conditions de vente",
     "updated": "Dernière mise à jour : {date}",
     "draft": "Projet : ces conditions sont en cours de révision et seront finalisées prochainement."
+  },
+  "epPools": {
+    "eyebrow": "Pourquoi une piscine EP",
+    "title": "Une vraie piscine là où le béton serait trop lourd",
+    "points": [
+      {
+        "title": "Légère par nature",
+        "text": "Les murs et le fond sont en polystyrène expansé (EPS), qui pèse une fraction du béton. Une piscine devient ainsi possible sur de nombreux toits-terrasses et étages élevés."
+      },
+      {
+        "title": "Une eau plus chaude",
+        "text": "L’EPS isole de tous les côtés : l’eau garde sa chaleur plus longtemps et la pompe à chaleur travaille moins."
+      },
+      {
+        "title": "Sur mesure",
+        "text": "Chaque piscine est adaptée à votre espace : bassin de plongée, couloir de nage, banquettes, marches ou bord à débordement."
+      },
+      {
+        "title": "La finition de votre choix",
+        "text": "Carrelage, mosaïque de verre, pierre naturelle ou microciment à l’intérieur, et un habillage extérieur assorti à votre terrasse."
+      }
+    ],
+    "processTitle": "De la première visite à la première baignade",
+    "process": [
+      {
+        "title": "Visite technique",
+        "text": "Nous venons mesurer et vérifier la capacité portante, l’accès et les raccordements."
+      },
+      {
+        "title": "Projet et offre",
+        "text": "Vous recevez un plan, un calendrier et une offre ferme."
+      },
+      {
+        "title": "Préparation",
+        "text": "Renforts, plomberie et électricité sont préparés sur place si nécessaire."
+      },
+      {
+        "title": "Installation",
+        "text": "La piscine est construite et installée, à la grue si besoin."
+      },
+      {
+        "title": "Mise en service",
+        "text": "Nous remplissons, testons et vous montrons comment tout fonctionne."
+      }
+    ]
   }
 }

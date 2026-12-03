@@ -12,7 +12,7 @@ const categorySlugs = new Set<string>(categories.map((c) => c.slug));
 /** Category addresses used by earlier versions of this site. */
 const renamed: Record<string, string> = {
   "epp-pools": "/products/ep-pools",
-  "concrete-pools": "/products/thermopool",
+  thermopool: "/products/concrete-pools",
 };
 
 /** Keyword -> page, first match wins (so "spa cover" is a cover, "swim spa" a spa). */
@@ -20,7 +20,8 @@ const rules: [RegExp, string][] = [
   [/sauna|hammam|bastu|vapor|steam|infra/, "/products/saunas-hammam"],
   [/cubierta|cobertor|cover|lamas|persiana|manta|lona|skydd|abdeck|volet|bache|couverture|enrollador/, "/products/pool-covers"],
   [/(^|[^a-z])(swim-?)?spas?([^a-z]|$)|jacuzzi|hidromasaje|hydromassage|hot-?tub|whirlpool|bubbelpool|badtunna|minipiscina/, "/products/spas"],
-  [/thermo/, "/products/thermopool"],
+  [/thermo|hormigon|betong|beton|concrete|de-obra/, "/products/concrete-pools"],
+  [/(^|[^a-z])(eps?|epp|terrace-?pool|terraza|atico|rooftop|takterrass)([^a-z]|$)/, "/products/ep-pools"],
   [/fibra|fibre|fiber|glasfib|poliester|polyester|prefabricad|monobloc/, "/products/fibreglass-pools"],
   [/bomba|heat-?pump|calor|varmepump|warmepumpe|chauffage|calentador/, "/products/heat-pumps"],
   [/robot|limpiafondo|limpiador|cleaner/, "/products/pool-robots"],
