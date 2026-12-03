@@ -68,7 +68,7 @@
       "Professional installation",
       "Aftercare and service"
     ],
-    "builderEyebrow": "Thermopool",
+    "builderEyebrow": "Concrete pools",
     "builderTitle": "Design your own pool",
     "builderText": "Choose the size, depth, stairs, colour and extras. Send us your design and we come back with advice and a personal offer.",
     "builderCta": "Start designing",
@@ -91,15 +91,15 @@
     },
     "ep-pools": {
       "name": "EP pools",
-      "blurb": "Lightweight, insulated pools for terraces and gardens."
+      "blurb": "Lightweight, insulated pools made to measure for roof terraces, balconies, gardens and indoor spaces."
     },
     "fibreglass-pools": {
       "name": "Glass-fibre pools",
       "blurb": "Ready-made glass-fibre pools in many shapes and sizes, quick to install."
     },
-    "thermopool": {
-      "name": "Thermopool",
-      "blurb": "Design your own insulated pool in four sizes and send us your request."
+    "concrete-pools": {
+      "name": "Concrete pools",
+      "blurb": "Design your own concrete pool, built on site in four sizes, and send us your request."
     },
     "heat-pumps": {
       "name": "Heat pumps",
@@ -371,15 +371,9 @@
   "builder": {
     "intro": "Choose a size and the details below and send us your request. We will get back to you with advice and a personal offer. No obligation.",
     "steps": {
-      "size": "Size",
-      "depth": "Depth",
-      "stairs": "Stairs",
-      "finish": "Liner colour",
-      "extras": "Extras",
       "project": "Your project",
       "contact": "Your details"
     },
-    "extrasHint": "Choose as many as you like.",
     "location": "Location",
     "timeframe": "When",
     "notes": "Anything else we should know?",
@@ -393,9 +387,10 @@
     "send": "Send request by email",
     "sendWhatsapp": "Send via WhatsApp",
     "sendNote": "Opens your email or WhatsApp with your choices filled in, ready to send to us.",
-    "subject": "Thermopool request",
-    "greeting": "Hello, I would like an offer for a Thermopool with these choices:",
-    "drawing": "Top view (not to scale)"
+    "subject": "Pool request",
+    "greeting": "Hello, I would like an offer for a pool with these choices:",
+    "drawing": "Top view (not to scale)",
+    "epIntro": "Tell us where the pool will go and roughly how big it should be. We check what your terrace or roof can carry, then come back with advice and a personal offer. No obligation."
   },
   "campaigns": {
     "title": "Campaigns & packages",
@@ -412,5 +407,50 @@
     "title": "Terms of purchase",
     "updated": "Last updated {date}",
     "draft": "Draft: these terms are being reviewed and will be finalised soon."
+  },
+  "epPools": {
+    "eyebrow": "Why an EP pool",
+    "title": "A real pool where a concrete one is too heavy",
+    "points": [
+      {
+        "title": "Light by design",
+        "text": "The walls and floor are built from expanded polystyrene (EPS), which weighs a fraction of concrete. That makes a pool possible on many roof terraces and upper floors."
+      },
+      {
+        "title": "Warmer water",
+        "text": "EPS insulates on all sides, so the water holds its heat longer and a heat pump has less work to do."
+      },
+      {
+        "title": "Made to measure",
+        "text": "Every pool is shaped to fit your space: plunge pool, lap pool, benches, steps or an overflow edge."
+      },
+      {
+        "title": "Your choice of finish",
+        "text": "Tiles, glass mosaic, natural stone or microcement inside, with cladding outside to match your terrace."
+      }
+    ],
+    "processTitle": "From first visit to first swim",
+    "process": [
+      {
+        "title": "Site check",
+        "text": "We visit, measure and check the load capacity, access and connections."
+      },
+      {
+        "title": "Design and offer",
+        "text": "You get a drawing, a timeline and a fixed offer."
+      },
+      {
+        "title": "Preparation",
+        "text": "Any reinforcement, plumbing and electrics are prepared on site."
+      },
+      {
+        "title": "Installation",
+        "text": "The pool is built and installed, by crane if needed."
+      },
+      {
+        "title": "Handover",
+        "text": "We fill, test and show you how everything works."
+      }
+    ]
   }
 }

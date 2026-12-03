@@ -28,7 +28,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     line: pick(s.line, lang),
   }));
   // Categories shown as a typographic index under the photo tiles.
-  const more: CategorySlug[] = ["fibreglass-pools", "thermopool", "ep-pools", "pool-accessories", "pool-renovation-liners", "saunas-hammam"];
+  const more: CategorySlug[] = ["fibreglass-pools", "concrete-pools", "ep-pools", "pool-accessories", "pool-renovation-liners", "saunas-hammam"];
 
   return (
     <>
@@ -56,7 +56,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <Link href={href(lang, "/products")} className="btn btn-light">
                 {dict.hero.ctaProducts} <span className="arrow">→</span>
               </Link>
-              <Link href={href(lang, "/products/thermopool")} className="link-line text-[12px] font-semibold uppercase tracking-[0.18em]">
+              <Link href={href(lang, "/products/concrete-pools")} className="link-line text-[12px] font-semibold uppercase tracking-[0.18em]">
                 {dict.hero.ctaBuilder}
               </Link>
             </div>
@@ -194,7 +194,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <p data-reveal="up" style={d(200)} className="mt-7 max-w-md leading-relaxed text-white/70">
               {h.builderText}
             </p>
-            <Link href={href(lang, "/products/thermopool")} data-reveal="up" style={d(300)} className="btn btn-light mt-10">
+            <Link href={href(lang, "/products/concrete-pools")} data-reveal="up" style={d(300)} className="btn btn-light mt-10">
               {h.builderCta} <span className="arrow">→</span>
             </Link>
           </div>

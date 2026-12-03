@@ -7,7 +7,7 @@ export const categories = [
   { slug: "saunas-hammam", group: "sauna", priority: true, tone: "from-[#6b5546] to-[#a07d63]" },
   { slug: "ep-pools", group: "pool", priority: false, tone: "from-[#1b6a78] to-[#4aa0a8]" },
   { slug: "fibreglass-pools", group: "pool", priority: false, tone: "from-[#14566a] to-[#3b95a3]" },
-  { slug: "thermopool", group: "pool", priority: false, tone: "from-[#3f5d6a] to-[#7f9ba5]" },
+  { slug: "concrete-pools", group: "pool", priority: false, tone: "from-[#3f5d6a] to-[#7f9ba5]" },
   { slug: "heat-pumps", group: "pool-accessories", priority: false, tone: "from-[#7a4b33] to-[#c0805a]" },
   { slug: "pool-robots", group: "pool-accessories", priority: false, tone: "from-[#123a52] to-[#3a7fa0]" },
   { slug: "lighting", group: "pool-accessories", priority: false, tone: "from-[#1a2440] to-[#4a5f9a]" },
@@ -20,8 +20,5 @@ export type CategorySlug = (typeof categories)[number]["slug"];
 /** Top-level product menu items, in menu order. Names live in dict.nav. */
 export const menuGroups = ["pool", "spas", "pool-covers", "pool-accessories", "sauna"] as const;
 export type MenuGroup = (typeof menuGroups)[number];
-
-/** Categories with a pool builder instead of a product list. */
-export const builderCategories: readonly CategorySlug[] = ["thermopool"];
 
 export const getCategory = (slug: string) => categories.find((c) => c.slug === slug);

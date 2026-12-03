@@ -5,7 +5,8 @@ import { notFound } from "next/navigation";
 import { CategoryBrowser } from "@/components/CategoryBrowser";
 import { ContactButtons } from "@/components/ContactButtons";
 import { PoolBuilder } from "@/components/PoolBuilder";
-import { builderCategories, categories, getCategory } from "@/data/categories";
+import { categories, getCategory } from "@/data/categories";
+import { builders } from "@/data/poolBuilder";
 import { categoryImages } from "@/data/home";
 import { productsIn, selectionIn, toCard } from "@/data/products";
 import { hasLocale, href, locales } from "@/i18n/config";
@@ -48,7 +49,7 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
     });
   }
   const seats = [...new Set(items.flatMap((p) => p.seats ?? []))].sort((a, b) => a - b);
-  const isBuilder = builderCategories.includes(cat.slug);
+  const builder = builders[cat.slug];
   const heroImg = categoryImages[cat.slug];
 
   return (
@@ -75,9 +76,11 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
         </div>
       </section>
 
+      {cat.slug === "ep-pools" && <EpPoolsIntro t={dict.epPools} />}
+
       <section className="mx-auto max-w-[90rem] px-5 py-16 md:px-8 md:py-20">
-        {isBuilder ? (
-          <PoolBuilder lang={lang} t={dict.builder} />
+        {builder ? (
+          <PoolBuilder lang={lang} t={dict.builder} config={builder} intro={cat.slug === "ep-pools" ? dict.builder.epIntro : undefined} />
         ) : items.length > 0 ? (
           <CategoryBrowser
             groups={groups}
@@ -98,5 +101,36 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
         )}
       </section>
     </>
+  );
+}
+
+/** What EP pools are and how a project runs. Shown above the EP pool builder. */
+function EpPoolsIntro({ t }: { t: Awaited<ReturnType<typeof getDictionary>>["epPools"] }) {
+  return (
+    <section className="border-b border-line">
+      <div className="mx-auto max-w-[90rem] px-5 py-16 md:px-8 md:py-24">
+        <p data-reveal="up" className="eyebrow">{t.eyebrow}</p>
+        <h2 data-reveal="up" className="mt-4 max-w-3xl font-serif text-4xl leading-[1.05] text-navy md:text-5xl">{t.title}</h2>
+        <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          {t.points.map((p) => (
+            <div key={p.title} data-reveal="up" className="border-t border-line pt-6">
+              <h3 className="font-serif text-2xl text-navy">{p.title}</h3>
+              <p className="mt-3 text-[15px] leading-relaxed text-navy/70">{p.text}</p>
+            </div>
+          ))}
+        </div>
+
+        <h3 data-reveal="up" className="mt-20 font-serif text-3xl text-navy md:text-4xl">{t.processTitle}</h3>
+        <ol className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
+          {t.process.map((s, i) => (
+            <li key={s.title} data-reveal="up">
+              <span className="font-serif text-xl italic text-brass">{String(i + 1).padStart(2, "0")}</span>
+              <p className="mt-2 font-semibold text-navy">{s.title}</p>
+              <p className="mt-1 text-sm leading-relaxed text-navy/65">{s.text}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
   );
 }
