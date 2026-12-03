@@ -209,7 +209,13 @@
     "campaignSubject": "Förfrågan om kampanjen",
     "campaignWhatsapp": "Hej! Jag vill gärna veta mer om kampanjen:",
     "offices": "Våra kontor",
-    "directions": "Vägbeskrivning"
+    "directions": "Vägbeskrivning",
+    "whatsappPlace": "WhatsApp {place}",
+    "whatsappChoose": "Vilket kontor?",
+    "places": {
+      "estepona": "Estepona",
+      "mallorca": "Mallorca"
+    }
   },
   "about": {
     "title": "Om oss",
@@ -412,12 +418,13 @@
     "subject": "Poolförfrågan",
     "greeting": "Hej, jag vill gärna ha ett erbjudande på en pool med dessa val:",
     "drawing": "Vy ovanifrån (ej skalenlig)",
-    "epIntro": "Välj en modell och de tillval du vill ha. Det uppskattade priset uppdateras direkt. Skicka dina val till oss så återkommer vi med en slutlig offert. Helt utan förpliktelser.",
+    "epIntro": "Välj en av modellerna, eller en egen storlek, och de tillval du vill ha. Det uppskattade priset uppdateras direkt. Skicka dina val till oss så återkommer vi med en slutlig offert. Helt utan förpliktelser.",
     "estimate": "Uppskattat pris",
     "exclVat": "exkl. moms",
     "from": "från",
     "planAlt": "Planritning för",
-    "priceNote": "Uppskattat utifrån listpriser, exklusive moms (21 % IVA). Lossning på plats ingår inte. Du får en slutlig offert från oss innan något beställs."
+    "priceNote": "Uppskattat utifrån listpriser, exklusive moms (21 % IVA). Vi sköter leveransen och all logistik. Du får en slutlig offert från oss innan något beställs.",
+    "onRequest": "Pris på förfrågan"
   },
   "saunaOptions": {
     "title": "Inomhus eller utomhus?",
@@ -483,8 +490,8 @@
         "text": "EPS isolerar på alla sidor, så vattnet håller värmen längre och värmepumpen behöver jobba mindre."
       },
       {
-        "title": "Sex färdiga modeller",
-        "text": "Från en plaskpool på 2,3 × 3,6 m till en 6 meter lång pool för några simtag, eller Menorca med glasfönster. Lägg till trappor, bänkar, munstycken och utrustning efter behov."
+        "title": "Sex modeller, eller egna mått",
+        "text": "Från en plaskpool på 2,3 × 3,6 m till 6 meter långa Formentera eller Menorca med glasfönster, eller en pool i dina egna mått."
       },
       {
         "title": "Du väljer ytskiktet",
@@ -494,30 +501,38 @@
     "processTitle": "Från första besöket till första doppet",
     "process": [
       {
-        "title": "Välj din pool",
-        "text": "Välj modell och tillval här nedanför och se det uppskattade priset direkt."
+        "title": "Platsbesök",
+        "text": "Vi tittar på din terrass eller ditt tak: bärförmåga, åtkomst och anslutningar."
       },
       {
-        "title": "Kontroll och offert",
-        "text": "Vi går igenom bärförmåga, åtkomst och anslutningar med dig och skickar en slutlig offert."
+        "title": "Planering och tillstånd",
+        "text": "Varje detalj planeras med en tydlig tidsplan, och vi söker de tillstånd som behövs."
+      },
+      {
+        "title": "Förberedelser",
+        "text": "Eventuell förstärkning och rördragning förbereds på plats."
       },
       {
         "title": "Tillverkning",
-        "text": "Poolen byggs med de tillval du valt."
+        "text": "Poolen byggs i vår egen verkstad, med kvalitetskontroll i varje steg."
       },
       {
-        "title": "Leverans",
-        "text": "Leverans till spanska fastlandet eller Balearerna. Lossning på plats ordnas separat."
+        "title": "Leverans och installation",
+        "text": "Vi levererar och installerar den färdiga poolen, med kran när det behövs."
       },
       {
         "title": "Överlämning",
-        "text": "Poolen ansluts, fylls och testas, och vi visar hur allt fungerar."
+        "text": "Vi fyller och testar allt innan vi lämnar över poolen."
       }
     ],
     "projects": {
       "eyebrow": "Våra projekt",
       "title": "En takterrasspool med havsutsikt",
       "text": "En EP-pool vi byggt på en takterrass: lätt nog för taket, med inbyggda sittplatser, breda trappsteg och kakel med stenkänsla in- och utvändigt."
+    },
+    "warranty": {
+      "title": "35 års konstruktionsgaranti",
+      "text": "På konstruktionen i varje EP-pool vi bygger."
     }
   }
 }

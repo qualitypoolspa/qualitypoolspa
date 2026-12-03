@@ -209,7 +209,13 @@
     "campaignSubject": "Demande concernant l’offre",
     "campaignWhatsapp": "Bonjour ! Je souhaiterais en savoir plus sur l’offre :",
     "offices": "Nos bureaux",
-    "directions": "Itinéraire"
+    "directions": "Itinéraire",
+    "whatsappPlace": "WhatsApp {place}",
+    "whatsappChoose": "Quel bureau ?",
+    "places": {
+      "estepona": "Estepona",
+      "mallorca": "Majorque"
+    }
   },
   "about": {
     "title": "À propos",
@@ -412,12 +418,13 @@
     "subject": "Demande de piscine",
     "greeting": "Bonjour, je souhaiterais une offre pour une piscine avec ces choix :",
     "drawing": "Vue de dessus (pas à l’échelle)",
-    "epIntro": "Choisissez un modèle et les options souhaitées. Le prix estimé se met à jour au fur et à mesure. Envoyez-nous vos choix et nous revenons vers vous avec une offre définitive. Sans engagement.",
+    "epIntro": "Choisissez l’un des modèles, ou des dimensions sur mesure, et les options souhaitées. Le prix estimé se met à jour au fur et à mesure. Envoyez-nous vos choix et nous revenons vers vous avec une offre définitive. Sans engagement.",
     "estimate": "Prix estimé",
     "exclVat": "HT",
     "from": "à partir de",
     "planAlt": "Plan de",
-    "priceNote": "Estimation d’après les prix catalogue, hors TVA (IVA 21 %). Le déchargement sur place n’est pas inclus. Vous recevez notre offre définitive avant toute commande."
+    "priceNote": "Estimation d’après les prix catalogue, hors TVA (IVA 21 %). Nous nous occupons de la livraison et de toute la logistique. Vous recevez notre offre définitive avant toute commande.",
+    "onRequest": "Prix sur demande"
   },
   "saunaOptions": {
     "title": "Intérieur ou extérieur ?",
@@ -483,8 +490,8 @@
         "text": "L’EPS isole de tous les côtés : l’eau garde sa chaleur plus longtemps et la pompe à chaleur travaille moins."
       },
       {
-        "title": "Six modèles prêts à choisir",
-        "text": "Du bassin de 2,3 × 3,6 m à la piscine de 6 m pour quelques brasses, ou la Menorca avec hublot vitré. Ajoutez marches, banquettes, jets et équipements selon vos envies."
+        "title": "Six modèles, ou vos dimensions",
+        "text": "Du bassin de 2,3 × 3,6 m à la Formentera de 6 m ou la Menorca avec hublot vitré, ou une piscine à vos propres dimensions."
       },
       {
         "title": "La finition de votre choix",
@@ -494,30 +501,38 @@
     "processTitle": "De la première visite à la première baignade",
     "process": [
       {
-        "title": "Choisissez votre piscine",
-        "text": "Choisissez modèle et options ci-dessous et voyez le prix estimé immédiatement."
+        "title": "Visite technique",
+        "text": "Nous examinons votre terrasse ou votre toit : capacité portante, accès et raccordements."
       },
       {
-        "title": "Vérification et offre",
-        "text": "Nous vérifions avec vous la capacité portante, l’accès et les raccordements, puis envoyons une offre définitive."
+        "title": "Planification et permis",
+        "text": "Chaque détail est planifié avec un calendrier clair, et nous demandons les autorisations nécessaires."
+      },
+      {
+        "title": "Préparation",
+        "text": "Renforts et plomberie sont préparés sur place si nécessaire."
       },
       {
         "title": "Fabrication",
-        "text": "Votre piscine est construite avec les options choisies."
+        "text": "Votre piscine est construite dans notre propre atelier, avec un contrôle qualité à chaque étape."
       },
       {
-        "title": "Livraison",
-        "text": "Livraison en Espagne continentale ou aux Baléares. Le déchargement sur place est organisé à part."
+        "title": "Livraison et installation",
+        "text": "Nous livrons et installons la piscine terminée, à la grue si besoin."
       },
       {
         "title": "Mise en service",
-        "text": "La piscine est raccordée, remplie et testée, et nous vous montrons comment tout fonctionne."
+        "text": "Nous remplissons et testons tout avant de vous remettre la piscine."
       }
     ],
     "projects": {
       "eyebrow": "Nos réalisations",
       "title": "Une piscine sur le toit avec vue sur la mer",
       "text": "Une piscine EP réalisée sur la terrasse d’un penthouse : assez légère pour le toit, avec assises intégrées, larges marches et carrelage effet pierre à l’intérieur comme à l’extérieur."
+    },
+    "warranty": {
+      "title": "Garantie structure de 35 ans",
+      "text": "Sur la structure de chaque piscine EP que nous construisons."
     }
   }
 }

@@ -124,6 +124,8 @@ const ep: BuilderConfig = {
         { id: "ibiza", label: { en: "Ibiza" }, note: { en: "4.8 × 3.0 m outside · 1.2 m deep", es: "4,8 × 3,0 m exterior · 1,2 m de profundidad", sv: "4,8 × 3,0 m utvändigt · 1,2 m djup", de: "4,8 × 3,0 m außen · 1,2 m tief", fr: "4,8 × 3,0 m hors tout · 1,2 m de profondeur", ru: "4,8 × 3,0 м снаружи · глубина 1,2 м" }, price: 13500, length: 4.8, width: 3.0, image: "/ep-pools/ibiza-3d.webp", plan: "/ep-pools/ibiza-plan.webp" },
         { id: "formentera", label: { en: "Formentera" }, note: { en: "6.0 × 3.0 m outside · 1.2 m deep", es: "6,0 × 3,0 m exterior · 1,2 m de profundidad", sv: "6,0 × 3,0 m utvändigt · 1,2 m djup", de: "6,0 × 3,0 m außen · 1,2 m tief", fr: "6,0 × 3,0 m hors tout · 1,2 m de profondeur", ru: "6,0 × 3,0 м снаружи · глубина 1,2 м" }, price: 16000, length: 6.0, width: 3.0, image: "/ep-pools/formentera-3d.webp", plan: "/ep-pools/formentera-plan.webp" },
         { id: "menorca", label: { en: "Menorca Glass" }, note: { en: "5.6 × 3.0 m outside · 1.2 m deep · glass window", es: "5,6 × 3,0 m exterior · 1,2 m de profundidad · ventana de vidrio", sv: "5,6 × 3,0 m utvändigt · 1,2 m djup · glasfönster", de: "5,6 × 3,0 m außen · 1,2 m tief · Glasfenster", fr: "5,6 × 3,0 m hors tout · 1,2 m de profondeur · hublot vitré", ru: "5,6 × 3,0 м снаружи · глубина 1,2 м · стеклянное окно" }, price: 21500, length: 5.6, width: 3.0, image: "/ep-pools/menorca-3d.webp", plan: "/ep-pools/menorca-plan.webp" },
+        // No price: a custom size is quoted on request.
+        { id: "custom", label: { en: "Custom size", es: "Tamaño a medida", sv: "Egen storlek", de: "Individuelle Größe", fr: "Sur mesure", ru: "Индивидуальный размер" }, note: { en: "Your own measurements, quoted on request", es: "Tus propias medidas, precio a consultar", sv: "Dina egna mått, pris på förfrågan", de: "Ihre eigenen Maße, Preis auf Anfrage", fr: "Vos propres dimensions, prix sur demande", ru: "Ваши размеры, цена по запросу" } },
       ],
     },
     {
@@ -188,7 +190,7 @@ const ep: BuilderConfig = {
       id: "transport",
       title: { en: "Transport", es: "Transporte", sv: "Transport", de: "Transport", fr: "Transport", ru: "Доставка" },
       kind: "choice",
-      hint: { en: "Unloading at the site is not included.", es: "La descarga en obra no está incluida.", sv: "Lossning på plats ingår inte.", de: "Das Abladen vor Ort ist nicht enthalten.", fr: "Le déchargement sur place n’est pas inclus.", ru: "Разгрузка на месте не включена." },
+      hint: { en: "We take care of all the logistics, including a crane if needed.", es: "Nos encargamos de toda la logística, incluida la grúa si hace falta.", sv: "Vi sköter all logistik, även kran om det behövs.", de: "Wir kümmern uns um die gesamte Logistik, bei Bedarf auch um den Kran.", fr: "Nous nous occupons de toute la logistique, grue comprise si nécessaire.", ru: "Мы берём на себя всю логистику, включая кран при необходимости." },
       options: [
         { id: "mainland", label: { en: "Mainland Spain", es: "España peninsular", sv: "Spanska fastlandet", de: "Spanisches Festland", fr: "Espagne continentale", ru: "Материковая Испания" }, price: 1650 },
         { id: "balearic", label: { en: "Balearic Islands", es: "Islas Baleares", sv: "Balearerna", de: "Balearen", fr: "Îles Baléares", ru: "Балеарские острова" }, price: 2650 },

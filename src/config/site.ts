@@ -9,6 +9,8 @@ function formatPhone(raw: string) {
   return raw.trim();
 }
 
+export type WhatsAppLine = "estepona" | "mallorca";
+
 export const site = {
   name: "Quality Pool & Spa",
   /** The legal entity behind the site: shown in the footer and the terms (required by LSSI art. 10). */
@@ -19,9 +21,14 @@ export const site = {
   },
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://qualitypoolspa.es",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "info@qualitypoolspa.es",
-  // Business WhatsApp number (mobile): digits only, international format, no "+".
-  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP ?? "34648126377",
-  whatsappDisplay: formatPhone(process.env.NEXT_PUBLIC_WHATSAPP_DISPLAY ?? process.env.NEXT_PUBLIC_WHATSAPP ?? "34648126377"),
+  /**
+   * WhatsApp, one line per office (the visitor picks one): digits only, international format, no "+".
+   * Estepona = Ana, Mallorca = Maria (see src/config/team.ts). Names come from dict.contact.places.
+   */
+  whatsapp: [
+    { id: "estepona" as WhatsAppLine, number: process.env.NEXT_PUBLIC_WHATSAPP_ESTEPONA ?? "34638959111" },
+    { id: "mallorca" as WhatsAppLine, number: process.env.NEXT_PUBLIC_WHATSAPP_MALLORCA ?? "34648448875" },
+  ].map((l) => ({ ...l, display: formatPhone(l.number) })),
   // Main office line / switchboard, used for "Call us" (tel:) links.
   // Accepts "+34 951 17 38 06" or plain digits like "34951173806".
   phoneDisplay: formatPhone(process.env.NEXT_PUBLIC_PHONE ?? "+34 951 17 38 06"),
@@ -54,3 +61,6 @@ export const site = {
 /** Google Maps directions to an office. */
 export const mapsUrl = (address: readonly string[]) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address.join(", "))}`;
+
+/** The WhatsApp line for an office. */
+export const whatsappLine = (id: WhatsAppLine) => site.whatsapp.find((l) => l.id === id)!;

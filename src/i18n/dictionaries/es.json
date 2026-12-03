@@ -209,7 +209,13 @@
     "campaignSubject": "Consulta sobre la oferta",
     "campaignWhatsapp": "¡Hola! Me gustaría saber más sobre la oferta:",
     "offices": "Nuestras oficinas",
-    "directions": "Cómo llegar"
+    "directions": "Cómo llegar",
+    "whatsappPlace": "WhatsApp {place}",
+    "whatsappChoose": "¿Con qué oficina?",
+    "places": {
+      "estepona": "Estepona",
+      "mallorca": "Mallorca"
+    }
   },
   "about": {
     "title": "Sobre nosotros",
@@ -412,12 +418,13 @@
     "subject": "Solicitud de piscina",
     "greeting": "Hola, me gustaría recibir una oferta para una piscina con estas opciones:",
     "drawing": "Vista superior (no a escala)",
-    "epIntro": "Elige un modelo y las opciones que quieras. El precio estimado se actualiza al instante. Envíanos tu elección y te responderemos con una oferta definitiva. Sin compromiso.",
+    "epIntro": "Elige uno de los modelos, o un tamaño a medida, y las opciones que quieras. El precio estimado se actualiza al instante. Envíanos tu elección y te responderemos con una oferta definitiva. Sin compromiso.",
     "estimate": "Precio estimado",
     "exclVat": "IVA no incluido",
     "from": "desde",
     "planAlt": "Plano de",
-    "priceNote": "Estimación según precios de tarifa, sin IVA (21 %). La descarga en obra no está incluida. Antes de pedir nada, recibes nuestra oferta definitiva."
+    "priceNote": "Estimación según precios de tarifa, sin IVA (21 %). Nos encargamos de la entrega y de toda la logística. Antes de pedir nada, recibes nuestra oferta definitiva.",
+    "onRequest": "Precio a consultar"
   },
   "saunaOptions": {
     "title": "¿Interior o exterior?",
@@ -483,8 +490,8 @@
         "text": "El EPS aísla por todos los lados, así que el agua conserva el calor más tiempo y la bomba de calor trabaja menos."
       },
       {
-        "title": "Seis modelos ya diseñados",
-        "text": "Desde una minipiscina de 2,3 × 3,6 m hasta una piscina de 6 m para dar unas brazadas, o la Menorca con ventana de vidrio. Añade escalones, bancos, chorros y equipamiento a tu gusto."
+        "title": "Seis modelos, o tus medidas",
+        "text": "Desde una minipiscina de 2,3 × 3,6 m hasta la Formentera de 6 m o la Menorca con ventana de vidrio, o una piscina hecha a tu medida."
       },
       {
         "title": "Tú eliges el acabado",
@@ -494,30 +501,38 @@
     "processTitle": "De la primera visita al primer baño",
     "process": [
       {
-        "title": "Elige tu piscina",
-        "text": "Elige modelo y opciones aquí abajo y ve el precio estimado al momento."
+        "title": "Visita técnica",
+        "text": "Revisamos tu terraza o cubierta: capacidad de carga, acceso y conexiones."
       },
       {
-        "title": "Revisión y oferta",
-        "text": "Revisamos contigo la capacidad de carga, el acceso y las conexiones y te enviamos una oferta definitiva."
+        "title": "Planificación y permisos",
+        "text": "Planificamos cada detalle con un calendario claro y solicitamos los permisos necesarios."
+      },
+      {
+        "title": "Preparación",
+        "text": "Se preparan en obra los refuerzos y la fontanería necesarios."
       },
       {
         "title": "Fabricación",
-        "text": "Tu piscina se construye con las opciones elegidas."
+        "text": "Tu piscina se construye en nuestro propio taller, con controles de calidad en cada fase."
       },
       {
-        "title": "Entrega",
-        "text": "Entrega en la España peninsular o en las Islas Baleares. La descarga en obra se organiza aparte."
+        "title": "Entrega e instalación",
+        "text": "Entregamos e instalamos la piscina terminada, con grúa cuando hace falta."
       },
       {
         "title": "Puesta en marcha",
-        "text": "Conectamos, llenamos y probamos la piscina, y te enseñamos cómo funciona todo."
+        "text": "Llenamos y probamos todo antes de entregarte la piscina."
       }
     ],
     "projects": {
       "eyebrow": "Nuestros proyectos",
       "title": "Una piscina en ático con vistas al mar",
       "text": "Una piscina EP que construimos en la terraza de un ático: lo bastante ligera para la cubierta, con asientos integrados, escalones amplios y cerámica efecto piedra por dentro y por fuera."
+    },
+    "warranty": {
+      "title": "Garantía estructural de 35 años",
+      "text": "Sobre la estructura de cada piscina EP que construimos."
     }
   }
 }

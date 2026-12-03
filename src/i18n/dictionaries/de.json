@@ -209,7 +209,13 @@
     "campaignSubject": "Anfrage zum Angebot",
     "campaignWhatsapp": "Hallo! Ich möchte gern mehr über dieses Angebot erfahren:",
     "offices": "Unsere Büros",
-    "directions": "Route planen"
+    "directions": "Route planen",
+    "whatsappPlace": "WhatsApp {place}",
+    "whatsappChoose": "Welches Büro?",
+    "places": {
+      "estepona": "Estepona",
+      "mallorca": "Mallorca"
+    }
   },
   "about": {
     "title": "Über uns",
@@ -412,12 +418,13 @@
     "subject": "Poolanfrage",
     "greeting": "Hallo, ich hätte gern ein Angebot für einen Pool mit dieser Auswahl:",
     "drawing": "Draufsicht (nicht maßstabsgetreu)",
-    "epIntro": "Wählen Sie ein Modell und die gewünschten Optionen. Der geschätzte Preis wird sofort aktualisiert. Senden Sie uns Ihre Auswahl, und wir melden uns mit einem verbindlichen Angebot. Unverbindlich.",
+    "epIntro": "Wählen Sie eines der Modelle oder eine individuelle Größe und die gewünschten Optionen. Der geschätzte Preis wird sofort aktualisiert. Senden Sie uns Ihre Auswahl, und wir melden uns mit einem verbindlichen Angebot. Unverbindlich.",
     "estimate": "Geschätzter Preis",
     "exclVat": "zzgl. MwSt.",
     "from": "ab",
     "planAlt": "Grundriss von",
-    "priceNote": "Geschätzt nach Listenpreisen, ohne MwSt. (21 % IVA). Das Abladen vor Ort ist nicht enthalten. Vor jeder Bestellung erhalten Sie ein verbindliches Angebot von uns."
+    "priceNote": "Geschätzt nach Listenpreisen, ohne MwSt. (21 % IVA). Wir kümmern uns um die Lieferung und die gesamte Logistik. Vor jeder Bestellung erhalten Sie ein verbindliches Angebot von uns.",
+    "onRequest": "Preis auf Anfrage"
   },
   "saunaOptions": {
     "title": "Drinnen oder draußen?",
@@ -483,8 +490,8 @@
         "text": "EPS dämmt von allen Seiten, das Wasser hält die Wärme länger und die Wärmepumpe hat weniger zu tun."
       },
       {
-        "title": "Sechs fertig geplante Modelle",
-        "text": "Vom Tauchbecken mit 2,3 × 3,6 m bis zum 6 m langen Pool für ein paar Züge, oder der Menorca mit Glasfenster. Stufen, Bänke, Düsen und Technik nach Wunsch."
+        "title": "Sechs Modelle oder Ihre Maße",
+        "text": "Vom Tauchbecken mit 2,3 × 3,6 m bis zum 6 m langen Formentera oder dem Menorca mit Glasfenster, oder ein Pool nach Ihren eigenen Maßen."
       },
       {
         "title": "Ihre Wahl der Oberfläche",
@@ -494,30 +501,38 @@
     "processTitle": "Vom ersten Besuch bis zum ersten Bad",
     "process": [
       {
-        "title": "Pool auswählen",
-        "text": "Wählen Sie unten Modell und Optionen und sehen Sie sofort den geschätzten Preis."
+        "title": "Besichtigung",
+        "text": "Wir prüfen Ihre Terrasse oder Ihr Dach: Tragfähigkeit, Zugang und Anschlüsse."
       },
       {
-        "title": "Prüfung und Angebot",
-        "text": "Wir besprechen Tragfähigkeit, Zugang und Anschlüsse mit Ihnen und senden ein verbindliches Angebot."
+        "title": "Planung und Genehmigungen",
+        "text": "Jedes Detail wird mit einem klaren Zeitplan geplant, und wir beantragen nötige Genehmigungen."
+      },
+      {
+        "title": "Vorbereitung",
+        "text": "Verstärkungen und Leitungen werden vor Ort vorbereitet."
       },
       {
         "title": "Fertigung",
-        "text": "Ihr Pool wird mit den gewählten Optionen gebaut."
+        "text": "Ihr Pool entsteht in unserer eigenen Werkstatt, mit Qualitätskontrolle in jeder Phase."
       },
       {
-        "title": "Lieferung",
-        "text": "Lieferung aufs spanische Festland oder auf die Balearen. Das Abladen vor Ort wird separat organisiert."
+        "title": "Lieferung und Einbau",
+        "text": "Wir liefern und montieren den fertigen Pool, bei Bedarf mit dem Kran."
       },
       {
         "title": "Übergabe",
-        "text": "Der Pool wird angeschlossen, befüllt und getestet, und wir zeigen Ihnen, wie alles funktioniert."
+        "text": "Wir befüllen und testen alles, bevor wir Ihnen den Pool übergeben."
       }
     ],
     "projects": {
       "eyebrow": "Unsere Projekte",
       "title": "Ein Dachterrassenpool mit Meerblick",
       "text": "Ein EP-Pool, den wir auf einer Penthouse-Terrasse gebaut haben: leicht genug fürs Dach, mit eingebauten Sitzbänken, breiten Stufen und Fliesen in Steinoptik innen und außen."
+    },
+    "warranty": {
+      "title": "35 Jahre Garantie auf die Konstruktion",
+      "text": "Für die Konstruktion jedes EP-Pools, den wir bauen."
     }
   }
 }
