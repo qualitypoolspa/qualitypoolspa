@@ -1,4 +1,4 @@
-import { site } from "@/config/site";
+import { site, whatsappLine, type WhatsAppLine } from "@/config/site";
 import type { Dictionary } from "@/i18n/dictionaries";
 
 type Props = {
@@ -36,12 +36,13 @@ export function whatsappHref(
   product?: string,
   url?: string,
   mode: "default" | "consultation" = "default",
+  line: WhatsAppLine = "estepona",
 ) {
   let text = product
     ? `${dict.productWhatsapp} ${product}${url ? ` ${url}` : ""}`
     : dict.whatsappText;
   if (mode === "consultation") text = dict.consultationWhatsapp;
-  return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
+  return `https://wa.me/${whatsappLine(line).number}?text=${encodeURIComponent(text)}`;
 }
 
 export function ContactButtons({ dict, product, url, mode = "default", dark = false, className = "" }: Props) {
@@ -50,14 +51,17 @@ export function ContactButtons({ dict, product, url, mode = "default", dark = fa
       <a className={`btn ${dark ? "btn-light" : "btn-primary"}`} href={emailHref(dict, product, url, mode)}>
         {mode === "consultation" ? dict.consultation : dict.email} <span className="arrow">→</span>
       </a>
-      <a
-        className={`btn ${dark ? "btn-ghost" : "btn-whatsapp"}`}
-        href={whatsappHref(dict, product, url, mode)}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        {dict.whatsapp}
-      </a>
+      {site.whatsapp.map((l) => (
+        <a
+          key={l.id}
+          className={`btn ${dark ? "btn-ghost" : "btn-whatsapp"}`}
+          href={whatsappHref(dict, product, url, mode, l.id)}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {dict.whatsappPlace.replace("{place}", dict.places[l.id])}
+        </a>
+      ))}
     </div>
   );
 }

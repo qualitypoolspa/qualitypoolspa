@@ -33,10 +33,12 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
               contact.phone,
               <span key="p" className="block">
                 <a className="link-line" href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a>
-                <span className="mt-3 block font-sans text-base text-navy/70">
-                  WhatsApp:{" "}
-                  <a className="link-line" href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener">{site.whatsappDisplay}</a>
-                </span>
+                {site.whatsapp.map((l) => (
+                  <span key={l.id} className="mt-3 block font-sans text-base text-navy/70">
+                    WhatsApp {contact.places[l.id]}:{" "}
+                    <a className="link-line" href={`https://wa.me/${l.number}`} target="_blank" rel="noopener">{l.display}</a>
+                  </span>
+                ))}
               </span>,
             ],
             [contact.email, <a key="e" className="link-line break-all" href={`mailto:${site.email}`}>{site.email}</a>],

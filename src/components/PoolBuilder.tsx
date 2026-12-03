@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { site } from "@/config/site";
+import { site, whatsappLine } from "@/config/site";
 import { locations, timeframes, type BuilderConfig, type Option } from "@/data/poolBuilder";
 import { pick, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -87,6 +87,8 @@ export function PoolBuilder({ lang, t, config, intro }: Props) {
   const stepFrom = (s: (typeof steps)[number]) =>
     s.kind === "multi" ? s.options.some((o) => o.priceFrom && (chosen[s.id] ?? []).includes(o.id)) : !!pickedOption(s.id)?.priceFrom;
   const total = steps.reduce((sum, s) => sum + stepTotal(s), 0);
+  // A model without a price (custom size) is quoted on request: no total.
+  const onRequest = priced && steps.some((s) => s.kind === "model" && !pickedOption(s.id)?.price);
   const totalFrom = steps.some(stepFrom);
   const heading = `${product} ${label(steps.find((s) => s.id === config.titleStep)!.options, picked[config.titleStep])}`;
 
@@ -101,7 +103,7 @@ export function PoolBuilder({ lang, t, config, intro }: Props) {
     [t.location, label(locations, location)],
     [t.timeframe, label(timeframes, timeframe)],
   ];
-  const totalText = `${totalFrom ? `${t.from} ` : ""}${eur(total)} ${t.exclVat}`;
+  const totalText = onRequest ? t.onRequest : `${totalFrom ? `${t.from} ` : ""}${eur(total)} ${t.exclVat}`;
 
   const message = () => {
     const lines = [t.greeting, "", heading, ...summary.map(([k, v, price]) => `${k}: ${v}${price ? ` (${price})` : ""}`)];
@@ -124,7 +126,9 @@ export function PoolBuilder({ lang, t, config, intro }: Props) {
   };
   const sendWhatsapp = () => {
     if (!valid()) return;
-    window.open(`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message())}`, "_blank", "noopener");
+    // Mallorca requests go to the Mallorca office, everything else to Estepona.
+    const line = whatsappLine(location === "mallorca" ? "mallorca" : "estepona");
+    window.open(`https://wa.me/${line.number}?text=${encodeURIComponent(message())}`, "_blank", "noopener");
   };
 
   const field = "w-full border-b border-navy/25 bg-transparent px-0 py-3 text-[15px] text-navy outline-none transition focus:border-navy";
@@ -159,14 +163,23 @@ export function PoolBuilder({ lang, t, config, intro }: Props) {
                       onClick={() => setPicked((p) => ({ ...p, [step.id]: o.id }))}
                       className={`group flex flex-col border text-left transition duration-300 ${on ? "border-navy ring-1 ring-navy" : "border-line hover:border-navy"}`}
                     >
-                      {o.image && (
+                      {o.image ? (
                         <span className="relative block aspect-[4/3] bg-white">
                           <Image src={o.image} alt="" fill sizes="(min-width: 1280px) 22vw, (min-width: 640px) 40vw, 90vw" className="object-contain p-3" />
+                        </span>
+                      ) : (
+                        // Custom size: an outline with measuring marks instead of a drawing.
+                        <span className="flex aspect-[4/3] items-center justify-center bg-white" aria-hidden="true">
+                          <svg viewBox="0 0 160 120" className="h-2/3 w-2/3 text-navy/35">
+                            <rect x="30" y="25" width="100" height="70" fill="none" stroke="currentColor" strokeWidth="2" strokeDasharray="6 5" />
+                            <path d="M30 108h100M30 104v8M130 104v8M142 25v70M138 25h8M138 95h8" stroke="currentColor" strokeWidth="1.5" />
+                          </svg>
                         </span>
                       )}
                       <span className={`block flex-1 px-4 py-4 ${on ? "bg-navy text-paper" : ""}`}>
                         <span className="block font-serif text-2xl">{pick(o.label, lang)}</span>
                         {o.note && <span className={`mt-1 block text-xs ${on ? "text-white/70" : "text-navy/60"}`}>{pick(o.note, lang)}</span>}
+                        {priced && !o.price && <span className={`mt-3 block text-sm font-semibold ${on ? "text-[#e0c9a3]" : "text-brass"}`}>{t.onRequest}</span>}
                         {priceTag(o, true) && (
                           <span className={`mt-3 block text-sm font-semibold ${on ? "text-[#e0c9a3]" : "text-brass"}`}>
                             {priceTag(o, true)} <span className="font-normal opacity-70">{t.exclVat}</span>
@@ -324,11 +337,10 @@ export function PoolBuilder({ lang, t, config, intro }: Props) {
               <p className="flex items-baseline justify-between gap-3">
                 <span className="text-sm text-white/60">{t.estimate}</span>
                 <span className="font-serif text-3xl tabular-nums" aria-live="polite">
-                  {totalFrom ? `${t.from} ` : ""}
-                  {eur(total)}
+                  {onRequest ? t.onRequest : `${totalFrom ? `${t.from} ` : ""}${eur(total)}`}
                 </span>
               </p>
-              <p className="mt-1 text-right text-xs text-white/50">{t.exclVat}</p>
+              {!onRequest && <p className="mt-1 text-right text-xs text-white/50">{t.exclVat}</p>}
               <p className="mt-3 text-xs leading-relaxed text-white/45">{t.priceNote}</p>
             </div>
           )}

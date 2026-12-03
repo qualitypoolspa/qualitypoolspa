@@ -209,7 +209,13 @@
     "campaignSubject": "Enquiry about the campaign",
     "campaignWhatsapp": "Hello! I would like to know more about the campaign:",
     "offices": "Our offices",
-    "directions": "Get directions"
+    "directions": "Get directions",
+    "whatsappPlace": "WhatsApp {place}",
+    "whatsappChoose": "Which office?",
+    "places": {
+      "estepona": "Estepona",
+      "mallorca": "Mallorca"
+    }
   },
   "about": {
     "title": "About us",
@@ -412,12 +418,13 @@
     "subject": "Pool request",
     "greeting": "Hello, I would like an offer for a pool with these choices:",
     "drawing": "Top view (not to scale)",
-    "epIntro": "Choose a model and the options you want. The estimated price updates as you go. Send us your choices and we come back with a final offer. No obligation.",
+    "epIntro": "Choose one of the models, or a custom size, and the options you want. The estimated price updates as you go. Send us your choices and we come back with a final offer. No obligation.",
     "estimate": "Estimated price",
     "exclVat": "excl. VAT",
     "from": "from",
     "planAlt": "Floor plan of",
-    "priceNote": "Estimated from list prices, excluding VAT (21% IVA). Unloading on site is not included. You get a final offer from us before anything is ordered."
+    "priceNote": "Estimated from list prices, excluding VAT (21% IVA). We take care of delivery and all the logistics. You get a final offer from us before anything is ordered.",
+    "onRequest": "Price on request"
   },
   "saunaOptions": {
     "title": "Indoor or outdoor?",
@@ -483,8 +490,8 @@
         "text": "EPS insulates on all sides, so the water holds its heat longer and a heat pump has less work to do."
       },
       {
-        "title": "Six ready-designed models",
-        "text": "From a 2.3 × 3.6 m plunge pool to a 6 m pool long enough for a few strokes, or the Menorca with a glass window. Add steps, benches, jets and equipment as you like."
+        "title": "Six models, or your own size",
+        "text": "From a 2.3 × 3.6 m plunge pool to the 6 m Formentera or the Menorca with a glass window, or a pool made to your own measurements."
       },
       {
         "title": "Your choice of finish",
@@ -494,30 +501,38 @@
     "processTitle": "From first visit to first swim",
     "process": [
       {
-        "title": "Choose your pool",
-        "text": "Pick a model and options below and see the estimated price straight away."
+        "title": "Site check",
+        "text": "We look at your terrace or roof: load capacity, access and connections."
       },
       {
-        "title": "Check and offer",
-        "text": "We go through the load capacity, access and connections with you and send a final offer."
+        "title": "Planning and permits",
+        "text": "Every detail is planned, with a clear timeline, and we apply for any permits needed."
+      },
+      {
+        "title": "Preparation",
+        "text": "Any reinforcement and plumbing is prepared on site."
       },
       {
         "title": "Production",
-        "text": "Your pool is built with the options you chose."
+        "text": "Your pool is built in our own workshop, with quality checks at every stage."
       },
       {
-        "title": "Delivery",
-        "text": "Delivered to mainland Spain or the Balearic Islands. Unloading on site is arranged separately."
+        "title": "Delivery and installation",
+        "text": "We deliver and install the finished pool, with a crane when needed."
       },
       {
         "title": "Handover",
-        "text": "The pool is connected, filled and tested, and we show you how everything works."
+        "text": "We fill and test everything before handing your pool over."
       }
     ],
     "projects": {
       "eyebrow": "Our work",
       "title": "A rooftop pool with sea views",
       "text": "An EP pool we built on a penthouse terrace: light enough for the roof, with built-in seating, wide steps and stone-look tiles inside and out."
+    },
+    "warranty": {
+      "title": "35-year structural warranty",
+      "text": "On the structure of every EP pool we build."
     }
   }
 }
