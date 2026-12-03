@@ -92,7 +92,7 @@
     },
     "ep-pools": {
       "name": "Piscinas EP",
-      "blurb": "Piscinas ligeras y aisladas, a medida para áticos, terrazas, balcones, jardines e interiores."
+      "blurb": "Seis modelos de piscina ligeros y aislados para áticos, terrazas y jardines, con precios."
     },
     "fibreglass-pools": {
       "name": "Piscinas de fibra de vidrio",
@@ -412,7 +412,12 @@
     "subject": "Solicitud de piscina",
     "greeting": "Hola, me gustaría recibir una oferta para una piscina con estas opciones:",
     "drawing": "Vista superior (no a escala)",
-    "epIntro": "Cuéntanos dónde irá la piscina y qué tamaño aproximado debe tener. Comprobamos cuánto peso soporta tu terraza o cubierta y te respondemos con asesoramiento y una oferta personalizada. Sin compromiso."
+    "epIntro": "Elige un modelo y las opciones que quieras. El precio estimado se actualiza al instante. Envíanos tu elección y te responderemos con una oferta definitiva. Sin compromiso.",
+    "estimate": "Precio estimado",
+    "exclVat": "IVA no incluido",
+    "from": "desde",
+    "planAlt": "Plano de",
+    "priceNote": "Estimación según precios de tarifa, sin IVA (21 %). La descarga en obra no está incluida. Antes de pedir nada, recibes nuestra oferta definitiva."
   },
   "saunaOptions": {
     "title": "¿Interior o exterior?",
@@ -478,35 +483,35 @@
         "text": "El EPS aísla por todos los lados, así que el agua conserva el calor más tiempo y la bomba de calor trabaja menos."
       },
       {
-        "title": "A medida",
-        "text": "Cada piscina se adapta a tu espacio: minipiscina, piscina de nado, bancos, escalones o borde desbordante."
+        "title": "Seis modelos ya diseñados",
+        "text": "Desde una minipiscina de 2,3 × 3,6 m hasta una piscina de 6 m para dar unas brazadas, o la Menorca con ventana de vidrio. Añade escalones, bancos, chorros y equipamiento a tu gusto."
       },
       {
         "title": "Tú eliges el acabado",
-        "text": "Azulejo, gresite, piedra natural o microcemento por dentro, y un revestimiento exterior a juego con tu terraza."
+        "text": "Cerámica por dentro, en la coronación y por fuera, o ambas, a juego con tu terraza."
       }
     ],
     "processTitle": "De la primera visita al primer baño",
     "process": [
       {
-        "title": "Visita técnica",
-        "text": "Visitamos, medimos y comprobamos la capacidad de carga, el acceso y las conexiones."
+        "title": "Elige tu piscina",
+        "text": "Elige modelo y opciones aquí abajo y ve el precio estimado al momento."
       },
       {
-        "title": "Diseño y oferta",
-        "text": "Recibes un plano, un calendario y una oferta cerrada."
+        "title": "Revisión y oferta",
+        "text": "Revisamos contigo la capacidad de carga, el acceso y las conexiones y te enviamos una oferta definitiva."
       },
       {
-        "title": "Preparación",
-        "text": "Se preparan en obra los refuerzos, la fontanería y la electricidad necesarios."
-      },
-      {
-        "title": "Instalación",
-        "text": "Se construye e instala la piscina, con grúa si hace falta."
+        "title": "Fabricación",
+        "text": "Tu piscina se construye con las opciones elegidas."
       },
       {
         "title": "Entrega",
-        "text": "Llenamos, probamos y te enseñamos cómo funciona todo."
+        "text": "Entrega en la España peninsular o en las Islas Baleares. La descarga en obra se organiza aparte."
+      },
+      {
+        "title": "Puesta en marcha",
+        "text": "Conectamos, llenamos y probamos la piscina, y te enseñamos cómo funciona todo."
       }
     ]
   }

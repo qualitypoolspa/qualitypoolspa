@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { site } from "@/config/site";
 import { locations, timeframes, type BuilderConfig, type Option } from "@/data/poolBuilder";
@@ -13,13 +14,27 @@ const pill = (active: boolean) =>
     active ? "border-navy bg-navy text-paper" : "border-line text-navy hover:border-navy"
   }`;
 
-function Choice({ list, value, onChange, lang }: { list: Option[]; value: string; onChange: (id: string) => void; lang: Locale }) {
+function Choice({
+  list,
+  value,
+  onChange,
+  lang,
+  price,
+}: {
+  list: Option[];
+  value: string;
+  onChange: (id: string) => void;
+  lang: Locale;
+  /** Price label for an option, when the builder shows prices. */
+  price?: (o: Option) => string | null;
+}) {
   return (
     <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
       {list.map((o) => (
         <button key={o.id} type="button" aria-pressed={value === o.id} onClick={() => onChange(o.id)} className={pill(value === o.id)}>
           <span className="block text-sm font-semibold">{pick(o.label, lang)}</span>
           {o.note && <span className={`block text-xs ${value === o.id ? "text-white/70" : "text-navy/55"}`}>{pick(o.note, lang)}</span>}
+          {price?.(o) && <span className={`mt-1 block text-xs font-semibold ${value === o.id ? "text-[#e0c9a3]" : "text-brass"}`}>{price(o)}</span>}
         </button>
       ))}
     </div>
@@ -38,7 +53,7 @@ function Step({ n, title, children }: { n: number; title: string; children: Reac
   );
 }
 
-/** Request builder: the customer picks options per step and sends a request (no prices). */
+/** Request builder: the customer picks options per step and sends a request. Priced builders also show list prices and an estimated total. */
 export function PoolBuilder({ lang, t, config, intro }: Props) {
   const { steps } = config;
   const [picked, setPicked] = useState<Record<string, string>>(() =>
@@ -57,21 +72,40 @@ export function PoolBuilder({ lang, t, config, intro }: Props) {
     return step?.options.find((o) => o.id === picked[stepId]);
   };
   const product = pick(config.product, lang);
+
+  // Prices (priced builders only): list prices in euros excl. VAT.
+  const priced = !!config.priced;
+  const eur = (n: number) => new Intl.NumberFormat(lang, { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(n);
+  const optionPrice = (o: Option) => (o.priceFrom ? `${t.from} ${eur(o.price ?? 0)}` : eur(o.price ?? 0));
+  /** "+€800" on add-ons, "€13,500" on models, nothing on free options. */
+  const priceTag = (o: Option, base = false) =>
+    !priced || !o.price ? null : base ? optionPrice(o) : o.priceFrom ? `+ ${optionPrice(o)}` : `+${eur(o.price)}`;
+  const stepTotal = (s: (typeof steps)[number]) =>
+    s.kind === "multi"
+      ? s.options.filter((o) => (chosen[s.id] ?? []).includes(o.id)).reduce((sum, o) => sum + (o.price ?? 0), 0)
+      : (s.options.find((o) => o.id === picked[s.id])?.price ?? 0);
+  const stepFrom = (s: (typeof steps)[number]) =>
+    s.kind === "multi" ? s.options.some((o) => o.priceFrom && (chosen[s.id] ?? []).includes(o.id)) : !!pickedOption(s.id)?.priceFrom;
+  const total = steps.reduce((sum, s) => sum + stepTotal(s), 0);
+  const totalFrom = steps.some(stepFrom);
   const heading = `${product} ${label(steps.find((s) => s.id === config.titleStep)!.options, picked[config.titleStep])}`;
 
-  const summary: [string, string][] = [
-    ...steps.map((s): [string, string] => [
+  const summary: [string, string, string?][] = [
+    ...steps.map((s): [string, string, string?] => [
       pick(s.title, lang),
       s.kind === "multi"
         ? (chosen[s.id] ?? []).map((id) => label(s.options, id)).join(", ") || t.noneSelected
         : label(s.options, picked[s.id]),
+      priced && stepTotal(s) ? (stepFrom(s) ? `${t.from} ${eur(stepTotal(s))}` : eur(stepTotal(s))) : undefined,
     ]),
     [t.location, label(locations, location)],
     [t.timeframe, label(timeframes, timeframe)],
   ];
+  const totalText = `${totalFrom ? `${t.from} ` : ""}${eur(total)} ${t.exclVat}`;
 
   const message = () => {
-    const lines = [t.greeting, "", heading, ...summary.map(([k, v]) => `${k}: ${v}`)];
+    const lines = [t.greeting, "", heading, ...summary.map(([k, v, price]) => `${k}: ${v}${price ? ` (${price})` : ""}`)];
+    if (priced) lines.push(`${t.estimate}: ${totalText}`);
     if (notes.trim()) lines.push(`${t.notes} ${notes.trim()}`);
     lines.push("", `${t.name}: ${contact.name}`);
     if (contact.email) lines.push(`${t.email}: ${contact.email}`);
@@ -113,8 +147,45 @@ export function PoolBuilder({ lang, t, config, intro }: Props) {
         {steps.map((step, i) => (
           <Step key={step.id} n={i + 1} title={pick(step.title, lang)}>
             {step.hint && <p className="-mt-2 mb-4 text-sm text-navy/55">{pick(step.hint, lang)}</p>}
+            {step.kind === "model" && (
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                {step.options.map((o) => {
+                  const on = picked[step.id] === o.id;
+                  return (
+                    <button
+                      key={o.id}
+                      type="button"
+                      aria-pressed={on}
+                      onClick={() => setPicked((p) => ({ ...p, [step.id]: o.id }))}
+                      className={`group flex flex-col border text-left transition duration-300 ${on ? "border-navy ring-1 ring-navy" : "border-line hover:border-navy"}`}
+                    >
+                      {o.image && (
+                        <span className="relative block aspect-[4/3] bg-white">
+                          <Image src={o.image} alt="" fill sizes="(min-width: 1280px) 22vw, (min-width: 640px) 40vw, 90vw" className="object-contain p-3" />
+                        </span>
+                      )}
+                      <span className={`block flex-1 px-4 py-4 ${on ? "bg-navy text-paper" : ""}`}>
+                        <span className="block font-serif text-2xl">{pick(o.label, lang)}</span>
+                        {o.note && <span className={`mt-1 block text-xs ${on ? "text-white/70" : "text-navy/60"}`}>{pick(o.note, lang)}</span>}
+                        {priceTag(o, true) && (
+                          <span className={`mt-3 block text-sm font-semibold ${on ? "text-[#e0c9a3]" : "text-brass"}`}>
+                            {priceTag(o, true)} <span className="font-normal opacity-70">{t.exclVat}</span>
+                          </span>
+                        )}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
             {step.kind === "choice" && (
-              <Choice list={step.options} value={picked[step.id]} onChange={(id) => setPicked((p) => ({ ...p, [step.id]: id }))} lang={lang} />
+              <Choice
+                list={step.options}
+                value={picked[step.id]}
+                onChange={(id) => setPicked((p) => ({ ...p, [step.id]: id }))}
+                lang={lang}
+                price={(o) => priceTag(o)}
+              />
             )}
             {step.kind === "swatch" && (
               <div className="flex flex-wrap gap-3">
@@ -147,10 +218,11 @@ export function PoolBuilder({ lang, t, config, intro }: Props) {
                         onChange={() => setChosen((c) => ({ ...c, [step.id]: on ? list.filter((x) => x !== o.id) : [...list, o.id] }))}
                         className="h-4 w-4 accent-[#0b1f2a]"
                       />
-                      <span>
+                      <span className="flex-1">
                         {pick(o.label, lang)}
                         {o.note && <span className="block text-xs text-navy/55">{pick(o.note, lang)}</span>}
                       </span>
+                      {priceTag(o) && <span className="text-xs font-semibold text-brass">{priceTag(o)}</span>}
                     </label>
                   );
                 })}
@@ -202,6 +274,19 @@ export function PoolBuilder({ lang, t, config, intro }: Props) {
           <p className="eyebrow !text-[#c2a477]">{t.summary}</p>
           <p className="mt-2 font-serif text-4xl">{heading}</p>
 
+          {pickedOption(config.titleStep)?.plan && (
+            <figure className="mt-5 bg-white p-2">
+              <Image
+                src={pickedOption(config.titleStep)!.plan!}
+                alt={`${t.planAlt} ${heading}`}
+                width={600}
+                height={450}
+                sizes="22rem"
+                className="mx-auto h-auto max-h-32 w-auto"
+              />
+            </figure>
+          )}
+
           {w > 0 && (
           <figure className="mt-5">
             <svg viewBox="0 0 320 170" className="w-full" role="img" aria-label={t.drawing}>
@@ -225,13 +310,28 @@ export function PoolBuilder({ lang, t, config, intro }: Props) {
           )}
 
           <dl className="mt-5 divide-y divide-white/10 text-sm">
-            {summary.map(([k, v]) => (
-              <div key={k} className="grid grid-cols-[6.5rem_1fr] gap-3 py-2">
+            {summary.map(([k, v, price]) => (
+              <div key={k} className={`grid gap-3 py-2 ${priced ? "grid-cols-[6.5rem_1fr_auto]" : "grid-cols-[6.5rem_1fr]"}`}>
                 <dt className="text-white/50">{k}</dt>
                 <dd className="text-white">{v}</dd>
+                {priced && <dd className="text-right tabular-nums text-white/80">{price ?? ""}</dd>}
               </div>
             ))}
           </dl>
+
+          {priced && (
+            <div className="mt-4 border-t border-white/25 pt-4">
+              <p className="flex items-baseline justify-between gap-3">
+                <span className="text-sm text-white/60">{t.estimate}</span>
+                <span className="font-serif text-3xl tabular-nums" aria-live="polite">
+                  {totalFrom ? `${t.from} ` : ""}
+                  {eur(total)}
+                </span>
+              </p>
+              <p className="mt-1 text-right text-xs text-white/50">{t.exclVat}</p>
+              <p className="mt-3 text-xs leading-relaxed text-white/45">{t.priceNote}</p>
+            </div>
+          )}
 
           {error && <p role="alert" className="mt-4 text-sm text-[#f0b4a0]">{t.required}</p>}
           <div className="mt-5 grid gap-3">
