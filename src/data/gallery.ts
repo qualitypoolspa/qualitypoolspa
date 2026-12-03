@@ -14,15 +14,22 @@ export type GalleryItem = {
 };
 
 // To add a project: drop the photo in /public/gallery and add an entry here.
-// TODO(client): replace the sample entries with real installation photos.
+// TODO(client): add the town for each project (shown under the title).
 export const gallery: GalleryItem[] = [
-  { id: "g1", category: "spas", title: { en: "Hot tub on a terrace" }, location: "Marbella", sample: true },
-  { id: "g2", category: "saunas-hammam", title: { en: "Garden barrel sauna" }, location: "Mallorca", sample: true },
-  { id: "g3", category: "pool-covers", title: { en: "Automatic pool cover" }, location: "Costa del Sol", sample: true },
-  { id: "g4", category: "fibreglass-pools", title: { en: "Fibreglass pool installation" }, location: "Marbella", sample: true },
-  { id: "g5", category: "spas", title: { en: "Swim spa by the sea" }, location: "Mallorca", sample: true },
-  { id: "g6", category: "pool-renovation-liners", title: { en: "Renovated pool with new liner" }, location: "Costa del Sol", sample: true },
-  { id: "g7", category: "saunas-hammam", title: { en: "Indoor infrared cabin" }, location: "Marbella", sample: true },
-  { id: "g8", category: "thermopool", title: { en: "Thermopool installation" }, location: "Mallorca", sample: true },
-  { id: "g9", category: "pool-covers", title: { en: "Solar cover in use" }, location: "Costa del Sol", sample: true },
+  { id: "garden-pool-overview", category: "thermopool", title: { en: "Raised garden pool with porcelain cladding" }, image: "/gallery/garden-pool-overview.webp", size: [1600, 1200] },
+  { id: "garden-pool-water", category: "thermopool", title: { en: "Raised garden pool: crystal-clear water" }, image: "/gallery/garden-pool-water.webp", size: [1200, 1600] },
+  { id: "garden-pool-bench", category: "thermopool", title: { en: "Raised garden pool with built-in bench" }, image: "/gallery/garden-pool-bench.webp", size: [1200, 1600] },
+  { id: "garden-pool-jets", category: "thermopool", title: { en: "Raised garden pool with massage jets" }, image: "/gallery/garden-pool-jets.webp", size: [1200, 1600] },
+  { id: "garden-pool-deck", category: "thermopool", title: { en: "Composite deck hiding the plant room" }, image: "/gallery/garden-pool-deck.webp", size: [1200, 1600] },
+  { id: "overflow-pool-garden", category: "thermopool", title: { en: "Tiled overflow pool in a palm garden" }, image: "/gallery/overflow-pool-garden.webp", size: [1200, 1600] },
+  { id: "overflow-pool-steps", category: "thermopool", title: { en: "Overflow pool with tiled steps" }, image: "/gallery/overflow-pool-steps.webp", size: [1200, 1600] },
+  { id: "overflow-pool-channel", category: "thermopool", title: { en: "Overflow edge and balancing channel" }, image: "/gallery/overflow-pool-channel.webp", size: [1200, 1600] },
+  { id: "overflow-pool-edge", category: "thermopool", title: { en: "Overflow pool: glazed tile finish" }, image: "/gallery/overflow-pool-edge.webp", size: [1200, 1600] },
+  { id: "rooftop-pool-bench", category: "thermopool", title: { en: "Rooftop pool with sun bench and steps" }, image: "/gallery/rooftop-pool-bench.webp", size: [1600, 1200] },
+  { id: "rooftop-pool-steps", category: "thermopool", title: { en: "Rooftop pool with sea views" }, image: "/gallery/rooftop-pool-steps.webp", size: [1200, 1600] },
+  { id: "rooftop-pool-interior", category: "thermopool", title: { en: "Rooftop pool: stone tiles and seating" }, image: "/gallery/rooftop-pool-interior.webp", size: [1200, 1600] },
+  { id: "rooftop-pool-above", category: "thermopool", title: { en: "Rooftop pool seen from above" }, image: "/gallery/rooftop-pool-above.webp", size: [1200, 1600] },
+  { id: "plunge-pool-terrace", category: "thermopool", title: { en: "Plunge pool on a covered terrace" }, image: "/gallery/plunge-pool-terrace.webp", size: [1200, 1600] },
+  { id: "plunge-pool-view", category: "thermopool", title: { en: "Plunge pool with mosaic finish" }, image: "/gallery/plunge-pool-view.webp", size: [1200, 1600] },
+  { id: "rooftop-spa", category: "spas", title: { en: "Hot tub installed on a roof terrace" }, image: "/gallery/rooftop-spa.webp", size: [1200, 1600] },
 ];
