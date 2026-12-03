@@ -92,7 +92,7 @@
     },
     "ep-pools": {
       "name": "EP-pooler",
-      "blurb": "Lätta, isolerade pooler måttanpassade för takterrasser, balkonger, trädgårdar och inomhus."
+      "blurb": "Sex lätta, isolerade poolmodeller för takterrasser, balkonger och trädgårdar, med priser."
     },
     "fibreglass-pools": {
       "name": "Glasfiberpooler",
@@ -412,7 +412,12 @@
     "subject": "Poolförfrågan",
     "greeting": "Hej, jag vill gärna ha ett erbjudande på en pool med dessa val:",
     "drawing": "Vy ovanifrån (ej skalenlig)",
-    "epIntro": "Berätta var poolen ska stå och ungefär hur stor den ska vara. Vi kontrollerar vad din terrass eller ditt tak klarar och återkommer med råd och ett personligt erbjudande. Helt utan förpliktelser."
+    "epIntro": "Välj en modell och de tillval du vill ha. Det uppskattade priset uppdateras direkt. Skicka dina val till oss så återkommer vi med en slutlig offert. Helt utan förpliktelser.",
+    "estimate": "Uppskattat pris",
+    "exclVat": "exkl. moms",
+    "from": "från",
+    "planAlt": "Planritning för",
+    "priceNote": "Uppskattat utifrån listpriser, exklusive moms (21 % IVA). Lossning på plats ingår inte. Du får en slutlig offert från oss innan något beställs."
   },
   "saunaOptions": {
     "title": "Inomhus eller utomhus?",
@@ -478,35 +483,35 @@
         "text": "EPS isolerar på alla sidor, så vattnet håller värmen längre och värmepumpen behöver jobba mindre."
       },
       {
-        "title": "Måttanpassad",
-        "text": "Varje pool formas efter din plats: plaskpool, motionspool, bänkar, trappsteg eller överfallskant."
+        "title": "Sex färdiga modeller",
+        "text": "Från en plaskpool på 2,3 × 3,6 m till en 6 meter lång pool för några simtag, eller Menorca med glasfönster. Lägg till trappor, bänkar, munstycken och utrustning efter behov."
       },
       {
         "title": "Du väljer ytskiktet",
-        "text": "Kakel, glasmosaik, natursten eller mikrocement invändigt, och en utvändig beklädnad som matchar terrassen."
+        "text": "Keramik invändigt, på kanten och utvändigt, eller båda, så att det matchar terrassen."
       }
     ],
     "processTitle": "Från första besöket till första doppet",
     "process": [
       {
-        "title": "Platsbesök",
-        "text": "Vi besöker, mäter och kontrollerar bärförmåga, åtkomst och anslutningar."
+        "title": "Välj din pool",
+        "text": "Välj modell och tillval här nedanför och se det uppskattade priset direkt."
       },
       {
-        "title": "Design och offert",
-        "text": "Du får en ritning, en tidsplan och en fast offert."
+        "title": "Kontroll och offert",
+        "text": "Vi går igenom bärförmåga, åtkomst och anslutningar med dig och skickar en slutlig offert."
       },
       {
-        "title": "Förberedelser",
-        "text": "Eventuell förstärkning, rör och el förbereds på plats."
+        "title": "Tillverkning",
+        "text": "Poolen byggs med de tillval du valt."
       },
       {
-        "title": "Installation",
-        "text": "Poolen byggs och installeras, med kran om det behövs."
+        "title": "Leverans",
+        "text": "Leverans till spanska fastlandet eller Balearerna. Lossning på plats ordnas separat."
       },
       {
         "title": "Överlämning",
-        "text": "Vi fyller, testar och visar hur allt fungerar."
+        "text": "Poolen ansluts, fylls och testas, och vi visar hur allt fungerar."
       }
     ]
   }

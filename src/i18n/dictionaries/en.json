@@ -92,7 +92,7 @@
     },
     "ep-pools": {
       "name": "EP pools",
-      "blurb": "Lightweight, insulated pools made to measure for roof terraces, balconies, gardens and indoor spaces."
+      "blurb": "Six lightweight, insulated pool models for roof terraces, balconies and gardens, with prices."
     },
     "fibreglass-pools": {
       "name": "Glass-fibre pools",
@@ -412,7 +412,12 @@
     "subject": "Pool request",
     "greeting": "Hello, I would like an offer for a pool with these choices:",
     "drawing": "Top view (not to scale)",
-    "epIntro": "Tell us where the pool will go and roughly how big it should be. We check what your terrace or roof can carry, then come back with advice and a personal offer. No obligation."
+    "epIntro": "Choose a model and the options you want. The estimated price updates as you go. Send us your choices and we come back with a final offer. No obligation.",
+    "estimate": "Estimated price",
+    "exclVat": "excl. VAT",
+    "from": "from",
+    "planAlt": "Floor plan of",
+    "priceNote": "Estimated from list prices, excluding VAT (21% IVA). Unloading on site is not included. You get a final offer from us before anything is ordered."
   },
   "saunaOptions": {
     "title": "Indoor or outdoor?",
@@ -478,35 +483,35 @@
         "text": "EPS insulates on all sides, so the water holds its heat longer and a heat pump has less work to do."
       },
       {
-        "title": "Made to measure",
-        "text": "Every pool is shaped to fit your space: plunge pool, lap pool, benches, steps or an overflow edge."
+        "title": "Six ready-designed models",
+        "text": "From a 2.3 × 3.6 m plunge pool to a 6 m pool long enough for a few strokes, or the Menorca with a glass window. Add steps, benches, jets and equipment as you like."
       },
       {
         "title": "Your choice of finish",
-        "text": "Tiles, glass mosaic, natural stone or microcement inside, with cladding outside to match your terrace."
+        "text": "Ceramic tiles inside, on the top and outside, or both, to match your terrace."
       }
     ],
     "processTitle": "From first visit to first swim",
     "process": [
       {
-        "title": "Site check",
-        "text": "We visit, measure and check the load capacity, access and connections."
+        "title": "Choose your pool",
+        "text": "Pick a model and options below and see the estimated price straight away."
       },
       {
-        "title": "Design and offer",
-        "text": "You get a drawing, a timeline and a fixed offer."
+        "title": "Check and offer",
+        "text": "We go through the load capacity, access and connections with you and send a final offer."
       },
       {
-        "title": "Preparation",
-        "text": "Any reinforcement, plumbing and electrics are prepared on site."
+        "title": "Production",
+        "text": "Your pool is built with the options you chose."
       },
       {
-        "title": "Installation",
-        "text": "The pool is built and installed, by crane if needed."
+        "title": "Delivery",
+        "text": "Delivered to mainland Spain or the Balearic Islands. Unloading on site is arranged separately."
       },
       {
         "title": "Handover",
-        "text": "We fill, test and show you how everything works."
+        "text": "The pool is connected, filled and tested, and we show you how everything works."
       }
     ]
   }
