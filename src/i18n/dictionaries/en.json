@@ -513,6 +513,11 @@
         "title": "Handover",
         "text": "The pool is connected, filled and tested, and we show you how everything works."
       }
-    ]
+    ],
+    "projects": {
+      "eyebrow": "Our work",
+      "title": "A rooftop pool with sea views",
+      "text": "An EP pool we built on a penthouse terrace: light enough for the roof, with built-in seating, wide steps and stone-look tiles inside and out."
+    }
   }
 }

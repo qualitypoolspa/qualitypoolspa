@@ -513,6 +513,11 @@
         "title": "Übergabe",
         "text": "Der Pool wird angeschlossen, befüllt und getestet, und wir zeigen Ihnen, wie alles funktioniert."
       }
-    ]
+    ],
+    "projects": {
+      "eyebrow": "Unsere Projekte",
+      "title": "Ein Dachterrassenpool mit Meerblick",
+      "text": "Ein EP-Pool, den wir auf einer Penthouse-Terrasse gebaut haben: leicht genug fürs Dach, mit eingebauten Sitzbänken, breiten Stufen und Fliesen in Steinoptik innen und außen."
+    }
   }
 }
