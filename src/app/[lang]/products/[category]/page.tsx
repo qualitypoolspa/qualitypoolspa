@@ -8,11 +8,13 @@ import { PoolBuilder } from "@/components/PoolBuilder";
 import { OutdoorSaunas, SaunaOptions } from "@/components/SaunaOptions";
 import { ConcretePoolIntro } from "@/components/ConcretePoolIntro";
 import { EpPoolsIntro } from "@/components/EpPoolsIntro";
+import { EpPoolsProjects } from "@/components/EpPoolsProjects";
+import { gallery } from "@/data/gallery";
 import { categories, getCategory } from "@/data/categories";
 import { categoryImages } from "@/data/home";
 import { builders } from "@/data/poolBuilder";
 import { toCard } from "@/data/products";
-import { hasLocale, href, locales } from "@/i18n/config";
+import { hasLocale, href, locales, pick } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getCatalog } from "@/lib/catalog";
 import { pageMetadata } from "@/lib/seo";
@@ -91,6 +93,24 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
       </section>
 
       {cat.slug === "ep-pools" && <EpPoolsIntro t={dict.epPools} />}
+      {cat.slug === "ep-pools" && (
+        <EpPoolsProjects
+          t={dict.epPools.projects}
+          labels={dict.gallery}
+          tiles={gallery
+            .filter((g) => g.category === "ep-pools" && g.image)
+            .map((g) => ({
+              id: g.id,
+              category: g.category,
+              title: pick(g.title, lang),
+              location: g.location,
+              image: g.image,
+              width: g.size?.[0] ?? 1200,
+              height: g.size?.[1] ?? 900,
+              tone: cat.tone,
+            }))}
+        />
+      )}
 
       <section className="mx-auto max-w-[90rem] px-5 py-16 md:px-8 md:py-20">
         {isSauna && <SaunaOptions t={dict.saunaOptions} count={items.length} />}

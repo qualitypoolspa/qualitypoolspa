@@ -513,6 +513,11 @@
         "title": "Puesta en marcha",
         "text": "Conectamos, llenamos y probamos la piscina, y te enseñamos cómo funciona todo."
       }
-    ]
+    ],
+    "projects": {
+      "eyebrow": "Nuestros proyectos",
+      "title": "Una piscina en ático con vistas al mar",
+      "text": "Una piscina EP que construimos en la terraza de un ático: lo bastante ligera para la cubierta, con asientos integrados, escalones amplios y cerámica efecto piedra por dentro y por fuera."
+    }
   }
 }

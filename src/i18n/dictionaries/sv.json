@@ -513,6 +513,11 @@
         "title": "Överlämning",
         "text": "Poolen ansluts, fylls och testas, och vi visar hur allt fungerar."
       }
-    ]
+    ],
+    "projects": {
+      "eyebrow": "Våra projekt",
+      "title": "En takterrasspool med havsutsikt",
+      "text": "En EP-pool vi byggt på en takterrass: lätt nog för taket, med inbyggda sittplatser, breda trappsteg och kakel med stenkänsla in- och utvändigt."
+    }
   }
 }

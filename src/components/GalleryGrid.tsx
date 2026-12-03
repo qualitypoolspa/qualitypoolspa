@@ -19,9 +19,11 @@ type Props = {
   items: GalleryTile[];
   filters: { slug: string; name: string }[];
   labels: { all: string; close: string; prev: string; next: string; sample: string };
+  /** Columns on large screens (default 3). */
+  columns?: 3 | 4;
 };
 
-export function GalleryGrid({ items, filters, labels }: Props) {
+export function GalleryGrid({ items, filters, labels, columns = 3 }: Props) {
   const [active, setActive] = useState("all");
   const [open, setOpen] = useState<number | null>(null);
 
@@ -59,7 +61,8 @@ export function GalleryGrid({ items, filters, labels }: Props) {
 
   return (
     <>
-      <div className="flex flex-wrap gap-2" role="tablist">
+      {filters.length > 0 && (
+      <div className="mb-10 flex flex-wrap gap-2" role="tablist">
         {[{ slug: "all", name: labels.all }, ...filters].map((f) => (
           <button
             key={f.slug}
@@ -78,8 +81,9 @@ export function GalleryGrid({ items, filters, labels }: Props) {
           </button>
         ))}
       </div>
+      )}
 
-      <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className={`grid gap-4 sm:grid-cols-2 ${columns === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
         {shown.map((t, i) => (
           <li key={t.id}>
             <button
