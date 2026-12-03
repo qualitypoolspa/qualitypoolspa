@@ -20,7 +20,8 @@
     "campaigns": "Campaigns",
     "terms": "Terms of purchase",
     "contactUs": "Contact us",
-    "viewAll": "View all"
+    "viewAll": "View all",
+    "language": "Language"
   },
   "hero": {
     "eyebrow": "Pools, spas and wellness · Costa del Sol & Mallorca",
@@ -87,7 +88,7 @@
     },
     "saunas-hammam": {
       "name": "Saunas",
-      "blurb": "Indoor saunas for everyday wellness at home."
+      "blurb": "Indoor and outdoor saunas for everyday wellness at home."
     },
     "ep-pools": {
       "name": "EP pools",
@@ -135,11 +136,13 @@
     "infinity-line": "Infinity Line",
     "steel-line": "Steel Line",
     "mosaic-line": "Mosaic Line",
-    "hot-tubs": "More hot tubs",
+    "hot-tubs": "More spas",
     "professional-spas": "Professional spas",
     "accessories": "Spa accessories",
     "slatted-covers": "Slatted covers",
+    "submerged-covers": "Submerged covers",
     "solar-covers": "Bubble covers",
+    "bar-covers": "Bar covers",
     "inverter-heat-pumps": "Inverter heat pumps",
     "on-off-heat-pumps": "Classic heat pumps",
     "large-pool-heat-pumps": "For large pools",
@@ -149,7 +152,21 @@
     "up-to-5m": "Up to 5 m",
     "5-7m": "5 to 7 m",
     "7-9m": "7 to 9 m",
-    "over-9m": "Over 9 m"
+    "over-9m": "Over 9 m",
+    "sauna-alaska": "Alaska",
+    "sauna-komfort": "Komfort",
+    "sauna-polaris": "Polaris",
+    "sauna-olympus": "Olympus",
+    "sauna-panorama": "Panorama",
+    "sauna-family": "Family",
+    "sauna-fenix": "Fenix",
+    "sauna-utu": "Utu",
+    "sauna-urban": "Urban",
+    "sauna-block": "Block",
+    "sauna-ventura": "Ventura",
+    "sauna-variant": "Variant",
+    "sauna-variant-view": "Variant View",
+    "sauna-himalaya": "Himalaya Infra+"
   },
   "products": {
     "title": "Products",
@@ -190,7 +207,9 @@
     "consultationBody": "Hello, I would like to book a private consultation about a project. Preferred location and timing:",
     "consultationWhatsapp": "Hello! I would like to book a private consultation about a project.",
     "campaignSubject": "Enquiry about the campaign",
-    "campaignWhatsapp": "Hello! I would like to know more about the campaign:"
+    "campaignWhatsapp": "Hello! I would like to know more about the campaign:",
+    "offices": "Our offices",
+    "directions": "Get directions"
   },
   "about": {
     "title": "About us",
@@ -202,6 +221,7 @@
       "title": "Meet the team",
       "intro": "The people who will help you from the first idea to the finished installation.",
       "roles": {
+        "generalManager": "General Manager",
         "storeManager": "Store Sales Manager",
         "sales": "Sales",
         "technician": "Technician"
@@ -215,7 +235,9 @@
     "contact": "Contact",
     "rights": "All rights reserved.",
     "guides": "Guides",
-    "locations": "Where we work"
+    "locations": "Where we work",
+    "statementEm": "Wellness from the Swedish West Coast",
+    "statementRest": ", for homes by the Mediterranean."
   },
   "notFound": {
     "title": "Page not found",
@@ -264,7 +286,7 @@
   },
   "guides": {
     "title": "Guides",
-    "intro": "Straightforward advice to help you choose well. Draft content, to be reviewed with the client.",
+    "intro": "Straightforward advice to help you choose well.",
     "read": "Read the guide",
     "seeProducts": "See the products",
     "ctaTitle": "Not sure what suits your home?",
@@ -391,6 +413,41 @@
     "greeting": "Hello, I would like an offer for a pool with these choices:",
     "drawing": "Top view (not to scale)",
     "epIntro": "Tell us where the pool will go and roughly how big it should be. We check what your terrace or roof can carry, then come back with advice and a personal offer. No obligation."
+  },
+  "saunaOptions": {
+    "title": "Indoor or outdoor?",
+    "indoor": "Indoor saunas",
+    "indoorText": "Sauna cabins for a room in your home, a basement or a spa area, from a one-person cabin to family saunas with a glass front.",
+    "indoorCta": "See the {n} models",
+    "outdoor": "Outdoor saunas",
+    "outdoorText": "A sauna of its own in the garden or by the pool: barrel, cube and panoramic saunas built for outdoor use.",
+    "outdoorCta": "Outdoor saunas",
+    "outdoorTitle": "A sauna in the garden",
+    "outdoorBody": "An outdoor sauna stands on its own in the garden or by the pool, a few steps from a cool dip. We supply Harvia's outdoor saunas, from compact barrel and cube saunas to cabins with a large panoramic glass front, with an electric or wood-burning heater. Tell us about your garden and how many people you would like room for, and we will suggest the right model and send you a personal offer, delivery and installation included.",
+    "outdoorPhoto": "Harvia outdoor sauna in a garden"
+  },
+  "concretePoolIntro": {
+    "eyebrow": "New in Spain",
+    "title": "What makes our concrete pools different?",
+    "p1": "Our concrete pools are built the Scandinavian way. The walls are made of insulated blocks of expanded polystyrene (EPS), reinforced with steel and filled with concrete, and the pool is finished with a made-to-measure liner.",
+    "p2": "The result is a solid concrete pool with the insulation built in. The polystyrene keeps the warmth of the water in and the cold of the ground out, so the water heats up faster, stays warm longer and a heat pump has less work to do. It is quicker and simpler to build than a traditional concrete pool, and when the liner one day needs replacing, the pool gets a new look in a few days.",
+    "points": [
+      "Insulated walls: warmer water and lower heating costs",
+      "A reinforced-concrete core: strong and built to last",
+      "A made-to-measure liner in many colours, easy to renew",
+      "Faster to build than a traditional concrete pool",
+      "Four sizes, with your choice of depth, stairs and extras"
+    ],
+    "cta": "Design your concrete pool",
+    "diagramTitle": "The wall, in cross-section",
+    "layers": {
+      "ground": "Ground",
+      "eps": "Insulating EPS block",
+      "concrete": "Reinforced concrete",
+      "liner": "Liner",
+      "water": "Pool water"
+    },
+    "photo": "A liner pool in a garden"
   },
   "campaigns": {
     "title": "Campaigns & packages",

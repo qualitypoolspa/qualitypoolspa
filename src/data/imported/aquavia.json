@@ -2067,8 +2067,29 @@
     "images": [
       {
         "src": "/products/aquavia/tiled-300/1.webp",
-        "width": 1080,
-        "height": 1080
+        "width": 700,
+        "height": 700
+      },
+      {
+        "src": "/products/aquavia/tiled-300/2.webp",
+        "width": 750,
+        "height": 1000
+      },
+      {
+        "src": "/products/aquavia/tiled-300/3.webp",
+        "width": 750,
+        "height": 1000
+      },
+      {
+        "src": "/products/aquavia/tiled-300/4.webp",
+        "width": 1600,
+        "height": 844
+      },
+      {
+        "src": "/products/aquavia/tiled-300/5.webp",
+        "width": 750,
+        "height": 1000,
+        "contain": true
       }
     ],
     "seats": [
@@ -2152,8 +2173,24 @@
     "images": [
       {
         "src": "/products/aquavia/tiled-280/1.webp",
-        "width": 1080,
-        "height": 1080
+        "width": 700,
+        "height": 700
+      },
+      {
+        "src": "/products/aquavia/tiled-280/2.webp",
+        "width": 750,
+        "height": 1000
+      },
+      {
+        "src": "/products/aquavia/tiled-280/3.webp",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "src": "/products/aquavia/tiled-280/4.webp",
+        "width": 750,
+        "height": 1000,
+        "contain": true
       }
     ],
     "seats": [
@@ -2232,8 +2269,29 @@
     "images": [
       {
         "src": "/products/aquavia/tiled-220/1.webp",
+        "width": 700,
+        "height": 700
+      },
+      {
+        "src": "/products/aquavia/tiled-220/2.webp",
+        "width": 750,
+        "height": 1000
+      },
+      {
+        "src": "/products/aquavia/tiled-220/3.webp",
         "width": 1080,
-        "height": 1080
+        "height": 1920
+      },
+      {
+        "src": "/products/aquavia/tiled-220/4.webp",
+        "width": 750,
+        "height": 1000
+      },
+      {
+        "src": "/products/aquavia/tiled-220/5.webp",
+        "width": 750,
+        "height": 1000,
+        "contain": true
       }
     ],
     "seats": [
@@ -2312,8 +2370,24 @@
     "images": [
       {
         "src": "/products/aquavia/tiled-190/1.webp",
+        "width": 700,
+        "height": 700
+      },
+      {
+        "src": "/products/aquavia/tiled-190/2.webp",
+        "width": 750,
+        "height": 1000
+      },
+      {
+        "src": "/products/aquavia/tiled-190/3.webp",
+        "width": 750,
+        "height": 1000,
+        "contain": true
+      },
+      {
+        "src": "/products/aquavia/tiled-190/4.webp",
         "width": 1080,
-        "height": 1080
+        "height": 1920
       }
     ],
     "seats": [

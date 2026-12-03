@@ -1,7 +1,8 @@
 // Adapter for products imported from aquaviaspa.com by scripts/import-aquavia.mjs.
-// Re-run the script to refresh; this file maps its output onto our Product shape.
-import type { Product } from "../products";
+// Re-run the script to refresh; this file maps its output onto our SupplierProduct shape.
+import type { SupplierProduct } from "../products";
 import raw from "../imported/aquavia.json";
+import { spaWording } from "../wording";
 
 type Imported = {
   slug: string;
@@ -19,8 +20,8 @@ const coverPhoto: Record<string, number> = {
   "spa-cube-ergo": 2,
 };
 
-// Consistent naming: "Cube Ergo hot tub" -> "Cube Ergo Hot Tub".
-const tidyName = (s: string) => s.replace(/\bhot tub\b/gi, "Hot Tub").trim();
+// The client calls them spas, never hot tubs: "Cube Ergo hot tub" -> "Cube Ergo Spa".
+const tidyName = (s: string) => spaWording(s).replace(/\bspa$/, "Spa").trim();
 
 // Drop the supplier's own sales phrases ("Request a quote.", "Find out more!") from their descriptions.
 const tidy = (s: string) =>
@@ -32,7 +33,7 @@ const tidy = (s: string) =>
 
 const firstSentence = (s: string) => (s.match(/^.*?[.!?](\s|$)/)?.[0] ?? s).trim();
 
-export const aquaviaProducts: Product[] = (raw as Imported[])
+export const aquaviaProducts: SupplierProduct[] = (raw as Imported[])
   .filter((p) => p.name)
   .map((p) => {
     const description = tidy(p.description);
@@ -49,5 +50,5 @@ export const aquaviaProducts: Product[] = (raw as Imported[])
       description: { en: description },
       specs: p.specs.map((s) => ({ group: { en: s.group }, label: { en: s.label }, value: s.value })),
       images,
-    } satisfies Product;
+    } satisfies SupplierProduct;
   });

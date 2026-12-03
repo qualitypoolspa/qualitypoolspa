@@ -5,12 +5,17 @@ import { notFound } from "next/navigation";
 import { CategoryBrowser } from "@/components/CategoryBrowser";
 import { ContactButtons } from "@/components/ContactButtons";
 import { PoolBuilder } from "@/components/PoolBuilder";
+import { OutdoorSaunas, SaunaOptions } from "@/components/SaunaOptions";
+import { ConcretePoolIntro } from "@/components/ConcretePoolIntro";
+import { EpPoolsIntro } from "@/components/EpPoolsIntro";
 import { categories, getCategory } from "@/data/categories";
-import { builders } from "@/data/poolBuilder";
 import { categoryImages } from "@/data/home";
-import { productsIn, selectionIn, toCard } from "@/data/products";
+import { builders } from "@/data/poolBuilder";
+import { toCard } from "@/data/products";
 import { hasLocale, href, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
+import { getCatalog } from "@/lib/catalog";
+import { pageMetadata } from "@/lib/seo";
 
 export const generateStaticParams = () =>
   locales.flatMap((lang) => categories.map((c) => ({ lang, category: c.slug })));
@@ -20,7 +25,13 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/products/[
   const cat = getCategory(category);
   if (!hasLocale(lang) || !cat) return {};
   const dict = await getDictionary(lang);
-  return { title: dict.categories[cat.slug].name, description: dict.categories[cat.slug].blurb };
+  return pageMetadata({
+    lang,
+    path: `/products/${cat.slug}`,
+    title: dict.categories[cat.slug].name,
+    description: dict.categories[cat.slug].blurb,
+    image: categoryImages[cat.slug] ? { url: categoryImages[cat.slug] } : undefined,
+  });
 }
 
 export default async function CategoryPage({ params }: PageProps<"/[lang]/products/[category]">) {
@@ -28,7 +39,8 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
   const cat = getCategory(category);
   if (!hasLocale(lang) || !cat) notFound();
   const dict = await getDictionary(lang);
-  const items = productsIn(cat.slug);
+  const catalog = await getCatalog();
+  const items = catalog.productsIn(cat.slug);
   const names = dict.collections as Record<string, string>;
 
   // Group by collection in the order defined in the dictionary; ungrouped products last.
@@ -39,7 +51,7 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
     .sort(([a], [b]) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99))
     .map(([key, list]) => ({ key, name: names[key] ?? dict.categories[cat.slug].name, items: list.map((p) => toCard(p, lang)) }));
   // The client's hand-picked models go first (they also stay in their own collection).
-  const selection = selectionIn(cat.slug);
+  const selection = catalog.selectionIn(cat.slug);
   if (selection.length) {
     groups.unshift({
       key: "selection",
@@ -50,6 +62,8 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
   }
   const seats = [...new Set(items.flatMap((p) => p.seats ?? []))].sort((a, b) => a - b);
   const builder = builders[cat.slug];
+  // Saunas: two options, indoor cabins (the list) and outdoor saunas (on request, below it).
+  const isSauna = cat.slug === "saunas-hammam";
   const heroImg = categoryImages[cat.slug];
 
   return (
@@ -79,20 +93,28 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
       {cat.slug === "ep-pools" && <EpPoolsIntro t={dict.epPools} />}
 
       <section className="mx-auto max-w-[90rem] px-5 py-16 md:px-8 md:py-20">
+        {isSauna && <SaunaOptions t={dict.saunaOptions} count={items.length} />}
         {builder ? (
-          <PoolBuilder lang={lang} t={dict.builder} config={builder} intro={cat.slug === "ep-pools" ? dict.builder.epIntro : undefined} />
+          <>
+            {cat.slug === "concrete-pools" && <ConcretePoolIntro t={dict.concretePoolIntro} />}
+            <div id="design" className="scroll-mt-24">
+              <PoolBuilder lang={lang} t={dict.builder} config={builder} intro={cat.slug === "ep-pools" ? dict.builder.epIntro : undefined} />
+            </div>
+          </>
         ) : items.length > 0 ? (
-          <CategoryBrowser
-            groups={groups}
-            seats={seats}
-            lang={lang}
-            labels={{
-              sample: dict.products.sample,
-              allSizes: dict.products.allSizes,
-              forPeopleShort: dict.products.forPeopleShort,
-              showing: dict.products.showing,
-            }}
-          />
+          <div id={isSauna ? "indoor" : undefined} className="scroll-mt-24">
+            <CategoryBrowser
+              groups={groups}
+              seats={seats}
+              lang={lang}
+              labels={{
+                sample: dict.products.sample,
+                allSizes: dict.products.allSizes,
+                forPeopleShort: dict.products.forPeopleShort,
+                showing: dict.products.showing,
+              }}
+            />
+          </div>
         ) : (
           <div className="max-w-xl">
             <p className="text-navy/75">{dict.products.empty}</p>
@@ -100,37 +122,7 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
           </div>
         )}
       </section>
+      {isSauna && <OutdoorSaunas t={dict.saunaOptions} contact={dict.contact} />}
     </>
-  );
-}
-
-/** What EP pools are and how a project runs. Shown above the EP pool builder. */
-function EpPoolsIntro({ t }: { t: Awaited<ReturnType<typeof getDictionary>>["epPools"] }) {
-  return (
-    <section className="border-b border-line">
-      <div className="mx-auto max-w-[90rem] px-5 py-16 md:px-8 md:py-24">
-        <p data-reveal="up" className="eyebrow">{t.eyebrow}</p>
-        <h2 data-reveal="up" className="mt-4 max-w-3xl font-serif text-4xl leading-[1.05] text-navy md:text-5xl">{t.title}</h2>
-        <div className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-          {t.points.map((p) => (
-            <div key={p.title} data-reveal="up" className="border-t border-line pt-6">
-              <h3 className="font-serif text-2xl text-navy">{p.title}</h3>
-              <p className="mt-3 text-[15px] leading-relaxed text-navy/70">{p.text}</p>
-            </div>
-          ))}
-        </div>
-
-        <h3 data-reveal="up" className="mt-20 font-serif text-3xl text-navy md:text-4xl">{t.processTitle}</h3>
-        <ol className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
-          {t.process.map((s, i) => (
-            <li key={s.title} data-reveal="up">
-              <span className="font-serif text-xl italic text-brass">{String(i + 1).padStart(2, "0")}</span>
-              <p className="mt-2 font-semibold text-navy">{s.title}</p>
-              <p className="mt-1 text-sm leading-relaxed text-navy/65">{s.text}</p>
-            </li>
-          ))}
-        </ol>
-      </div>
-    </section>
   );
 }
