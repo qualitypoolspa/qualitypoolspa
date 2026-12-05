@@ -463,14 +463,15 @@
   },
   "campaigns": {
     "title": "Campaigns & packages",
-    "intro": "Current offers and package deals on pools, spas and covers. Ask us for the details and a personal quote.",
+    "intro": "Current offers and package deals on spas, pool covers and saunas. Ask us for the details and a personal quote.",
     "includes": "Included",
     "validUntil": "Valid until {date}",
     "ask": "Ask about this offer",
     "sample": "Sample",
     "empty": "There are no campaigns right now. Ask us about package deals for your project.",
     "bar": "Planning a pool or spa?",
-    "barLink": "Ask us about our current campaigns"
+    "barLink": "Ask us about our current campaigns",
+    "badge": "Campaign"
   },
   "terms": {
     "title": "Terms of purchase",

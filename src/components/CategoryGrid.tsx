@@ -1,15 +1,28 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Poster } from "@/components/Poster";
+import type { Campaign } from "@/data/campaigns";
 import { categories, type CategorySlug } from "@/data/categories";
 import { categoryImages } from "@/data/home";
-import { href, type Locale } from "@/i18n/config";
+import { href, pick, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { getCatalog } from "@/lib/catalog";
 
-type Props = { slug: CategorySlug; lang: Locale; dict: Dictionary; className?: string; large?: boolean; delay?: number };
+type Props = {
+  slug: CategorySlug;
+  lang: Locale;
+  dict: Dictionary;
+  className?: string;
+  large?: boolean;
+  delay?: number;
+  /** Shows the campaign's poster (uncropped) instead of the category photo, linking to the offer. */
+  campaign?: Campaign;
+};
 
 /** A category tile: photo with a wipe-in reveal, or a typographic tile when there's no photo yet. */
-export async function Tile({ slug, lang, dict, className = "", large = false, delay = 0 }: Props) {
+export async function Tile({ slug, lang, dict, className = "", large = false, delay = 0, campaign }: Props) {
+  if (campaign?.image) return <CampaignTile slug={slug} lang={lang} dict={dict} className={className} delay={delay} campaign={campaign} />;
+
   const img = categoryImages[slug];
   const count = (await getCatalog()).productsIn(slug).length;
   const name = dict.categories[slug].name;
@@ -58,6 +71,32 @@ export async function Tile({ slug, lang, dict, className = "", large = false, de
         <span
           aria-hidden="true"
           className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/50 transition duration-500 group-hover:bg-white group-hover:text-navy"
+        >
+          →
+        </span>
+      </div>
+    </Link>
+  );
+}
+
+/** A category's campaign poster with its name underneath; links to the offer on the campaigns page. */
+function CampaignTile({ slug, lang, dict, className = "", delay = 0, campaign }: Omit<Props, "large"> & { campaign: Campaign }) {
+  return (
+    <Link
+      href={href(lang, `/campaigns#${campaign.slug}`)}
+      data-reveal="up"
+      style={{ "--d": `${delay}ms` } as React.CSSProperties}
+      className={`group block ${className}`}
+    >
+      <Poster src={campaign.image!} alt={pick(campaign.title, lang)} sizes="(min-width: 768px) 33vw, 100vw" className="aspect-square" zoom />
+      <div className="flex items-end justify-between gap-4 pt-5">
+        <div>
+          <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-brass">{dict.campaigns.badge}</span>
+          <h3 className="mt-1 font-serif text-3xl text-navy md:text-4xl">{dict.categories[slug].name}</h3>
+        </div>
+        <span
+          aria-hidden="true"
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-navy/30 text-navy transition duration-500 group-hover:bg-navy group-hover:text-paper"
         >
           →
         </span>

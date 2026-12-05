@@ -463,14 +463,15 @@
   },
   "campaigns": {
     "title": "Angebote & Pakete",
-    "intro": "Aktuelle Angebote und Paketpreise für Pools, Whirlpools und Abdeckungen. Fragen Sie uns nach den Details und einem persönlichen Angebot.",
+    "intro": "Aktuelle Angebote und Paketpreise für Whirlpools, Poolabdeckungen und Saunen. Fragen Sie uns nach den Details und einem persönlichen Angebot.",
     "includes": "Enthalten",
     "validUntil": "Gültig bis {date}",
     "ask": "Zu diesem Angebot anfragen",
     "sample": "Beispiel",
     "empty": "Zurzeit gibt es keine Angebote. Fragen Sie uns nach Paketen für Ihr Projekt.",
     "bar": "Planen Sie einen Pool oder Whirlpool?",
-    "barLink": "Fragen Sie nach unseren aktuellen Angeboten"
+    "barLink": "Fragen Sie nach unseren aktuellen Angeboten",
+    "badge": "Aktion"
   },
   "terms": {
     "title": "Kaufbedingungen",

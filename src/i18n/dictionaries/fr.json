@@ -463,14 +463,15 @@
   },
   "campaigns": {
     "title": "Offres & packs",
-    "intro": "Offres du moment et packs pour piscines, spas et couvertures. Demandez-nous les détails et un devis personnalisé.",
+    "intro": "Offres du moment et packs pour spas, couvertures de piscine et saunas. Demandez-nous les détails et un devis personnalisé.",
     "includes": "Inclus",
     "validUntil": "Valable jusqu’au {date}",
     "ask": "Se renseigner sur cette offre",
     "sample": "Exemple",
     "empty": "Aucune offre en ce moment. Demandez-nous des packs pour votre projet.",
     "bar": "Vous préparez une piscine ou un spa ?",
-    "barLink": "Découvrez nos offres du moment"
+    "barLink": "Découvrez nos offres du moment",
+    "badge": "Promotion"
   },
   "terms": {
     "title": "Conditions de vente",

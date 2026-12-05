@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/PageHero";
+import { Poster } from "@/components/Poster";
 import { ContactButtons } from "@/components/ContactButtons";
 import { site } from "@/config/site";
 import { activeCampaigns } from "@/data/campaigns";
@@ -33,11 +33,10 @@ export default async function CampaignsPage({ params }: PageProps<"/[lang]/campa
             {list.map((c) => {
               const title = pick(c.title, lang);
               return (
-                <article key={c.slug} data-reveal="up">
+                <article key={c.slug} id={c.slug} data-reveal="up" className="scroll-mt-32">
                   {c.image && (
-                    <div data-reveal="img" className="relative aspect-[16/10] overflow-hidden bg-sand"><div className="absolute inset-0"><div className="absolute inset-0">
-                      <Image src={c.image} alt="" fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
-                      </div></div>
+                    <div data-reveal="img" className="relative">
+                      <Poster src={c.image} alt={title} sizes="(min-width: 768px) 50vw, 100vw" className="aspect-square" />
                       {c.sample && (
                         <span className="absolute left-3 top-3 bg-paper px-2 py-1 text-[10px] font-semibold uppercase tracking-wider text-navy">
                           {t.sample}

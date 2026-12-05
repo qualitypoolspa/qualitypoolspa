@@ -8,6 +8,7 @@ import { HeroSlideshow } from "@/components/HeroSlideshow";
 import { ProductCard } from "@/components/ProductCard";
 import { Rail } from "@/components/Rail";
 import { site } from "@/config/site";
+import { campaignFor } from "@/data/campaigns";
 import type { CategorySlug } from "@/data/categories";
 import { brands, heroSlides } from "@/data/home";
 import { toCard } from "@/data/products";
@@ -39,6 +40,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     line: pick(s.line, lang),
   }));
   // Categories shown as a typographic index under the photo tiles.
+  // Campaign tiles at the top of the collection: spas, pool covers and saunas, when they have one.
+  const campaigns = (["spas", "pool-covers", "saunas-hammam"] as const).map(campaignFor).filter((c) => !!c);
   const more: CategorySlug[] = ["fibreglass-pools", "concrete-pools", "ep-pools", "pool-accessories", "pool-renovation-liners", "saunas-hammam"];
 
   return (
@@ -118,9 +121,17 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             {h.viewAll} →
           </Link>
         </div>
+        {/* Categories with a running campaign show its poster (src/data/campaigns.ts); the others their photo. */}
+        {campaigns.length > 0 && (
+          <div className="mb-12 grid gap-x-4 gap-y-10 md:grid-cols-3">
+            {campaigns.map((c, i) => (
+              <Tile key={c.slug} slug={c.category!} lang={lang} dict={dict} campaign={c} delay={i * 120} />
+            ))}
+          </div>
+        )}
         <div className="grid gap-4 md:grid-cols-12">
-          <Tile slug="spas" lang={lang} dict={dict} large className="h-[30rem] md:col-span-7 md:h-[40rem]" />
-          <Tile slug="pool-covers" lang={lang} dict={dict} large className="h-[30rem] md:col-span-5 md:h-[40rem]" delay={120} />
+          {!campaignFor("spas") && <Tile slug="spas" lang={lang} dict={dict} large className="h-[30rem] md:col-span-7 md:h-[40rem]" />}
+          {!campaignFor("pool-covers") && <Tile slug="pool-covers" lang={lang} dict={dict} large className="h-[30rem] md:col-span-5 md:h-[40rem]" delay={120} />}
           <Tile slug="heat-pumps" lang={lang} dict={dict} className="h-[24rem] md:col-span-4" />
           <Tile slug="lighting" lang={lang} dict={dict} className="h-[24rem] md:col-span-4" delay={120} />
           <Tile slug="pool-robots" lang={lang} dict={dict} className="h-[24rem] md:col-span-4" delay={240} />

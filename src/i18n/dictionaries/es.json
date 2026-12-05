@@ -463,14 +463,15 @@
   },
   "campaigns": {
     "title": "Ofertas y paquetes",
-    "intro": "Ofertas actuales y paquetes de piscinas, spas y cubiertas. Pídenos los detalles y un presupuesto personalizado.",
+    "intro": "Ofertas actuales y paquetes de spas, cubiertas de piscina y saunas. Pídenos los detalles y un presupuesto personalizado.",
     "includes": "Incluye",
     "validUntil": "Válido hasta el {date}",
     "ask": "Pregunta por esta oferta",
     "sample": "Ejemplo",
     "empty": "Ahora mismo no hay ofertas. Pregúntanos por paquetes para tu proyecto.",
     "bar": "¿Planeas una piscina o un spa?",
-    "barLink": "Pregúntanos por nuestras ofertas actuales"
+    "barLink": "Pregúntanos por nuestras ofertas actuales",
+    "badge": "Oferta"
   },
   "terms": {
     "title": "Condiciones de compra",

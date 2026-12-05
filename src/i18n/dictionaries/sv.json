@@ -463,14 +463,15 @@
   },
   "campaigns": {
     "title": "Kampanjer & paket",
-    "intro": "Aktuella erbjudanden och paketpriser på pooler, spabad och poolskydd. Fråga oss om detaljerna och en personlig offert.",
+    "intro": "Aktuella erbjudanden och paketpriser på spabad, poolskydd och bastur. Fråga oss om detaljerna och en personlig offert.",
     "includes": "Ingår",
     "validUntil": "Gäller till och med {date}",
     "ask": "Fråga om erbjudandet",
     "sample": "Exempel",
     "empty": "Just nu finns inga kampanjer. Fråga oss om paketpriser för ditt projekt.",
     "bar": "Planerar du en pool eller ett spabad?",
-    "barLink": "Fråga oss om våra aktuella kampanjer"
+    "barLink": "Fråga oss om våra aktuella kampanjer",
+    "badge": "Kampanj"
   },
   "terms": {
     "title": "Köpvillkor",
