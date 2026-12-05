@@ -232,7 +232,8 @@
         "sales": "Verkauf",
         "technician": "Techniker"
       },
-      "call": "Anrufen:"
+      "call": "Anrufen:",
+      "languages": "Sprachen"
     }
   },
   "footer": {

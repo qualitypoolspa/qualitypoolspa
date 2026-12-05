@@ -45,5 +45,6 @@ export const categoryImages: Record<string, string> = {
   // The rooftop pool is an EP pool (confirmed by the client).
   "concrete-pools": "/gallery/overflow-pool-garden.webp",
   "ep-pools": "/gallery/rooftop-pool-bench.webp",
+  "fibreglass-pools": "/site/fibreglass-pool.webp",
   "saunas-hammam": "/products/harvia/utu-vision-medium/2.webp",
 };

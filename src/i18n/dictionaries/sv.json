@@ -232,7 +232,8 @@
         "sales": "Säljare",
         "technician": "Tekniker"
       },
-      "call": "Ring"
+      "call": "Ring",
+      "languages": "Språk"
     }
   },
   "footer": {

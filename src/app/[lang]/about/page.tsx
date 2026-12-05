@@ -30,7 +30,7 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
           <p>{about.text3}</p>
         </div>
       </section>
-      <TeamSection dict={about.team} />
+      <TeamSection dict={about.team} lang={lang} />
     </>
   );
 }

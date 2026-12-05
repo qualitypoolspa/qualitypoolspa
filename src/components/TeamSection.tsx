@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { team } from "@/config/team";
+import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 
 type TeamDict = Dictionary["about"]["team"];
@@ -7,7 +8,13 @@ type TeamDict = Dictionary["about"]["team"];
 // Same backdrop as the prepared photos, so a member without a photo still matches.
 const backdrop = "radial-gradient(ellipse 70% 45% at 50% 30%, rgba(255,255,255,0.35), transparent 70%), linear-gradient(#f1ede5, #ddd4c4)";
 
-export function TeamSection({ dict }: { dict: TeamDict }) {
+export function TeamSection({ dict, lang }: { dict: TeamDict; lang: Locale }) {
+  // Language names in the page's language, e.g. "Spanish" on /en, "spanska" on /sv.
+  const names = new Intl.DisplayNames([lang], { type: "language" });
+  const language = (code: string) => {
+    const name = names.of(code) ?? code;
+    return name.charAt(0).toLocaleUpperCase(lang) + name.slice(1);
+  };
   return (
     <section className="mx-auto max-w-[90rem] px-5 pb-28 md:px-8">
       <div className="border-t border-line pt-16 md:pt-20">
@@ -40,6 +47,12 @@ export function TeamSection({ dict }: { dict: TeamDict }) {
               {m.location ? ` · ${m.location}` : ""}
             </p>
             <h3 className="mt-2 font-serif text-2xl text-navy md:text-3xl">{m.name}</h3>
+            {m.languages && m.languages.length > 0 && (
+              <p className="mt-2 text-sm text-navy/70">
+                <span className="sr-only">{dict.languages}: </span>
+                {m.languages.map(language).join(" · ")}
+              </p>
+            )}
             {m.phone && (
               <a href={`tel:${m.phone.replace(/[^\d+]/g, "")}`} className="link-line mt-2 inline-block text-sm text-navy/70" aria-label={`${dict.call} ${m.name}, ${m.phone}`}>
                 {m.phone}

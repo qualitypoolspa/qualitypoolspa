@@ -232,7 +232,8 @@
         "sales": "Ventas",
         "technician": "Técnico"
       },
-      "call": "Llamar a"
+      "call": "Llamar a",
+      "languages": "Idiomas"
     }
   },
   "footer": {
