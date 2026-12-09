@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Quality Pool & Spa",
-    "description": "Piscinas, spas, saunas y productos de bienestar con asesoramiento personal e instalación local en la Costa del Sol y Mallorca."
+    "description": "Saunas y hammams a medida, piscinas y spas de lujo, hot tubs y reformas en la Costa del Sol y Mallorca. Calidad escandinava, desde la primera idea hasta la instalación profesional."
   },
   "nav": {
     "products": "Productos",
@@ -24,12 +24,13 @@
     "language": "Idioma"
   },
   "hero": {
-    "eyebrow": "Piscinas, spas y bienestar · Costa del Sol y Mallorca",
+    "eyebrow": "Quality Pool & Spa · Costa del Sol y Mallorca",
+    "title": "Saunas y hammams a medida, piscinas y spas de lujo",
     "line1": "Calidad escandinava",
     "line2": "para la vida mediterránea.",
-    "body": "Elegimos, entregamos e instalamos piscinas, spas, cubiertas y saunas para hogares en Marbella, en toda la Costa del Sol y en Mallorca.",
-    "ctaProducts": "Descubre la colección",
-    "ctaBuilder": "Diseña tu propia piscina"
+    "body": "Soluciones wellness a medida, piscinas, hot tubs y reformas. Desde la primera idea hasta la instalación profesional.",
+    "ctaConsult": "Solicita una consulta privada",
+    "ctaProducts": "Descubre la colección"
   },
   "trust": {
     "one": {

@@ -12,6 +12,7 @@ import { campaignFor } from "@/data/campaigns";
 import type { CategorySlug } from "@/data/categories";
 import { brands, heroSlides } from "@/data/home";
 import { toCard } from "@/data/products";
+import { services } from "@/data/services";
 import { hasLocale, href, pick } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getCatalog } from "@/lib/catalog";
@@ -23,8 +24,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]">): Promis
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
-  // "Quality Pool & Spa | Pools, spas and wellness · Costa del Sol & Mallorca"
-  return pageMetadata({ lang, path: "", title: `${dict.meta.title} | ${dict.hero.eyebrow}`, absoluteTitle: true, description: dict.meta.description });
+  // "Quality Pool & Spa | Bespoke Saunas, Hammams, Luxury Pools & Spas"
+  return pageMetadata({ lang, path: "", title: `${dict.meta.title} | ${dict.hero.title}`, absoluteTitle: true, description: dict.meta.description });
 }
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
@@ -54,28 +55,39 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           <p className="fade-in text-[11px] uppercase tracking-[0.24em] text-white/75" style={d(200)}>
             {dict.hero.eyebrow}
           </p>
-          <h1 className="mt-6 max-w-5xl font-serif text-[clamp(3.2rem,8.2vw,8rem)] leading-[0.92]">
+          {/* What we do, said plainly for visitors and search engines; the slogan follows. */}
+          <h1 className="mt-6 max-w-5xl font-serif text-[clamp(2.6rem,6.2vw,6.25rem)] leading-[0.95]">
             <span className="line-mask">
-              <span style={d(300)}>{dict.hero.line1}</span>
-            </span>
-            <span className="line-mask">
-              <em className="font-normal" style={d(450)}>
-                {dict.hero.line2}
-              </em>
+              <span style={d(300)}>{dict.hero.title}</span>
             </span>
           </h1>
+          <p className="fade-in mt-5 font-serif text-[clamp(1.4rem,2.6vw,2.4rem)] italic leading-tight text-white/85" style={d(600)}>
+            {dict.hero.line1} {dict.hero.line2}
+          </p>
           <div className="mt-10 flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
             <p className="fade-in max-w-md text-[15px] leading-relaxed text-white/80" style={d(900)}>
               {dict.hero.body}
             </p>
             <div className="fade-in flex flex-wrap items-center gap-7" style={d(1100)}>
-              <Link href={href(lang, "/products")} className="btn btn-light">
-                {dict.hero.ctaProducts} <span className="arrow">→</span>
+              <Link href={href(lang, "/contact")} className="btn btn-light">
+                {dict.hero.ctaConsult} <span className="arrow">→</span>
               </Link>
-              <Link href={href(lang, "/products/concrete-pools")} className="link-line text-[12px] font-semibold uppercase tracking-[0.18em]">
-                {dict.hero.ctaBuilder}
+              <Link href={href(lang, "/products")} className="link-line text-[12px] font-semibold uppercase tracking-[0.18em]">
+                {dict.hero.ctaProducts}
               </Link>
             </div>
+          </div>
+          <div className="fade-in mt-10 flex flex-col gap-4 border-t border-white/20 pt-6 md:flex-row md:items-center md:justify-between" style={d(1250)}>
+            <ul className="flex flex-wrap gap-x-6 gap-y-2 text-[12px] uppercase tracking-[0.18em] text-white/80">
+              {services.map((s) => (
+                <li key={s.key}>
+                  <Link href={href(lang, `/services#${s.key}`)} className="link-line">
+                    {pick(s.name, lang)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="text-[11px] uppercase tracking-[0.24em] text-white/60">Estepona · Palma de Mallorca</p>
           </div>
         </div>
       </HeroSlideshow>

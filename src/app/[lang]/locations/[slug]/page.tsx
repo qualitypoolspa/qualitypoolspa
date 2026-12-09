@@ -5,6 +5,7 @@ import { PageHero } from "@/components/PageHero";
 import { ContactButtons } from "@/components/ContactButtons";
 import { categories } from "@/data/categories";
 import { locationSlugs, type LocationSlug } from "@/data/content";
+import { hasContent, serviceLabels, servicePages, type Region } from "@/data/services";
 import { hasLocale, href, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { pageMetadata } from "@/lib/seo";
@@ -14,6 +15,9 @@ const locationImages: Record<string, string> = {
   "costa-del-sol": "/products/aquavia/spa-oasis-40/4.webp",
   mallorca: "/products/aquavia/spa-home/3.webp",
 };
+
+/** The region whose local service pages a location page links to. */
+const locationRegion: Record<LocationSlug, Region> = { marbella: "costa-del-sol", "costa-del-sol": "costa-del-sol", mallorca: "mallorca" };
 
 const isLocation = (s: string): s is LocationSlug => (locationSlugs as readonly string[]).includes(s);
 
@@ -33,6 +37,7 @@ export default async function LocationPage({ params }: PageProps<"/[lang]/locati
   const dict = await getDictionary(lang);
   const l = dict.locations.items[slug];
   const main = categories.filter((c) => c.priority);
+  const local = hasContent(lang) ? servicePages.filter((p) => p.region === locationRegion[slug]) : [];
 
   return (
     <>
@@ -49,6 +54,20 @@ export default async function LocationPage({ params }: PageProps<"/[lang]/locati
             </li>
           ))}
         </ul>
+        {hasContent(lang) && local.length > 0 && (
+          <div data-reveal="up" className="mt-16 border-t border-line pt-10">
+            <p className="eyebrow">{serviceLabels[lang].whatWeDo}</p>
+            <ul className="mt-6 grid gap-x-10 gap-y-4 md:grid-cols-2">
+              {local.map((p) => (
+                <li key={p.slug}>
+                  <Link href={href(lang, `/services/${p.slug}`)} className="link-line font-serif text-2xl text-navy">
+                    {p.text[lang].title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </section>
 
       <section className="bg-ink text-white">

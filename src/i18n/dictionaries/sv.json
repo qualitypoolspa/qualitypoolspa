@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Quality Pool & Spa",
-    "description": "Pooler, spabad, bastur och wellnessprodukter med personlig rådgivning och lokal installation på Costa del Sol och Mallorca."
+    "description": "Måttbeställda bastur, hammam, lyxpooler, spabad och renoveringar på Costa del Sol och Mallorca. Skandinavisk kvalitet, från första idé till professionell installation."
   },
   "nav": {
     "products": "Produkter",
@@ -24,12 +24,13 @@
     "language": "Språk"
   },
   "hero": {
-    "eyebrow": "Pool, spa och wellness · Costa del Sol & Mallorca",
+    "eyebrow": "Quality Pool & Spa · Costa del Sol & Mallorca",
+    "title": "Måttbeställda bastur, hammam, lyxpooler och spa",
     "line1": "Skandinavisk kvalitet",
     "line2": "för livet vid Medelhavet.",
-    "body": "Vi väljer ut, levererar och installerar pooler, spabad, poolskydd och bastur för hem i Marbella, längs Costa del Sol och på Mallorca.",
-    "ctaProducts": "Utforska kollektionen",
-    "ctaBuilder": "Designa din egen pool"
+    "body": "Skräddarsydda wellnesslösningar, pooler, badtunnor och renoveringar. Från första idé till professionell installation.",
+    "ctaConsult": "Boka en privat konsultation",
+    "ctaProducts": "Utforska kollektionen"
   },
   "trust": {
     "one": {

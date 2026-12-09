@@ -26,6 +26,8 @@ type PageSeo = {
   image?: { url: string; width?: number; height?: number };
   /** Set for the home page: the title is used as is, without the template. */
   absoluteTitle?: boolean;
+  /** The languages this page exists in, when not all of them (e.g. the local service pages). */
+  available?: readonly Locale[];
 };
 
 /**
@@ -36,10 +38,10 @@ type PageSeo = {
  * - complete Open Graph data for link previews. Next replaces (not merges) a
  *   layout's openGraph when a page sets its own, so each page gets the full set.
  */
-export function pageMetadata({ lang, path, title, description, image, absoluteTitle }: PageSeo): Metadata {
+export function pageMetadata({ lang, path, title, description, image, absoluteTitle, available = locales }: PageSeo): Metadata {
   const url = `/${lang}${path}`;
-  const languages: Record<string, string> = Object.fromEntries(locales.map((l) => [l, `/${l}${path}`]));
-  languages["x-default"] = `/${defaultLocale}${path}`;
+  const languages: Record<string, string> = Object.fromEntries(available.map((l) => [l, `/${l}${path}`]));
+  languages["x-default"] = `/${available.includes(defaultLocale) ? defaultLocale : available[0]}${path}`;
   const fullTitle = title ? (absoluteTitle ? title : `${title} | ${site.name}`) : site.name;
 
   return {
@@ -53,7 +55,7 @@ export function pageMetadata({ lang, path, title, description, image, absoluteTi
       title: fullTitle,
       ...(description ? { description } : {}),
       locale: ogLocale[lang],
-      alternateLocale: locales.filter((l) => l !== lang).map((l) => ogLocale[l]),
+      alternateLocale: available.filter((l) => l !== lang).map((l) => ogLocale[l]),
       images: [image ?? DEFAULT_OG_IMAGE],
     },
   };
@@ -100,3 +102,35 @@ export function businessJsonLd(lang: Locale, description: string) {
 
 /** Serialises JSON-LD for a <script> tag; "<" is escaped so the data can't close the tag. */
 export const jsonLdHtml = (data: unknown) => JSON.stringify(data).replace(/</g, "\\u003c");
+
+/** Questions and answers on a page, for search engines and AI answers (schema.org FAQPage). */
+export const faqJsonLd = (faq: readonly { q: string; a: string }[]) => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+});
+
+/** A service we offer in an area, for search engines (schema.org Service). */
+export function serviceJsonLd({ lang, path, name, description, areas }: { lang: Locale; path: string; name: string; description: string; areas: readonly string[] }) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name,
+    description,
+    url: `${site.url}/${lang}${path}`,
+    provider: { "@type": "Organization", name: site.name, url: site.url, telephone: site.phoneDisplay },
+    areaServed: areas.map((a) => ({ "@type": "Place", name: a })),
+  };
+}
+
+/** A guide article, for search engines (schema.org Article). */
+export const articleJsonLd = ({ lang, path, title, description }: { lang: Locale; path: string; title: string; description: string }) => ({
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: title,
+  description,
+  inLanguage: lang,
+  url: `${site.url}/${lang}${path}`,
+  author: { "@type": "Organization", name: site.name, url: site.url },
+  publisher: { "@type": "Organization", name: site.name, logo: { "@type": "ImageObject", url: `${site.url}/brand/logo.png` } },
+});
