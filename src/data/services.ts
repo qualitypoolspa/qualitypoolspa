@@ -1,15 +1,14 @@
 // What we do, and the local service pages (/[lang]/services/<slug>) for search: one page per
 // service and region, e.g. "custom sauna Marbella". The service overview shows in every
-// language; the local pages are written in English, Spanish and German for now (see
-// contentLocales) and exist only in those languages.
+// language; the local pages are written in the languages in contentLocales and exist only there.
 //
 // TODO(client): add real project references and photos per region, and confirm the towns
 // listed in `areas`. Pages with local projects and photos rank much better.
 import type { CategorySlug } from "@/data/categories";
 import type { Locale, Localized } from "@/i18n/config";
 
-/** Languages the local service pages and the Q&A guides are written in. Next: Swedish. */
-export const contentLocales = ["en", "es", "de"] as const satisfies readonly Locale[];
+/** Languages the local service pages and the Q&A guides are written in. */
+export const contentLocales = ["en", "es", "de", "sv"] as const satisfies readonly Locale[];
 export type ContentLocale = (typeof contentLocales)[number];
 export const hasContent = (lang: Locale): lang is ContentLocale => (contentLocales as readonly string[]).includes(lang);
 
@@ -156,6 +155,19 @@ export const serviceLabels: Record<ContentLocale, { eyebrow: string; areas: stri
     whatWeDo: "Was wir machen",
     localPages: "In Ihrer Region",
   },
+  sv: {
+    eyebrow: "Quality Pool & Spa · {region}",
+    areas: "Här arbetar vi på {region}",
+    faq: "Vanliga frågor",
+    more: "Mer av det vi gör på {region}",
+    guides: "Läs mer",
+    consult: "Boka en privat konsultation",
+    ctaTitle: "Berätta om ditt projekt",
+    ctaText: "Det första samtalet är kostnadsfritt och utan förpliktelser. Vi svarar oftast inom en arbetsdag.",
+    offices: "Showroom i Estepona och Palma de Mallorca",
+    whatWeDo: "Det här gör vi",
+    localPages: "I ditt område",
+  },
 };
 
 /** German says "an der Costa del Sol" but "auf Mallorca": the labels use {region} with the right preposition. */
@@ -219,6 +231,21 @@ export const servicePages: ServicePage[] = [
           { q: "Installieren Sie auch fertige Saunen?", a: "Ja. Neben Maßanfertigungen liefern wir Harvia-Saunakabinen in Standardgrößen, die schneller und günstiger sind." },
         ],
       },
+      sv: {
+        title: "Måttbeställda bastur i Marbella",
+        intro: "Måttbeställda finska bastur för villor och lägenheter i Marbella och längs Costa del Sol, ritade, byggda och installerade av ett och samma team från vårt showroom i Estepona.",
+        sections: [
+          { h: "En bastu byggd för ditt utrymme", p: "En måttbeställd bastu planeras efter rummet eller trädgården den ska stå i: under trappan, i ett källarspa, bredvid poolen eller som en trädgårdsbastu med glasfront mot havet. Vi mäter på plats, ritar lavar, dörr och glas, och väljer aggregat efter rummets volym." },
+          { h: "Trä, glas och aggregat", p: "Interiör i asp, al eller värmebehandlat trä, exteriör i furu eller en finish som matchar huset, glasväggar från golv till tak och elaggregat från Harvia med styrning via app eller panel. Vi förklarar skillnaderna ärligt, också vad som är värt att betala för i ett varmt klimat." },
+          { h: "Byggd för Costa del Sol", p: "Värme och fukt utomhus gör att ventilation och isolering spelar större roll, inte mindre. En utomhusbastu behöver en stabil grund, ett tak som klarar höstregnen och trä som tål sol och salt luft. En inomhusbastu behöver tilluft, frånluft och en rätt dimensionerad elanslutning." },
+          { h: "Från idé till första basturundan", p: "Konsultation och hembesök, en ritning och en offert till fast pris, sedan tillverkning, leverans och installation med elektrikerns intyg. Många kunder kombinerar bastun med ett kallbad, en hammam eller en utomhusdusch; vi planerar hela wellnessdelen tillsammans." },
+        ],
+        faq: [
+          { q: "Hur lång tid tar en måttbeställd bastu?", a: "Oftast några veckor från påskriven offert, beroende på material och byggarbeten. Du får en tidsplan tillsammans med offerten." },
+          { q: "Behöver jag bygglov för en bastu i Marbella?", a: "En bastu inomhus räknas normalt som en inredningsåtgärd, medan en ny byggnad i trädgården kan kräva ett mindre bygglov (licencia de obra menor) eller en declaración responsable hos kommunen. Vi hjälper dig att ta reda på vad som gäller för din fastighet." },
+          { q: "Installerar ni även färdiga bastur?", a: "Ja. Utöver måttbeställda bastur levererar vi Harvia-bastur i standardstorlekar, som går snabbare och är billigare." },
+        ],
+      },
     },
   },
   {
@@ -270,6 +297,21 @@ export const servicePages: ServicePage[] = [
           { q: "Wie viel Platz braucht ein Hamam?", a: "Eine Dampfdusche für ein bis zwei Personen passt auf etwa 1,5 × 1,5 m. Ein Raum mit Bänken für vier Personen braucht rund 2 × 2,5 m, dazu einen kleinen Technikraum für den Generator." },
           { q: "Kann ein bestehendes Bad zum Hamam werden?", a: "Oft ja, wenn sich der Raum vollständig abdichten lässt und Ablauf und Strom verlegt werden können. Das prüfen wir bei einer Besichtigung." },
           { q: "Sind die Betriebskosten hoch?", a: "Der Dampfgenerator erhitzt nur wenig Wasser, die Kosten sind daher moderat. Gute Dämmung und eine dicht schließende Tür machen den größten Unterschied." },
+        ],
+      },
+      sv: {
+        title: "Hammam efter önskemål i Marbella",
+        intro: "Privata hammam och ångbad som ritas och byggs in i villor i Marbella, Benahavís, Estepona och längs hela Costa del Sol.",
+        sections: [
+          { h: "Vad en privat hammam är", p: "En hammam är ett ångbad: runt 40 till 50 °C och nästan 100 % luftfuktighet, mildare för kroppen än en bastu och helt naturligt i ett hem vid Medelhavet. Det kan vara en kompakt ångdusch intill badrummet eller ett eget rum med bänkar för flera personer." },
+          { h: "Så byggs den", p: "Rummet tätas helt och får en ångspärr, taket lutas så att kondens rinner längs väggarna i stället för att droppa, och golvet faller mot en golvbrunn. Ånggeneratorn placeras i ett teknikutrymme intill, och bänkarna kan värmas. Ytskiktet väljer du: mosaik, klinker, marmor eller natursten." },
+          { h: "Detaljer som gör skillnad", p: "Belysning, doftdosering, en kalldusch eller ett handfat med kallt vatten, glasdörrar och ett vilrum påverkar hur hammamen känns. Vi hjälper dig att välja det som passar utrymmet och hur du vill använda den, och samordnar plattsättare, rörmokare och elektriker." },
+          { h: "Ett projekt, ett team", p: "Från första skissen till överlämningen driver vi arbetet som ett projekt. Planerar du samtidigt en bastu, en pool eller en större renovering planerar vi allt tillsammans, så att hantverkare och tidsplan går ihop." },
+        ],
+        faq: [
+          { q: "Hur stor yta behöver en hammam?", a: "En ångdusch för en eller två personer får plats på ungefär 1,5 × 1,5 m. Ett rum med bänkar för fyra personer behöver runt 2 × 2,5 m, plus ett litet teknikutrymme för generatorn." },
+          { q: "Kan ett befintligt badrum göras om till hammam?", a: "Ofta, ja, om rummet kan tätas helt och golvbrunn och el kan dras dit. Det kontrollerar vi vid ett hembesök." },
+          { q: "Är en hammam dyr i drift?", a: "En ånggenerator värmer bara en liten mängd vatten, så driftskostnaden är måttlig. God isolering och en tät dörr gör störst skillnad." },
         ],
       },
     },
@@ -326,6 +368,21 @@ export const servicePages: ServicePage[] = [
           { q: "Betreuen Sie den Whirlpool nach der Installation?", a: "Bei der Übergabe erklären wir die Wasserpflege, danach helfen wir bei Service und Ersatzteilen." },
         ],
       },
+      sv: {
+        title: "Lyxiga spabad och badtunnor i Marbella",
+        intro: "Spabad, badtunnor och swimspa för villor, trädgårdar och takterrasser i Marbella och längs Costa del Sol, levererade och installerade från vårt showroom i Estepona.",
+        sections: [
+          { h: "Ett spabad för hur du lever", p: "Vissa kunder vill ha ett lugnt spabad för två på terrassen, andra ett familjespa vid poolen eller ett swimspa för träning. Vi börjar med hur många som ska använda det, om du föredrar att sitta eller ligga och var det ska stå, och visar sedan modellerna som passar." },
+          { h: "Märken vi litar på", p: "Vi levererar spabad från Aquavia Spa, från kompakta modeller till serierna Exclusive och Signature, tillsammans med trappsteg, lock, pergolor och vattenvård. Du kan se och prova modeller i vårt showroom i Estepona." },
+          { h: "Leverans till villor och takterrasser", p: "På kusten är framkomligheten ofta det svåraste: smala gator, branta uppfarter och takterrasser. Vi går igenom vägen före leveransen, planerar underlag och elanslutning och sköter placering, påfyllning och överlämning." },
+          { h: "Inbyggt eller fristående", p: "Ett spabad kan stå på terrassen, sänkas ned delvis i ett trädäck eller byggas in helt med kakel eller sten. Vi planerar underarbetet och åtkomsten till tekniken, så att service förblir enkel." },
+        ],
+        faq: [
+          { q: "Vad behöver jag ordna före leveransen?", a: "Ett plant, stabilt underlag som bär vikten när spabadet är fyllt, och en egen elanslutning från din elektriker. Vi ger dig de exakta värdena för modellen du väljer." },
+          { q: "Kan ett spabad stå på en takterrass?", a: "Ofta, ja, men konstruktionen måste klara lasten. För takterrasser rekommenderar vi att en arkitekt eller konstruktör gör en kontroll." },
+          { q: "Hjälper ni till med service efter installationen?", a: "Vi går igenom vattenvården vid överlämningen och kan hjälpa till med service och reservdelar efteråt." },
+        ],
+      },
     },
   },
   {
@@ -380,6 +437,21 @@ export const servicePages: ServicePage[] = [
           { q: "Bauen Sie Pools auf Dachterrassen?", a: "Ja, wenn die Statik es zulässt. Dachpools brauchen eine statische Prüfung; EP-Pools eignen sich gut, weil sie leicht und maßgefertigt sind." },
         ],
       },
+      sv: {
+        title: "Poolbygge i Marbella",
+        intro: "Nya pooler och poolrenoveringar för villor i Marbella, Benahavís, Estepona och längs Costa del Sol: betong-, EP- och glasfiberpooler, med poolskydd, värme och teknik.",
+        sections: [
+          { h: "Tre sätt att bygga en pool", p: "En betongpool kan få vilken form som helst, från överfallspooler till små pooler på en terrass. EP-pooler byggs av isolerade paneler efter exakt mått och har lång garanti. Glasfiberpooler levereras i ett stycke och går snabbast att installera. Vi hjälper dig att välja efter tomt, budget och tidsplan." },
+          { h: "Designa din egen", p: "Med vår pooldesigner väljer du storlek, djup, trappa, färg och tillval och skickar oss din design. Vi återkommer med råd och en personlig offert, och besöker tomten för att se över åtkomst, nivåer och teknikrum." },
+          { h: "Bygglov och planering", p: "En ny pool i Andalusien kräver normalt bygglov med ett projekt från en arkitekt eller ingenjör. Vi arbetar med lokala yrkespersoner och hjälper dig att ta fram det kommunen kräver, så att tidsplanen är realistisk från början." },
+          { h: "Teknik och ytskikt", p: "Filtrering, värmepumpar, LED-belysning, automatiska poolskydd och poolrobotar från AstralPool och Zodiac, och ytskikt i kakel, mosaik eller armerad liner. Vi väljer teknik för låga driftskostnader och enkel skötsel." },
+        ],
+        faq: [
+          { q: "Hur lång tid tar det att bygga en pool?", a: "En glasfiberpool kan installeras på några veckor när bygglovet är klart; en betongpool tar oftast några månader. Bygglovet tar ofta längre tid än själva bygget, så börja i god tid." },
+          { q: "Renoverar ni gamla pooler?", a: "Ja. Vi renoverar befintliga pooler med ny armerad liner, ny teknik, belysning och poolskydd, ofta utan att riva den gamla bassängen." },
+          { q: "Kan ni bygga en pool på en takterrass?", a: "Ja, om konstruktionen tillåter det. Pooler på tak kräver en konstruktionsberäkning; EP-pooler är ett bra val eftersom de är lätta och byggs efter mått." },
+        ],
+      },
     },
   },
   {
@@ -432,6 +504,21 @@ export const servicePages: ServicePage[] = [
           { q: "Übernehmen Sie Komplettsanierungen?", a: "Wir konzentrieren uns auf Poolbereiche, Terrassen, Bäder und Wellnessräume und koordinieren die Arbeiten darum herum. Erzählen Sie uns von Ihrem Projekt, und wir sagen Ihnen ehrlich, ob wir das richtige Team sind." },
           { q: "Können Sie die Arbeiten betreuen, während ich im Ausland bin?", a: "Ja. Viele unserer Kunden leben einen Teil des Jahres anderswo. Wir dokumentieren den Fortschritt mit Fotos und halten einen vereinbarten Zeitplan ein." },
           { q: "Kann eine Renovierung eine Sauna oder einen Hamam einschließen?", a: "Ja, das gehört zu dem, was wir am besten können: ein Bad oder ein freies Zimmer wird zum Home-Spa." },
+        ],
+      },
+      sv: {
+        title: "Villarenovering på Costa del Sol",
+        intro: "Renovering av poolområden, terrasser, badrum och wellnessutrymmen i villor från Málaga till Sotogrande, planerad och samordnad av ett team med skandinaviska krav på kvalitet.",
+        sections: [
+          { h: "Det här renoverar vi", p: "Poolområden och trädäck, terrasser och utekök, badrum och rum som blir ett hemmaspa med bastu, hammam och vilrum. Vi fokuserar på de delar av huset där vatten, värme och livet utomhus möts." },
+          { h: "En kontaktperson", p: "Renoveringar på kusten fastnar ofta mellan olika hantverkare. Vi planerar arbetet, tar fram en tydlig offert, samordnar byggare, rörmokare, elektriker och plattsättare och håller dig uppdaterad, vilket är viktigt när du inte bor i huset under arbetet." },
+          { h: "Material som håller", p: "Salt luft, stark sol och kraftiga höstregn sliter på material. Vi väljer trä, komposit, sten och beslag som klarar klimatet, och bygger våtrum med den tätning och ventilation de behöver." },
+          { h: "Tillstånd och tidsplan", p: "Många renoveringar kräver ett mindre bygglov eller en declaración responsable hos kommunen, medan konstruktionsändringar kräver ett projekt. Vi hjälper dig att ta reda på vad som gäller och planerar arbetet efter de perioder du använder huset." },
+        ],
+        faq: [
+          { q: "Gör ni totalrenoveringar av hela hus?", a: "Vi fokuserar på poolområden, terrasser, badrum och wellnessutrymmen och samordnar arbetena runt omkring. Berätta om ditt projekt så säger vi ärligt om vi är rätt team." },
+          { q: "Kan ni sköta arbetet medan jag är utomlands?", a: "Ja. Många av våra kunder bor en del av året någon annanstans. Vi visar hur arbetet går med foton och håller en överenskommen tidsplan." },
+          { q: "Kan en renovering omfatta bastu eller hammam?", a: "Ja, det är något av det vi gör bäst: ett badrum eller ett ledigt rum som blir ett hemmaspa." },
         ],
       },
     },
@@ -489,6 +576,21 @@ export const servicePages: ServicePage[] = [
           { q: "Kann die Sauna in einen bestehenden Raum?", a: "Ja. Viele Saunen entstehen in einem freien Zimmer, im Keller oder im Poolhaus. Lüftung, Strom und Feuchteschutz prüfen wir vor Ort." },
         ],
       },
+      sv: {
+        title: "Måttbeställda bastur på Mallorca",
+        intro: "Måttbeställda finska bastur för fincor, villor och lägenheter över hela Mallorca, ritade och installerade av vårt team i Palma.",
+        sections: [
+          { h: "Ritad efter ditt hus", p: "I en finca kan bastun stå i ett gammalt uthus med stenväggar; i en modern villa kan det vara ett rum med glasfront intill poolen eller en bastu på takterrassen. Vi besöker fastigheten, mäter upp utrymmet och ritar en bastu som passar, med lavar, dörr, glas och aggregat anpassade efter rummet." },
+          { h: "Förhållandena på ön", p: "Fukten vid kusten och den råa vintern på Mallorca gör isolering, ångspärr och ventilation nödvändiga. För utomhusbastur väljer vi trä och tak som tål sol och regn, och ställer bastun på en ordentlig grund." },
+          { h: "Material och aggregat", p: "Asp, al och värmebehandlat trä invändigt, furu eller en panel som matchar huset utvändigt, och elaggregat från Harvia med styrning via app eller panel. Vi förklarar vad varje val betyder för komfort, skötsel och pris." },
+          { h: "Leverans och installation", p: "Vi ordnar transporten till ön, installationen och elektrikerns intyg, och kan kombinera bastun med ett kallbad, en hammam eller en utomhusdusch till en sammanhållen wellnessdel." },
+        ],
+        faq: [
+          { q: "Vad kostar en måttbeställd bastu på Mallorca?", a: "Det beror på storlek, material, glas och byggarbetena runt omkring. Som riktmärke kostar vår finska Harvia-bastu (invändigt 1,20 × 1,20 m) 15 800 € i ordinarie pris, med installation och frakt, och 11 060 € i vår aktuella kampanj. En måttbeställd bastu kostar oftast mer. Efter ett hembesök får du en offert till fast pris." },
+          { q: "Behöver jag bygglov för en bastu på Mallorca?", a: "En bastu inomhus räknas oftast som en inredningsåtgärd. En ny byggnad utomhus kan kräva tillstånd från kommunen, och på landsbygdsmark (suelo rústico) är reglerna strängare. Vi hjälper dig att kontrollera innan du bestämmer dig." },
+          { q: "Kan bastun byggas i ett befintligt rum?", a: "Ja. Många bastur byggs i ett ledigt rum, en källare eller ett poolhus. Vi kontrollerar ventilation, el och fuktskydd på plats." },
+        ],
+      },
     },
   },
   {
@@ -540,6 +642,21 @@ export const servicePages: ServicePage[] = [
           { q: "Wie lange dauert der Bau eines Hamams?", a: "In der Regel einige Wochen auf der Baustelle, je nach Größe und Oberfläche. Fliesenarbeiten und Trocknungszeiten bestimmen das Tempo." },
           { q: "Geht ein Hamam in einer alten Finca?", a: "Ja, mit Sorgfalt. Wir prüfen zuerst Mauern und Lüftung, denn alte Steinhäuser verhalten sich bei Feuchtigkeit anders als Neubauten." },
           { q: "Welche Pflege braucht ein Hamam?", a: "Regelmäßiges Entkalken des Dampfgenerators, wichtig bei Mallorcas hartem Wasser, und die Reinigung von Fugen und Ablauf. Wir erklären die Routine bei der Übergabe." },
+        ],
+      },
+      sv: {
+        title: "Hammam efter önskemål på Mallorca",
+        intro: "Privata hammam och ångbad för villor och fincor i Palma, Calvià, Andratx och över hela Mallorca, ritade och byggda av vårt team i Palma.",
+        sections: [
+          { h: "Ett ångbad i ditt hem", p: "En privat hammam ger varm, fuktig ånga på runt 40 till 50 °C, ett milt sätt att koppla av som passar livet på ön. Det kan vara en ångdusch i det stora badrummet eller ett eget rum, intill en bastu eller poolen." },
+          { h: "Byggd för att hålla tätt", p: "Ett ångbad håller bara om det byggs rätt: fullständig tätning och ångspärr, lutande tak mot dropp, ett golv med fall mot brunn och en ånggenerator dimensionerad för rummet. I äldre mallorkinska hus med tjocka stenväggar är vi extra noga med fukten i den omgivande konstruktionen." },
+          { h: "Din finish, din stil", p: "Traditionell mosaik, klinker i storformat, marmor eller lokal sten, uppvärmda bänkar, mjukt ljus och doft. Vi tar med prover, hjälper dig att välja och samordnar alla hantverkare på plats." },
+          { h: "En del av ett större projekt", p: "En hammam ingår ofta i en badrumsrenovering eller en ny wellnessdel med bastu och kallbad. Vi planerar allt tillsammans, med en offert och en tidsplan." },
+        ],
+        faq: [
+          { q: "Hur lång tid tar det att bygga en hammam?", a: "Oftast några veckors arbete på plats, beroende på storlek och ytskikt. Plattsättning och torktider styr tempot." },
+          { q: "Går det att bygga en hammam i en gammal finca?", a: "Ja, med omsorg. Vi kontrollerar först väggarna och ventilationen, eftersom gamla stenhus hanterar fukt på ett annat sätt än nybyggen." },
+          { q: "Vilket underhåll behöver en hammam?", a: "Regelbunden avkalkning av ånggeneratorn, vilket är viktigt med Mallorcas hårda vatten, och rengöring av fogar och brunn. Vi går igenom rutinen vid överlämningen." },
         ],
       },
     },
@@ -596,6 +713,21 @@ export const servicePages: ServicePage[] = [
           { q: "Kann ein Hot Tub in die Terrasse eingebaut werden?", a: "Ja. Ein Whirlpool kann teilweise oder ganz mit Stein oder Fliesen eingebaut werden, solange die Technik für den Service zugänglich bleibt." },
         ],
       },
+      sv: {
+        title: "Lyxiga spabad och badtunnor på Mallorca",
+        intro: "Spabad, badtunnor och swimspa för villor, fincor och takterrasser över hela Mallorca, med transport till ön, placering och installation av vårt team i Palma.",
+        sections: [
+          { h: "Välj rätt spabad", p: "Vi börjar med hur du vill använda det: ett lugnt spabad för två på terrassen, ett familjespa vid poolen eller ett swimspa för träning. Sedan tittar vi på utrymmet, utsikten och framkomligheten och föreslår modeller som passar." },
+          { h: "Aquavia Spa och tillbehör", p: "Vi levererar spabad från Aquavia Spa, från kompakta modeller till serierna Exclusive och Signature, med trappsteg, lock, pergolor och vattenvård. Ett välisolerat lock håller nere driftskostnaden under de svalare månaderna." },
+          { h: "Hela vägen fram till huset", p: "Många fastigheter på Mallorca har smala vägar, branta uppfarter eller terrasser i flera nivåer. Vi ordnar transporten till ön, går igenom vägen fram till platsen och planerar underlag och el i förväg." },
+          { h: "Använd det året runt", p: "Vintrarna på Mallorca är milda men fuktiga, och ett spabad används ofta mer från oktober till april än mitt i sommaren. Vi hjälper dig att placera det i lä för vinden och nära huset." },
+        ],
+        faq: [
+          { q: "Levererar ni spabad över hela ön?", a: "Ja, från Palma och Calvià till norra och östra delarna av ön. Framkomligheten kontrolleras före leveransen." },
+          { q: "Vad kostar det att ha ett spabad på Mallorca?", a: "Det beror på modell, lock och hur ofta du använder det. Moderna, välisolerade spabad med ett bra lock är sparsamma; vi ger dig vägledning för den modell du väljer." },
+          { q: "Kan ett spabad byggas in i en terrass?", a: "Ja. Ett spabad kan byggas in delvis eller helt med sten eller kakel, så länge tekniken går att komma åt för service." },
+        ],
+      },
     },
   },
   {
@@ -650,6 +782,21 @@ export const servicePages: ServicePage[] = [
           { q: "Sanieren Sie auch Pools?", a: "Ja, von neuer Folie und Technik bis zu Abdeckungen und Heizung." },
         ],
       },
+      sv: {
+        title: "Poolbygge på Mallorca",
+        intro: "Nya pooler och poolrenoveringar för villor och fincor över hela Mallorca: betong-, EP- och glasfiberpooler med poolskydd, värme och teknik, planerade från vårt kontor i Palma.",
+        sections: [
+          { h: "Rätt pool för tomten", p: "Betongpooler för fria former och överfallskanter, EP-pooler av isolerade paneler efter exakt mått och glasfiberpooler i ett stycke för en snabb installation. På sluttande tomter och terrasser hjälper vi dig att hitta lösningen som kräver minst schaktning och stödmurar." },
+          { h: "Bygglov på ön", p: "En ny pool på Mallorca kräver bygglov från kommunen, och reglerna skiljer sig mellan kommuner och mellan tätortsmark och landsbygdsmark. Vissa kommuner begränsar också bullriga byggarbeten i turistområden under sommarsäsongen. Vi planerar projekt och tidsplan med det i åtanke." },
+          { h: "Vatten och energi", p: "Vatten är värdefullt på ön. Automatiska poolskydd minskar avdunstningen, effektiva värmepumpar förlänger säsongen och bra filtrering minskar kemikalieåtgången. Vi väljer teknik från AstralPool och Zodiac för låga driftskostnader." },
+          { h: "Renovera en befintlig pool", p: "Många pooler på Mallorca är flera decennier gamla. En armerad liner, ny teknik, LED-belysning och ett poolskydd kan få en gammal pool att kännas som ny, ofta utan att bassängen behöver brytas upp." },
+        ],
+        faq: [
+          { q: "När är det bäst att bygga en pool på Mallorca?", a: "Sök bygglov i god tid och bygg på hösten, vintern eller tidig vår, så att poolen är klar till sommaren och du undviker säsongsbegränsningar för byggarbeten." },
+          { q: "Kan jag bygga en pool på landsbygdsmark?", a: "Ibland, men reglerna för suelo rústico är strängare och skiljer sig mellan kommuner. En arkitekt behöver granska din tomt; vi arbetar med lokala yrkespersoner som kan reglerna." },
+          { q: "Renoverar ni också pooler?", a: "Ja, från ny liner och teknik till poolskydd och värme." },
+        ],
+      },
     },
   },
   {
@@ -702,6 +849,21 @@ export const servicePages: ServicePage[] = [
           { q: "Renovieren Sie ganze Villen?", a: "Wir konzentrieren uns auf Poolbereiche, Terrassen, Bäder und Wellnessräume und koordinieren die zugehörigen Arbeiten. Erzählen Sie uns von Ihrem Projekt, und wir sagen Ihnen ehrlich, ob wir das richtige Team sind." },
           { q: "Wie früh sollte ich planen?", a: "Idealerweise sechs Monate oder mehr, bevor Sie das Haus nutzen möchten, für Planung, Genehmigung und Bauarbeiten." },
           { q: "Kann bei der Renovierung eine Sauna oder ein Hamam dazukommen?", a: "Ja. Eine Renovierung ist der beste Moment dafür, weil Abdichtung, Ablauf und Strom von Anfang an eingeplant werden können." },
+        ],
+      },
+      sv: {
+        title: "Villarenovering på Mallorca",
+        intro: "Renovering av poolområden, terrasser, badrum och wellnessutrymmen i villor och fincor över hela Mallorca, samordnad av ett team från vårt kontor i Palma.",
+        sections: [
+          { h: "Där vatten, värme och livet utomhus möts", p: "Vi renoverar poolområden och terrasser, badrum och rum som blir ett hemmaspa, och uteplatserna runt omkring. Det är den del av ett hus på Mallorca som används mest, och den som tar mest stryk av sol, salt och fukt." },
+          { h: "Fincor och moderna villor", p: "En stenfinca och en nybyggd villa kräver olika angreppssätt. I äldre hus respekterar vi de ursprungliga väggarna och materialen och hanterar fukten varsamt; i moderna villor arbetar vi med rena linjer, stora glaspartier och lättskötta ytor." },
+          { h: "Skött åt ägare som bor utomlands", p: "Många ägare är inte på ön under arbetet. Du får en kontaktperson, en tydlig offert och tidsplan, regelbundna uppdateringar med foton, och vi samordnar byggare, rörmokare, elektriker och plattsättare på plats." },
+          { h: "Tillstånd och byggsäsong", p: "De flesta renoveringar kräver ett tillstånd eller en declaración responsable hos kommunen, och vissa kommuner begränsar bullriga arbeten i turistområden på sommaren. Vi planerar tidsplanen så att huset är klart när du vill använda det." },
+        ],
+        faq: [
+          { q: "Renoverar ni hela villor?", a: "Vi fokuserar på poolområden, terrasser, badrum och wellnessutrymmen och samordnar arbetena runt omkring. Berätta om ditt projekt så säger vi ärligt om vi är rätt team." },
+          { q: "Hur tidigt bör jag planera en renovering?", a: "Helst sex månader eller mer innan du vill använda huset, för att hinna med design, tillstånd och arbete." },
+          { q: "Kan ni lägga till bastu eller hammam under renoveringen?", a: "Ja. En renovering är det bästa tillfället att lägga till en bastu, en hammam eller ett kallbad, eftersom tätning, avlopp och el kan planeras in från början." },
         ],
       },
     },

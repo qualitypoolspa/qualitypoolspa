@@ -57,6 +57,17 @@ export const articles: Article[] = [
           { h: "So bekommen Sie einen genauen Preis", p: "Schicken Sie uns Fotos und die Maße des Raums oder vereinbaren Sie eine Besichtigung. Wir zeichnen die Sauna, listen die Optionen auf und machen Ihnen ein Festpreisangebot mit Zeitplan." },
         ],
       },
+      sv: {
+        title: "Vad kostar en måttbeställd bastu på Mallorca?",
+        intro: "Priset på en bastu beror på storlek, trä och glas, aggregat och byggarbetena runt omkring. Som riktmärke kostar vår finska Harvia-bastu med en invändig yta på 1,20 × 1,20 m 15 800 € i ordinarie pris, med installation och frakt (11 060 € i vår aktuella kampanj). En måttbeställd bastu kostar oftast mer, och vi ger ett fast pris efter ett hembesök.",
+        sections: [
+          { h: "Det här styr priset", p: "Storleken är den första faktorn: en bastu för två kräver mycket mindre material och ett mindre aggregat än en för sex. Sedan kommer träet (asp och al invändigt, furu eller värmebehandlat trä utvändigt), mängden glas, aggregatet och dess styrning, belysning och om bastun står inomhus eller utomhus." },
+          { h: "Standardbastu eller måttbeställd", p: "En standardbastu är det billigaste sättet att få en riktig finsk bastu och installeras snabbt. En måttbeställd bastu byggs för ett visst rum eller en viss plats i trädgården, med glas från golv till tak, egna lavar och ytskikt som matchar huset. Den kostar mer, men utnyttjar utrymmet bättre och kan bli en del av husets karaktär." },
+          { h: "Kostnader runt bastun", p: "Räkna med elanslutning och elektrikerns intyg, ventilation och, utomhus, en plan grund och kanske ett tak eller skydd. På Mallorca spelar även transporten till ön och framkomligheten till fastigheten in. En bra offert redovisar allt detta, så att det inte blir några överraskningar." },
+          { h: "Driftskostnad", p: "En elbastu drar bara ström när den värms upp och när du använder den. God isolering, en tät dörr och rätt storlek på aggregatet håller kostnaden nere." },
+          { h: "Så får du ett exakt pris", p: "Skicka några foton och måtten på utrymmet, eller boka ett besök. Vi ritar bastun, listar alternativen och ger dig en offert till fast pris med tidsplan." },
+        ],
+      },
     },
   },
   {
@@ -92,6 +103,16 @@ export const articles: Article[] = [
           { h: "So arbeiten wir", p: "Wir besichtigen das Haus, sprechen über Ihre Nutzung und schlagen einen Grundriss mit Bänken, Dampfaustritt, Ablauf, Licht und Tür vor. Sie erhalten eine Zeichnung, ein Festpreisangebot, einen Zeitplan und einen Ansprechpartner während der Arbeiten." },
           { h: "Das technisch Wesentliche", p: "Eine durchgehende Dampfsperre hinter den Fliesen, eine geneigte Decke gegen Tropfen, ein Boden mit Gefälle zum Ablauf, ein passend dimensionierter und wartungsfreundlich platzierter Dampfgenerator und eine gut schließende Tür." },
           { h: "Hamam, Sauna und Pool zusammen", p: "Viele Kunden planen den Hamam zusammen mit Sauna, Tauchbecken oder Poolsanierung. Als ein Projekt spart das Zeit, und Technikräume, Abläufe und Elektrik werden nur einmal geplant." },
+        ],
+      },
+      sv: {
+        title: "Vem installerar privata hammam i Marbella?",
+        intro: "Quality Pool & Spa ritar och bygger privata hammam och ångbad i Marbella och längs hela Costa del Sol från vårt showroom i Estepona, och på Mallorca från vårt kontor i Palma. Vi tar hand om hela projektet: design, tätning, ånggenerator, plattsättning, belysning och överlämning.",
+        sections: [
+          { h: "Vad du ska titta efter hos en installatör", p: "En hammam kombinerar flera yrken: tätning, VVS, el, plattsättning och själva ångtekniken. Välj ett företag som tar ansvar för allt, kan visa hur rummet görs ångtätt och går igenom underhållet innan du skriver på." },
+          { h: "Så arbetar vi", p: "Vi besöker fastigheten, pratar om hur du vill använda hammamen och föreslår en planlösning med bänkar, ångutsläpp, brunn, belysning och dörr. Du får en ritning, en offert till fast pris och en tidsplan, och en kontaktperson under hela arbetet." },
+          { h: "Det tekniskt nödvändiga", p: "En hel ångspärr bakom plattorna, ett lutande tak så att kondens inte droppar, ett golv med fall mot brunn, en ånggenerator dimensionerad för rummets volym och placerad så att den går att serva, och en dörr som sluter tätt." },
+          { h: "Hammam, bastu och pool tillsammans", p: "Många av våra kunder planerar en hammam tillsammans med en bastu, ett kallbad eller en poolrenovering. Att göra det som ett projekt sparar tid och gör att teknikutrymmen, avlopp och el bara planeras en gång." },
         ],
       },
     },
@@ -134,6 +155,17 @@ export const articles: Article[] = [
           { h: "Wo Sie anfangen", p: "Messen Sie den Raum aus, an den Sie denken, und schicken Sie uns ein paar Fotos. Wir sagen Ihnen, was möglich ist, was dazugehört und was es kostet." },
         ],
       },
+      sv: {
+        title: "Kan jag bygga en bastu i min villa i Spanien?",
+        intro: "Ja. En bastu får plats i de flesta villor i Spanien, inomhus eller i trädgården. Inomhus räknas den oftast som en inredningsåtgärd; en ny byggnad utomhus kan kräva tillstånd eller en declaración responsable hos kommunen. I båda fallen ska elinstallationen utföras och intygas av en behörig elektriker.",
+        sections: [
+          { h: "Inomhus", p: "Ett ledigt rum, en källare, ett poolhus eller ett hörn av ett stort badrum kan alla rymma en bastu. Den behöver tilluft och frånluft, ett golv som tål vatten och en egen elanslutning dimensionerad för aggregatet." },
+          { h: "Utomhus", p: "En trädgårdsbastu behöver en plan, stabil grund, rimligt avstånd till tomtgränsen och en utformning som klarar sol och regn. Eftersom det är en ny byggnad bör du kontrollera med kommunen vad som krävs; reglerna skiljer sig mellan kommuner och är strängare på landsbygdsmark." },
+          { h: "El och intyg", p: "Bastuaggregat drar mycket effekt. Anslutningen ska följa de spanska lågspänningsföreskrifterna och intygas av en behörig installatör. Det samordnar vi som en del av installationen." },
+          { h: "I en uthyrd fastighet eller en bostadsrättsförening", p: "I en lägenhet bör du kontrollera föreningens regler och bjälklagets bärighet innan du planerar. I ett semesterhus för uthyrning kan en bastu vara ett starkt försäljningsargument, men välj tåliga material och enkel styrning." },
+          { h: "Var du börjar", p: "Mät upp utrymmet du tänker på och skicka några foton. Vi berättar vad som är möjligt, vad det innebär och vad det kostar." },
+        ],
+      },
     },
   },
   {
@@ -174,6 +206,17 @@ export const articles: Article[] = [
           { h: "So bekommen Sie eine echte Zahl", p: "Schicken Sie uns Fotos von Pool und Technikraum, Größe und Alter und was Sie stört. Wir kommen vorbei, prüfen alles und machen Ihnen ein Festpreisangebot." },
         ],
       },
+      sv: {
+        title: "Vad kostar en poolrenovering på Costa del Sol?",
+        intro: "Det beror på vad poolen behöver. Att byta teknik eller lägga till ett poolskydd är ett mindre projekt; en ny armerad liner, ny belysning och ny filtrering kostar mer; att ändra form eller djup innebär byggarbeten. Vi ger ett fast pris efter att ha inspekterat poolen.",
+        sections: [
+          { h: "Börja med poolens skick", p: "Läckor, spruckna plattor, slitna liners, gamla pumpar och omodern belysning är de vanliga skälen till att renovera. Vi inspekterar först bassängen, rören och teknikrummet, så att du vet vad som verkligen behöver göras och vad som kan vänta." },
+          { h: "Nytt ytskikt: armerad liner eller kakel", p: "En armerad PVC-liner som Alkorplan läggs över den befintliga bassängen, tätar poolen mot läckor och går snabbare än att kakla om. Kakel eller mosaik passar om du vill ha ett traditionellt utseende. Poolens storlek och antalet trappsteg, bänkar och hörn styr priset." },
+          { h: "Teknik som betalar sig", p: "En energieffektiv varvtalsstyrd pump, en värmepump, LED-belysning och ett automatiskt poolskydd sänker driftskostnaderna och förlänger badsäsongen. På Costa del Sol minskar ett poolskydd också avdunstningen märkbart under sommaren." },
+          { h: "När det blir ett större projekt", p: "Att ändra djupet, lägga till en överfallskant eller en grund instegsdel, eller att renovera däcket runt poolen gör renoveringen till ett byggprojekt, ofta med bygglov. Vi hjälper dig att se var den gränsen går." },
+          { h: "Få en riktig siffra", p: "Skicka foton på poolen och teknikrummet, dess mått och ålder, och vad du inte är nöjd med. Vi kommer ut, inspekterar och ger dig en offert till fast pris." },
+        ],
+      },
     },
   },
   {
@@ -211,6 +254,17 @@ export const articles: Article[] = [
           { h: "Die Technik früh planen", p: "Nassräume brauchen vollständige Abdichtung und Abläufe, Saunen Zu- und Abluft, Dampfgeneratoren und Öfen eigene Stromkreise. Wer das plant, bevor die Wände stehen, bekommt einen Wellnessbereich, der trocken, leise und pflegeleicht bleibt." },
           { h: "Materialien und Licht", p: "Naturholz für die Sauna, Stein oder Mosaik für den Hamam, warmes indirektes Licht und eine gute Akustik. Im Mittelmeerklima wählen Sie Materialien, die Feuchtigkeit und Sonne vertragen, und leicht zu reinigende Oberflächen." },
           { h: "Ein Team für den ganzen Bereich", p: "Wir planen und bauen Saunen, Hamams, Hot Tubs und Pools und koordinieren die Renovierung darum herum, an der Costa del Sol und auf Mallorca. Erzählen Sie uns von Ihrem Raum, und wir skizzieren, was möglich ist." },
+        ],
+      },
+      sv: {
+        title: "Så planerar du en privat wellnessavdelning i lyxklass i din villa",
+        intro: "En bra wellnessdel hemma kombinerar värme, vatten och vila: oftast en bastu eller hammam, en kalldusch eller ett kallbad och en lugn plats att vila på, placerade nära varandra och planerade som ett projekt så att tätning, avlopp, ventilation och el bara behöver planeras en gång.",
+        sections: [
+          { h: "Börja med ritualen", p: "Tänk på i vilken ordning du vill göra det: värme, avsvalning, vila, och sedan igen. En finsk bastu ger torr värme, en hammam mjuk ånga, och ett kallbad eller en regndusch avslutar varvet. De bästa wellnessdelarna låter dig gå mellan dem på några steg." },
+          { h: "Välj plats", p: "En källare, ett poolhus, en flygel av villan eller en paviljong i trädgården kan alla fungera. Leta efter plats för ett teknikrum, nära väg till poolen eller trädgården, och avskildhet. Utsikt hjälper: en glasvägg mot havet eller trädgården förändrar hela upplevelsen." },
+          { h: "Planera tekniken tidigt", p: "Våtrum behöver fullständig tätning och golvbrunnar; bastur behöver tilluft och frånluft; ånggeneratorer och aggregat behöver egna elgrupper. Att planera detta innan väggarna byggs är det som gör att en wellnessdel förblir torr, tyst och lätt att sköta." },
+          { h: "Material och ljus", p: "Naturligt trä i bastun, sten eller mosaik i hammamen, varmt indirekt ljus och bra akustik. I medelhavsklimatet bör du välja material som tål fukt och sol, och ytor som är lätta att hålla rena." },
+          { h: "Ett team för hela delen", p: "Vi ritar och bygger bastur, hammam, spabad och pooler, och samordnar renoveringen runt omkring, på Costa del Sol och på Mallorca. Berätta om ditt utrymme så skissar vi på vad som är möjligt." },
         ],
       },
     },
@@ -253,6 +307,17 @@ export const articles: Article[] = [
           { h: "Unsere Auswahl", p: "Wir liefern Hot Tubs von Aquavia Spa, von kompakten Modellen für Terrassen bis zu den Linien Exclusive und Signature, mit Treppen, Abdeckungen und Pergolen. Besuchen Sie unsere Showrooms in Estepona und Palma." },
         ],
       },
+      sv: {
+        title: "Bästa spabaden för utomhusliv vid Medelhavet",
+        intro: "För en terrass eller trädgård vid Medelhavet är det bästa spabadet ett som passar antalet användare, tål stark sol, har ett välisolerat lock för svala vinterkvällar och kan levereras dit du vill ha det. Storlek, isolering, UV-tåliga material och framkomlighet betyder mer än antalet munstycken.",
+        sections: [
+          { h: "Storlek och platser", p: "Ett spabad för två eller tre passar på en terrass eller ett tak; ett för fem till sju passar familjer och gäster. Bestäm om du vill ha en liggplats, och kom ihåg att ett spabad som är för stort för sin plats aldrig känns avkopplande." },
+          { h: "Sol och salt", p: "Stark UV-strålning och salt luft sliter på ytterhölje, lock och trappsteg. Välj ett ytterhölje i tålig komposit, ett lock gjort för utomhusbruk och helst lite skugga från en pergola eller markis, vilket också gör spabadet användbart mitt på dagen." },
+          { h: "Isolering och driftskostnad", p: "Medelhavet är varmt, men vinterkvällarna är svala och många använder sitt spabad mest från oktober till april. Helgjuten skumisolering och ett tätt lock håller vattnet varmt med lite energi." },
+          { h: "Framkomlighet och installation", p: "Smala gator, branta uppfarter och takterrasser är vanliga på kusten och på öarna. Kontrollera vägen, underlaget och elanslutningen innan du väljer modell; vi går igenom det åt dig före leveransen." },
+          { h: "Vårt urval", p: "Vi levererar spabad från Aquavia Spa, från kompakta modeller för terrasser till serierna Exclusive och Signature, med trappsteg, lock och pergolor. Besök våra showroom i Estepona och Palma för att se dem." },
+        ],
+      },
     },
   },
   {
@@ -293,6 +358,17 @@ export const articles: Article[] = [
           { h: "Unser Rat", p: "Haben Sie ein freies Zimmer nahe einem Bad, ist innen oft die einfachste Lösung. Leben Sie im Sommer im Garten oder am Pool, ist eine Außensauna kaum zu schlagen. Wir sehen uns gern beide Möglichkeiten mit Ihnen an." },
         ],
       },
+      sv: {
+        title: "Inomhus- eller utomhusbastu i Spanien?",
+        intro: "En inomhusbastu är skyddad mot vädret, nära till hands året runt och enklare att ansluta; en utomhusbastu sparar plats i huset, kan få utsikt och blir ett blickfång i trädgården, men behöver en ordentlig grund, en väderbeständig konstruktion och ibland tillstånd. I Spanien fungerar båda bra; valet beror på ditt utrymme och hur du vill använda den.",
+        sections: [
+          { h: "Det som talar för inomhus", p: "En inomhusbastu ligger några steg från duschen och sovrummet, är lätt att använda en vinterkväll och skyddas mot sol och regn, så att träet åldras långsamt. Den behöver ett rum med ventilation, ett golv som tål vatten och en egen elanslutning." },
+          { h: "Det som talar för utomhus", p: "En utomhusbastu vid poolen eller i trädgården gör bastun till ett mål i sig, med glasfront mot havet eller bergen. Den håller värme och fukt borta från huset och passar villor med mer trädgård än lediga rum." },
+          { h: "Klimatet", p: "Stark sol torkar och grånar trä utomhus, och höststormar sätter tak och tätningar på prov. Utomhus väljer du värmebehandlat eller skyddat trä, ett bra tak och en upphöjd grund. Inomhus är fukten den största risken, så planera frånluft och ångspärr." },
+          { h: "Tillstånd", p: "Inomhusbastur räknas oftast som inredningsåtgärder. En ny byggnad utomhus kan kräva tillstånd eller en declaración responsable, beroende på storlek och kommun, och på landsbygdsmark är reglerna strängare." },
+          { h: "Vårt råd", p: "Har du ett ledigt rum nära ett badrum är inomhus ofta det enklaste valet. Är trädgården eller poolen där du lever på sommaren är en utomhusbastu svår att slå. Vi tittar gärna på båda alternativen tillsammans med dig." },
+        ],
+      },
     },
   },
   {
@@ -330,6 +406,17 @@ export const articles: Article[] = [
           { h: "Zeitplanung auf der Insel", p: "Mehrere Gemeinden auf Mallorca schränken laute Bauarbeiten in Urlaubsgebieten in den Sommermonaten ein. Material kommt oft per Fähre vom Festland. Planen Sie die Hauptarbeiten für Herbst, Winter und Frühjahr und bestellen Sie Teile mit langer Lieferzeit früh." },
           { h: "Aus dem Ausland steuern", p: "Wenn Sie nicht auf der Insel sind, wählen Sie ein Team mit einem Ansprechpartner, regelmäßigen Fotoberichten und klarem Zeitplan, das die Gewerke vor Ort koordiniert. Vereinbaren Sie vorab, wie Änderungen bepreist und freigegeben werden." },
           { h: "Wellness von Anfang an einplanen", p: "Eine Renovierung ist der beste Moment für Sauna, Hamam, Tauchbecken oder einen sanierten Pool, weil Abdichtung, Abläufe und Strom nur einmal geplant werden. Wir planen und bauen das als Teil des Projekts aus unserem Büro in Palma." },
+        ],
+      },
+      sv: {
+        title: "Planera renoveringen av en lyxvilla på Mallorca",
+        intro: "Börja tidigt, ta reda på hos kommunen vilket tillstånd ditt projekt kräver, planera runt sommarsäsongen och ge ett team ansvaret för arbetet. På Mallorca är det ofta tillstånden, logistiken på ön och säsongsbegränsningarna för byggarbeten i turistområden som styr tidsplanen, mer än själva arbetet.",
+        sections: [
+          { h: "Bestäm vad du vill ändra", p: "Skriv ned det som är viktigast: ett nytt poolområde, ett hemmaspa, badrum, terrasser, ett utekök. Bestäm vad som måste vara klart till ett visst datum och vad som kan komma senare. Det gör det mycket lättare att få jämförbara offerter." },
+          { h: "Tillstånd och markslag", p: "Invändiga och mindre arbeten kräver ofta en declaración responsable eller ett mindre bygglov; konstruktionsändringar, tillbyggnader och nya pooler kräver ett projekt och bygglov. Reglerna skiljer sig mellan kommuner och är strängare på landsbygdsmark (suelo rústico) och i skyddade områden. En arkitekt som känner kommunen är värd sitt arvode." },
+          { h: "Tidsplanen på ön", p: "Flera kommuner på Mallorca begränsar bullriga byggarbeten i turistområden under sommarmånaderna. Material kommer ofta med färja från fastlandet. Planera huvuddelen av arbetet till hösten, vintern och våren, och beställ det som har lång leveranstid i god tid." },
+          { h: "Styra projektet från utlandet", p: "Om du inte är på ön, välj ett team som ger dig en kontaktperson, regelbundna uppdateringar med foton och en tydlig tidsplan, och som samordnar hantverkarna på plats. Kom överens i förväg om hur ändringar prissätts och godkänns." },
+          { h: "Planera in wellness från början", p: "En renovering är det bästa tillfället att lägga till en bastu, en hammam, ett kallbad eller att renovera poolen, eftersom tätning, avlopp och el bara behöver planeras en gång. Vi ritar och bygger detta som en del av projektet från vårt kontor i Palma." },
         ],
       },
     },
