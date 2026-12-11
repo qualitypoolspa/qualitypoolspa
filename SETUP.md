@@ -159,7 +159,7 @@ description, check the product page shows it, then change it back.
 ## For developers
 
 - The live catalogue is the `products` table. `src/lib/catalog.ts` reads it
-  (cached, refreshed on every save in the panel and hourly) and falls back to
+  (cached, refreshed on every save in the panel and daily) and falls back to
   the bundled catalogue in `src/data/` if Supabase isn't configured or can't be
   reached.
 - Once the database is in use, **edits to `src/data/` don't reach the live

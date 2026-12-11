@@ -14,7 +14,7 @@ const knownCategory = new Set<string>(categories.map((c) => c.slug));
 /**
  * The live catalogue from Supabase: visible products in the client's order.
  * Cached across requests and refreshed whenever the client saves in /admin
- * (and hourly as a safety net). Throws if the database can't be read.
+ * (and daily as a safety net). Throws if the database can't be read.
  */
 const loadLive = unstable_cache(
   async (): Promise<Product[]> => {
@@ -31,13 +31,13 @@ const loadLive = unstable_cache(
     }
     if (error || !data) {
       // Thrown, not returned: a failed read must not be cached, or the site
-      // would keep showing the bundled copy for an hour after it's fixed.
+      // would keep showing the bundled copy for a day after it's fixed.
       throw new Error(error?.message ?? "No data");
     }
     return (data as unknown as ProductRow[]).filter((r) => knownCategory.has(r.category)).map(rowToProduct);
   },
   ["products-live"],
-  { tags: [PRODUCTS_TAG], revalidate: 3600 },
+  { tags: [PRODUCTS_TAG], revalidate: 86400 },
 );
 
 export type Catalog = ReturnType<typeof makeCatalog>;

@@ -22,10 +22,11 @@ const body = Manrope({ subsets: ["latin", "cyrillic"], variable: "--font-body" }
 
 export const generateStaticParams = () => locales.map((lang) => ({ lang }));
 
-// Rebuild public pages at least hourly. Saves in /admin refresh them at once;
-// this covers a page built while the database couldn't be read (it then shows
-// the bundled catalogue) so it doesn't stay that way.
-export const revalidate = 3600;
+// Rebuild public pages once a day. Saves in /admin refresh them at once, so this
+// only covers expired campaigns and a page built while the database couldn't be
+// read (it then shows the bundled catalogue). Kept to daily, not hourly: with
+// ~1,600 pages crawled by bots, hourly rebuilds used up Vercel's free CPU allowance.
+export const revalidate = 86400;
 
 export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
