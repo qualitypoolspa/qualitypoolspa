@@ -17,6 +17,6 @@ export type TeamMember = {
 export const team: TeamMember[] = [
   { name: "Maria", role: "storeManager", location: "Mallorca", photo: "/team/maria.webp", phone: "+34 648 448 875", languages: ["es", "en", "fr", "de", "ru"] },
   { name: "Ana", role: "generalManager", location: "Estepona", photo: "/team/ana.webp", phone: "+34 638 95 91 11", languages: ["es", "en"] },
-  { name: "Christian", role: "sales", photo: "/team/christian.webp", languages: ["es", "en", "de"] },
+  { name: "Christian", role: "sales", photo: "/team/christian.webp", phone: "+34 648 12 63 77", languages: ["es", "en", "de"] },
   { name: "Oleg", role: "technician", photo: "/team/oleg.webp" },
 ];
