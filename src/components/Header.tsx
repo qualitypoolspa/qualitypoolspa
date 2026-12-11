@@ -39,8 +39,19 @@ export async function Header({ lang, dict }: { lang: Locale; dict: Dictionary })
             className="h-7 w-auto transition-[filter] duration-500 group-data-[overlay=true]/header:brightness-0 group-data-[overlay=true]/header:invert 2xl:h-8"
           />
         </Link>
+        {/* Terracepool.com points to this site, so its logo sits beside ours (from wide screens up). */}
+        <Link href={href(lang)} aria-label="Terracepool.com" className="mr-auto hidden shrink-0 items-center gap-5 pr-4 2xl:flex">
+          <span aria-hidden="true" className="h-7 w-px bg-current opacity-20" />
+          <Image
+            src="/brand/terracepool-logo.png"
+            alt="Terracepool.com"
+            width={1055}
+            height={213}
+            className="h-7 w-auto transition-[filter] duration-500 group-data-[overlay=true]/header:brightness-0 group-data-[overlay=true]/header:invert"
+          />
+        </Link>
 
-        <nav className="hidden items-center gap-7 whitespace-nowrap text-[11px] font-semibold uppercase tracking-[0.14em] xl:flex 2xl:gap-9">
+        <nav className="hidden items-center gap-7 whitespace-nowrap text-[11px] font-semibold uppercase tracking-[0.14em] xl:flex 2xl:gap-7">
           {products.map((item) =>
             item.columns.length ? (
               <NavDropdown key={item.key} item={item} viewAllLabel={dict.nav.viewAll} />

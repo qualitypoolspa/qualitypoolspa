@@ -83,7 +83,7 @@ export const services: { key: ServiceKey; name: Localized; text: Localized; cate
       ru: "Новые бетонные, EP- и стекловолоконные бассейны, а также реновация существующих: новая облицовка, покрытия, подогрев и оборудование.",
     },
     category: "concrete-pools",
-    image: "/gallery/overflow-pool-garden.webp",
+    image: "/gallery/concrete-pool-terrace.webp",
   },
   {
     key: "renovation",
@@ -252,6 +252,7 @@ export const servicePages: ServicePage[] = [
     slug: "custom-hammam-marbella",
     service: "hammam",
     region: "costa-del-sol",
+    image: "/gallery/hammam-pearl-bench.webp",
     guides: ["private-hammam-marbella", "luxury-wellness-area-villa", "build-sauna-villa-spain"],
     text: {
       en: {
@@ -389,7 +390,7 @@ export const servicePages: ServicePage[] = [
     slug: "swimming-pool-construction-marbella",
     service: "pools",
     region: "costa-del-sol",
-    image: "/gallery/overflow-pool-garden.webp",
+    image: "/gallery/concrete-pool-terrace.webp",
     guides: ["pool-renovation-cost-costa-del-sol", "luxury-wellness-area-villa"],
     text: {
       en: {
@@ -597,6 +598,7 @@ export const servicePages: ServicePage[] = [
     slug: "custom-hammam-mallorca",
     service: "hammam",
     region: "mallorca",
+    image: "/gallery/hammam-mosaic-lit.webp",
     guides: ["luxury-wellness-area-villa", "private-hammam-marbella"],
     text: {
       en: {

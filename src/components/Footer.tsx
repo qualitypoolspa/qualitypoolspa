@@ -14,7 +14,12 @@ export function Footer({ lang, dict }: { lang: Locale; dict: Dictionary }) {
         {/* Brand statement */}
         <div className="grid gap-10 border-b border-white/10 pb-16 md:grid-cols-12">
           <div className="md:col-span-7">
-            <Image src="/brand/logo.png" alt={dict.meta.title} width={781} height={123} className="h-8 w-auto brightness-0 invert" />
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-4">
+              <Image src="/brand/logo.png" alt={dict.meta.title} width={781} height={123} className="h-8 w-auto brightness-0 invert" />
+              <span aria-hidden="true" className="h-8 w-px bg-white/20" />
+              {/* Terracepool.com points to this site. */}
+              <Image src="/brand/terracepool-logo-light.png" alt="Terracepool.com" width={1055} height={213} className="h-9 w-auto" />
+            </div>
             <p className="mt-8 max-w-xl font-serif text-4xl leading-[1.05] text-white/90 md:text-5xl">
               <em>{dict.footer.statementEm}</em>{dict.footer.statementRest}
             </p>

@@ -43,7 +43,8 @@ export const categoryImages: Record<string, string> = {
   "pool-accessories": "/site/garden-pool.webp",
   "pool-renovation-liners": "/products/astralpool/alkorplan-3010/1.webp",
   // The rooftop pool is an EP pool (confirmed by the client).
-  "concrete-pools": "/gallery/overflow-pool-garden.webp",
+  // Chosen by the client (Dec 2026).
+  "concrete-pools": "/gallery/concrete-pool-terrace.webp",
   "ep-pools": "/gallery/rooftop-pool-bench.webp",
   "fibreglass-pools": "/site/fibreglass-pool.webp",
   "saunas-hammam": "/products/harvia/utu-vision-medium/2.webp",

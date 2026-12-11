@@ -5,8 +5,10 @@ import type { Dictionary } from "@/i18n/dictionaries";
 const indoorPhoto = "/products/harvia/urban-black-medium/2.webp";
 const outdoorPhoto = "/site/outdoor-sauna.webp";
 const customPhoto = "/products/harvia/ventura-large/4.webp";
-// TODO(client): a photo of one of their hammams. Until then the hammam shows a stone-toned panel.
-const hammamPhoto: string | undefined = undefined;
+// The client's own hammams (more in the gallery).
+const hammamPhoto: string | undefined = "/gallery/hammam-pearl-interior.webp";
+const hammamSectionPhoto = "/gallery/hammam-pearl-bench.webp";
+const hammamMore = ["/gallery/hammam-mosaic-lit.webp", "/gallery/hammam-mosaic-benches.webp"];
 
 type Option = { id: string; title: string; text: string; cta: string; image?: string };
 
@@ -57,8 +59,8 @@ export function SaunaOptions({ t, count }: { t: Dictionary["saunaOptions"]; coun
 
 /** One option offered on request: photo, text and contact buttons. */
 function OnRequest({
-  id, eyebrow, title, body, image, alt, contact, flip, dark,
-}: { id: string; eyebrow: string; title: string; body: string; image?: string; alt: string; contact: Dictionary["contact"]; flip?: boolean; dark?: boolean }) {
+  id, eyebrow, title, body, image, alt, more, contact, flip, dark,
+}: { id: string; eyebrow: string; title: string; body: string; image?: string; alt: string; more?: string[]; contact: Dictionary["contact"]; flip?: boolean; dark?: boolean }) {
   return (
     <section id={id} className={`scroll-mt-24 ${dark ? "bg-ink text-white" : "bg-sand text-navy"}`}>
       <div className="mx-auto grid max-w-[90rem] items-center gap-12 px-5 py-20 md:grid-cols-2 md:gap-16 md:px-8 md:py-28">
@@ -74,6 +76,15 @@ function OnRequest({
             {body}
           </p>
           <ContactButtons dict={contact} product={eyebrow} dark={dark} className="mt-10" />
+          {more && (
+            <div data-reveal="up" className="mt-10 grid grid-cols-2 gap-4">
+              {more.map((src) => (
+                <div key={src} className="relative aspect-[4/3] overflow-hidden">
+                  <Image src={src} alt="" fill sizes="(min-width: 768px) 22vw, 50vw" className="object-cover" />
+                </div>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </section>
@@ -86,7 +97,7 @@ export function SaunasOnRequest({ t, contact }: { t: Dictionary["saunaOptions"];
     <>
       <OnRequest id="outdoor" eyebrow={t.outdoor} title={t.outdoorTitle} body={t.outdoorBody} image={outdoorPhoto} alt={t.outdoorPhoto} contact={contact} dark />
       <OnRequest id="custom" eyebrow={t.custom} title={t.customTitle} body={t.customBody} image={customPhoto} alt={t.customPhoto} contact={contact} flip />
-      <OnRequest id="hammam" eyebrow={t.hammam} title={t.hammamTitle} body={t.hammamBody} image={hammamPhoto} alt="" contact={contact} dark />
+      <OnRequest id="hammam" eyebrow={t.hammam} title={t.hammamTitle} body={t.hammamBody} image={hammamSectionPhoto} alt={t.hammamPhoto} more={hammamMore} contact={contact} dark />
     </>
   );
 }
