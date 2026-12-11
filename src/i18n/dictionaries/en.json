@@ -88,8 +88,8 @@
       "blurb": "Jacuzzis and swim spas for relaxation, training and family time."
     },
     "saunas-hammam": {
-      "name": "Saunas",
-      "blurb": "Indoor and outdoor saunas for everyday wellness at home."
+      "name": "Saunas & hammam",
+      "blurb": "Indoor, outdoor and custom-made saunas, and private hammams, for everyday wellness at home."
     },
     "ep-pools": {
       "name": "EP pools",
@@ -118,6 +118,10 @@
     "pool-accessories": {
       "name": "Ladders & showers",
       "blurb": "Stainless-steel ladders, handrails and solar showers to finish your pool in style."
+    },
+    "salt-chlorinators": {
+      "name": "Salt chlorinators",
+      "blurb": "Salt electrolysis for softer, cleaner pool water with less handling of chemicals."
     },
     "pool-renovation-liners": {
       "name": "Liners & renovation",
@@ -429,7 +433,7 @@
     "onRequest": "Price on request"
   },
   "saunaOptions": {
-    "title": "Indoor or outdoor?",
+    "title": "Which sauna suits you?",
     "indoor": "Indoor saunas",
     "indoorText": "Sauna cabins for a room in your home, a basement or a spa area, from a one-person cabin to family saunas with a glass front.",
     "indoorCta": "See the {n} models",
@@ -438,7 +442,19 @@
     "outdoorCta": "Outdoor saunas",
     "outdoorTitle": "A sauna in the garden",
     "outdoorBody": "An outdoor sauna stands on its own in the garden or by the pool, a few steps from a cool dip. We supply Harvia's outdoor saunas, from compact barrel and cube saunas to cabins with a large panoramic glass front, with an electric or wood-burning heater. Tell us about your garden and how many people you would like room for, and we will suggest the right model and send you a personal offer, delivery and installation included.",
-    "outdoorPhoto": "Harvia outdoor sauna in a garden"
+    "outdoorPhoto": "Harvia outdoor sauna in a garden",
+    "more": "More options",
+    "custom": "Custom made",
+    "customText": "A sauna designed and built for your space: any size or shape, your choice of wood, glass, benches and lighting.",
+    "customCta": "Custom-made saunas",
+    "customTitle": "A sauna made to measure",
+    "customBody": "When a ready-made cabin doesn't fit, we build the sauna on site to your measurements: under a staircase, in a basement, by the pool or as the heart of a home spa. You choose the wood, the bench layout, the glass, the lighting and an electric or wood-burning heater, and we take care of the design, ventilation, electrics and installation. Tell us about the room and how you would like to use it, and we will send you a drawing and a personal offer.",
+    "customPhoto": "Custom-built sauna with lit benches",
+    "hammam": "Hammam",
+    "hammamText": "A private steam room in marble, stone or tiles, designed and built for your home or spa.",
+    "hammamCta": "Private hammam",
+    "hammamTitle": "A hammam of your own",
+    "hammamBody": "A hammam is a warm, humid steam room with heated benches, a traditional way to relax and cleanse. We design and build private hammams for villas, homes and spas: waterproofing, steam generator, heated benches, tiling or stone, lighting and a sealed glass door, planned as one project. Tell us about the space and the finish you have in mind, and we will send you a drawing and a personal offer."
   },
   "concretePoolIntro": {
     "eyebrow": "New in Spain",

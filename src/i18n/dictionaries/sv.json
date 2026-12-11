@@ -88,8 +88,8 @@
       "blurb": "Bubbelpooler och simspa för avkoppling, träning och tid med familjen."
     },
     "saunas-hammam": {
-      "name": "Bastur",
-      "blurb": "Inomhus- och utomhusbastur för vardagligt välmående hemma."
+      "name": "Bastur & hammam",
+      "blurb": "Inomhus-, utomhus- och specialbyggda bastur samt privata hammam för vardagligt välmående hemma."
     },
     "ep-pools": {
       "name": "EP-pooler",
@@ -118,6 +118,10 @@
     "pool-accessories": {
       "name": "Stegar & duschar",
       "blurb": "Stegar och ledstänger i rostfritt stål och soldrivna duschar som fullbordar poolen med stil."
+    },
+    "salt-chlorinators": {
+      "name": "Saltklorinatorer",
+      "blurb": "Saltelektrolys för mjukare och renare poolvatten med mindre hantering av kemikalier."
     },
     "pool-renovation-liners": {
       "name": "Liners & renovering",
@@ -429,7 +433,7 @@
     "onRequest": "Pris på förfrågan"
   },
   "saunaOptions": {
-    "title": "Inomhus eller utomhus?",
+    "title": "Vilken bastu passar dig?",
     "indoor": "Inomhusbastur",
     "indoorText": "Bastukabiner för ett rum i hemmet, en källare eller en spaavdelning, från enpersonskabiner till familjebastur med glasfront.",
     "indoorCta": "Se de {n} modellerna",
@@ -438,7 +442,19 @@
     "outdoorCta": "Utomhusbastur",
     "outdoorTitle": "En bastu i trädgården",
     "outdoorBody": "En utomhusbastu står fritt i trädgården eller vid poolen, några steg från ett svalkande dopp. Vi levererar Harvias utomhusbastur, från kompakta tunn- och kubbastur till stugor med stor panoramafront i glas, med el- eller vedeldat aggregat. Berätta om din trädgård och hur många ni vill få plats, så föreslår vi rätt modell och skickar ett personligt erbjudande, leverans och installation inräknade.",
-    "outdoorPhoto": "Harvia utomhusbastu i en trädgård"
+    "outdoorPhoto": "Harvia utomhusbastu i en trädgård",
+    "more": "Fler alternativ",
+    "custom": "Custom made",
+    "customText": "En bastu som ritas och byggs för ditt utrymme: valfri storlek och form, ditt val av trä, glas, lavar och belysning.",
+    "customCta": "Specialbyggda bastur",
+    "customTitle": "En bastu efter mått",
+    "customBody": "När en färdig bastukabin inte passar bygger vi bastun på plats efter dina mått: under en trappa, i källaren, vid poolen eller som hjärtat i ett hemmaspa. Du väljer trä, lavarnas utformning, glas, belysning och ett elektriskt eller vedeldat aggregat, och vi tar hand om ritning, ventilation, el och installation. Berätta om rummet och hur du vill använda bastun, så skickar vi en ritning och en personlig offert.",
+    "customPhoto": "Specialbyggd bastu med belysta lavar",
+    "hammam": "Hammam",
+    "hammamText": "Ett privat ångbad i marmor, sten eller kakel, ritat och byggt för ditt hem eller spa.",
+    "hammamCta": "Privat hammam",
+    "hammamTitle": "En egen hammam",
+    "hammamBody": "En hammam är ett varmt och fuktigt ångbad med uppvärmda bänkar, ett traditionellt sätt att koppla av och rena kroppen. Vi ritar och bygger privata hammam för villor, hem och spa: tätning, ånggenerator, uppvärmda bänkar, kakel eller sten, belysning och en tät glasdörr, planerat som ett projekt. Berätta om utrymmet och vilken finish du tänker dig, så skickar vi en ritning och en personlig offert."
   },
   "concretePoolIntro": {
     "eyebrow": "Nyhet i Spanien",

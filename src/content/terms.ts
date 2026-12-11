@@ -6,6 +6,8 @@ import { site } from "@/config/site";
 import type { Locale } from "@/i18n/config";
 
 const { company } = site;
+/** Both office lines (calls and WhatsApp on the same number). */
+const phones = site.whatsapp.map((l) => l.display).join(" / ");
 
 export const isDraft = true;
 export const lastUpdated = "2026-11-24";
@@ -16,7 +18,7 @@ const en: Section[] = [
   {
     title: "1. About us",
     paragraphs: [
-      `These terms apply to purchases of products and services from ${company.name}, trading as ${site.name}, with tax number (NIF) ${company.nif}, registered address ${company.address}, Spain. Email: ${site.email}. Phone: ${site.phoneDisplay}.`,
+      `These terms apply to purchases of products and services from ${company.name}, trading as ${site.name}, with tax number (NIF) ${company.nif}, registered address ${company.address}, Spain. Email: ${site.email}. Phone: ${phones}.`,
       "By placing an order with us you accept these terms. If a written quote or order confirmation says something different, the quote or order confirmation applies.",
     ],
   },
@@ -97,7 +99,7 @@ const es: Section[] = [
   {
     title: "1. Quiénes somos",
     paragraphs: [
-      `Estas condiciones se aplican a la compra de productos y servicios de ${company.name}, que opera como ${site.name}, con NIF ${company.nif} y domicilio social en ${company.address}, España. Correo electrónico: ${site.email}. Teléfono: ${site.phoneDisplay}.`,
+      `Estas condiciones se aplican a la compra de productos y servicios de ${company.name}, que opera como ${site.name}, con NIF ${company.nif} y domicilio social en ${company.address}, España. Correo electrónico: ${site.email}. Teléfono: ${phones}.`,
       "Al realizar un pedido aceptas estas condiciones. Si un presupuesto o una confirmación de pedido por escrito dice algo distinto, prevalece el presupuesto o la confirmación de pedido.",
     ],
   },
@@ -176,7 +178,7 @@ const sv: Section[] = [
   {
     title: "1. Om oss",
     paragraphs: [
-      `Dessa villkor gäller köp av produkter och tjänster från ${company.name}, som driver ${site.name}, med skattenummer (NIF) ${company.nif} och registrerad adress ${company.address}, Spanien. E-post: ${site.email}. Telefon: ${site.phoneDisplay}.`,
+      `Dessa villkor gäller köp av produkter och tjänster från ${company.name}, som driver ${site.name}, med skattenummer (NIF) ${company.nif} och registrerad adress ${company.address}, Spanien. E-post: ${site.email}. Telefon: ${phones}.`,
       "När du lägger en beställning hos oss godkänner du dessa villkor. Om en skriftlig offert eller orderbekräftelse anger något annat gäller offerten eller orderbekräftelsen.",
     ],
   },
@@ -255,7 +257,7 @@ const de: Section[] = [
   {
     title: "1. Über uns",
     paragraphs: [
-      `Diese Bedingungen gelten für den Kauf von Produkten und Dienstleistungen von ${company.name}, tätig unter dem Namen ${site.name}, Steuernummer (NIF) ${company.nif}, eingetragener Sitz ${company.address}, Spanien. E-Mail: ${site.email}. Telefon: ${site.phoneDisplay}.`,
+      `Diese Bedingungen gelten für den Kauf von Produkten und Dienstleistungen von ${company.name}, tätig unter dem Namen ${site.name}, Steuernummer (NIF) ${company.nif}, eingetragener Sitz ${company.address}, Spanien. E-Mail: ${site.email}. Telefon: ${phones}.`,
       "Mit Ihrer Bestellung akzeptieren Sie diese Bedingungen. Weicht ein schriftliches Angebot oder eine Auftragsbestätigung davon ab, gilt das Angebot bzw. die Auftragsbestätigung.",
     ],
   },
@@ -334,7 +336,7 @@ const fr: Section[] = [
   {
     title: "1. Qui sommes-nous",
     paragraphs: [
-      `Les présentes conditions s’appliquent aux achats de produits et de services auprès de ${company.name}, exerçant sous le nom ${site.name}, numéro fiscal (NIF) ${company.nif}, siège social ${company.address}, Espagne. E-mail : ${site.email}. Téléphone : ${site.phoneDisplay}.`,
+      `Les présentes conditions s’appliquent aux achats de produits et de services auprès de ${company.name}, exerçant sous le nom ${site.name}, numéro fiscal (NIF) ${company.nif}, siège social ${company.address}, Espagne. E-mail : ${site.email}. Téléphone : ${phones}.`,
       "En passant commande, vous acceptez les présentes conditions. Si un devis ou une confirmation de commande écrits prévoient autre chose, le devis ou la confirmation de commande prévalent.",
     ],
   },
@@ -413,7 +415,7 @@ const ru: Section[] = [
   {
     title: "1. О нас",
     paragraphs: [
-      `Настоящие условия распространяются на покупку товаров и услуг у компании ${company.name}, работающей под названием ${site.name}, налоговый номер (NIF) ${company.nif}, юридический адрес: ${company.address}, Испания. Эл. почта: ${site.email}. Телефон: ${site.phoneDisplay}.`,
+      `Настоящие условия распространяются на покупку товаров и услуг у компании ${company.name}, работающей под названием ${site.name}, налоговый номер (NIF) ${company.nif}, юридический адрес: ${company.address}, Испания. Эл. почта: ${site.email}. Телефон: ${phones}.`,
       "Оформляя заказ, вы принимаете настоящие условия. Если письменное предложение или подтверждение заказа предусматривает иное, действует предложение или подтверждение заказа.",
     ],
   },

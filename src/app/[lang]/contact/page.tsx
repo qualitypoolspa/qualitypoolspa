@@ -31,12 +31,13 @@ export default async function ContactPage({ params }: PageProps<"/[lang]/contact
           {[
             [
               contact.phone,
-              <span key="p" className="block">
-                <a className="link-line" href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a>
+              // No switchboard: each office line is called directly and is the same number on WhatsApp.
+              <span key="p" className="block space-y-5">
                 {site.whatsapp.map((l) => (
-                  <span key={l.id} className="mt-3 block font-sans text-base text-navy/70">
-                    WhatsApp {contact.places[l.id]}:{" "}
-                    <a className="link-line" href={`https://wa.me/${l.number}`} target="_blank" rel="noopener">{l.display}</a>
+                  <span key={l.id} className="block">
+                    <span className="block font-sans text-xs uppercase tracking-[0.2em] text-navy/55">{contact.places[l.id]}</span>
+                    <a className="link-line" href={`tel:${l.tel}`}>{l.display}</a>
+                    <a className="link-line mt-1 block font-sans text-base text-navy/70" href={`https://wa.me/${l.number}`} target="_blank" rel="noopener">WhatsApp</a>
                   </span>
                 ))}
               </span>,

@@ -12,6 +12,7 @@ export const categories = [
   { slug: "pool-robots", group: "pool-accessories", priority: false, tone: "from-[#123a52] to-[#3a7fa0]" },
   { slug: "lighting", group: "pool-accessories", priority: false, tone: "from-[#1a2440] to-[#4a5f9a]" },
   { slug: "pool-accessories", group: "pool-accessories", priority: false, tone: "from-[#1f5d73] to-[#5aa3b5]" },
+  { slug: "salt-chlorinators", group: "pool-accessories", priority: false, tone: "from-[#2a5566] to-[#7fb3c0]" },
   { slug: "pool-renovation-liners", group: "pool-accessories", priority: false, tone: "from-[#2f6f7a] to-[#6fb0b6]" },
 ] as const;
 

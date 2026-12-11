@@ -88,8 +88,8 @@
       "blurb": "Whirlpools und Swim-Spas für Entspannung, Training und Zeit mit der Familie."
     },
     "saunas-hammam": {
-      "name": "Saunen",
-      "blurb": "Innen- und Außensaunen für tägliches Wohlbefinden zu Hause."
+      "name": "Saunen & Hammam",
+      "blurb": "Innen-, Außen- und maßgefertigte Saunen sowie private Hammams für tägliches Wohlbefinden zu Hause."
     },
     "ep-pools": {
       "name": "EP-Pools",
@@ -118,6 +118,10 @@
     "pool-accessories": {
       "name": "Leitern & Duschen",
       "blurb": "Edelstahlleitern, Handläufe und Solarduschen, die Ihren Pool stilvoll vervollständigen."
+    },
+    "salt-chlorinators": {
+      "name": "Salzelektrolyse",
+      "blurb": "Salzelektrolyse für weicheres, saubereres Poolwasser mit weniger Umgang mit Chemikalien."
     },
     "pool-renovation-liners": {
       "name": "Folien & Renovierung",
@@ -429,7 +433,7 @@
     "onRequest": "Preis auf Anfrage"
   },
   "saunaOptions": {
-    "title": "Drinnen oder draußen?",
+    "title": "Welche Sauna passt zu Ihnen?",
     "indoor": "Innensaunen",
     "indoorText": "Saunakabinen für einen Raum im Haus, den Keller oder einen Wellnessbereich, von der Einpersonenkabine bis zur Familiensauna mit Glasfront.",
     "indoorCta": "Die {n} Modelle ansehen",
@@ -438,7 +442,19 @@
     "outdoorCta": "Außensaunen",
     "outdoorTitle": "Eine Sauna im Garten",
     "outdoorBody": "Eine Außensauna steht frei im Garten oder am Pool, nur wenige Schritte von einer Abkühlung entfernt. Wir liefern die Außensaunen von Harvia, von kompakten Fass- und Würfelsaunen bis zu Saunahäusern mit großer Panorama-Glasfront, mit Elektro- oder Holzofen. Erzählen Sie uns von Ihrem Garten und für wie viele Personen die Sauna Platz bieten soll, dann empfehlen wir Ihnen das passende Modell mit einem persönlichen Angebot, Lieferung und Montage inklusive.",
-    "outdoorPhoto": "Harvia-Außensauna in einem Garten"
+    "outdoorPhoto": "Harvia-Außensauna in einem Garten",
+    "more": "Weitere Optionen",
+    "custom": "Maßanfertigung",
+    "customText": "Eine Sauna, geplant und gebaut für Ihren Raum: jede Größe und Form, mit Holz, Glas, Liegen und Beleuchtung nach Ihrer Wahl.",
+    "customCta": "Maßgefertigte Saunen",
+    "customTitle": "Eine Sauna nach Maß",
+    "customBody": "Wenn eine fertige Kabine nicht passt, bauen wir die Sauna vor Ort nach Ihren Maßen: unter der Treppe, im Keller, am Pool oder als Herzstück eines Home-Spas. Sie wählen Holz, Anordnung der Liegen, Glas, Beleuchtung und einen elektrischen oder holzbefeuerten Ofen, wir kümmern uns um Planung, Belüftung, Elektrik und Montage. Erzählen Sie uns vom Raum und wie Sie ihn nutzen möchten, und wir senden Ihnen eine Zeichnung und ein persönliches Angebot.",
+    "customPhoto": "Maßgefertigte Sauna mit beleuchteten Liegen",
+    "hammam": "Hammam",
+    "hammamText": "Ein privates Dampfbad in Marmor, Stein oder Fliesen, geplant und gebaut für Ihr Zuhause oder Spa.",
+    "hammamCta": "Privates Hammam",
+    "hammamTitle": "Ihr eigenes Hammam",
+    "hammamBody": "Ein Hammam ist ein warmes, feuchtes Dampfbad mit beheizten Bänken, eine traditionelle Art, sich zu entspannen und zu reinigen. Wir planen und bauen private Hammams für Villen, Häuser und Spas: Abdichtung, Dampferzeuger, beheizte Bänke, Fliesen oder Naturstein, Beleuchtung und eine dichte Glastür, als ein Projekt geplant. Erzählen Sie uns vom Raum und der gewünschten Ausführung, und wir senden Ihnen eine Zeichnung und ein persönliches Angebot."
   },
   "concretePoolIntro": {
     "eyebrow": "Neu in Spanien",

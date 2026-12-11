@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { CategoryBrowser } from "@/components/CategoryBrowser";
 import { ContactButtons } from "@/components/ContactButtons";
 import { PoolBuilder } from "@/components/PoolBuilder";
-import { OutdoorSaunas, SaunaOptions } from "@/components/SaunaOptions";
+import { SaunasOnRequest, SaunaOptions } from "@/components/SaunaOptions";
 import { ConcretePoolIntro } from "@/components/ConcretePoolIntro";
 import { EpPoolsIntro } from "@/components/EpPoolsIntro";
 import { EpPoolsProjects } from "@/components/EpPoolsProjects";
@@ -64,7 +64,7 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
   }
   const seats = [...new Set(items.flatMap((p) => p.seats ?? []))].sort((a, b) => a - b);
   const builder = builders[cat.slug];
-  // Saunas: two options, indoor cabins (the list) and outdoor saunas (on request, below it).
+  // Saunas: indoor cabins (the list), then outdoor, custom-made and hammam (on request, below it).
   const isSauna = cat.slug === "saunas-hammam";
   const heroImg = categoryImages[cat.slug];
 
@@ -142,7 +142,7 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
           </div>
         )}
       </section>
-      {isSauna && <OutdoorSaunas t={dict.saunaOptions} contact={dict.contact} />}
+      {isSauna && <SaunasOnRequest t={dict.saunaOptions} contact={dict.contact} />}
     </>
   );
 }

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { site } from "@/config/site";
+import { site, whatsappLine } from "@/config/site";
 import { defaultLocale, locales, type Locale } from "@/i18n/config";
 
 /** Open Graph locale per language (what Facebook, WhatsApp etc. expect). */
@@ -73,7 +73,7 @@ export function businessJsonLd(lang: Locale, description: string) {
     name: `${site.name} ${o.name}`,
     url: `${site.url}/${lang}`,
     image: `${site.url}${DEFAULT_OG_IMAGE.url}`,
-    telephone: site.phoneDisplay,
+    telephone: whatsappLine(o.line).display,
     email: site.email,
     address: {
       "@type": "PostalAddress",

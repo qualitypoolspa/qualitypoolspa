@@ -23,8 +23,14 @@ export function Footer({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             <a href={`mailto:${site.email}`} className="link-line font-serif text-2xl text-white md:text-3xl">
               {site.email}
             </a>
-            <p className="mt-3">
-              <a href={`tel:${site.phoneTel}`} className={`${link} text-white/70`}>{site.phoneDisplay}</a>
+            {/* Each office line takes calls and WhatsApp on the same number. */}
+            <p className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-white/70">
+              {site.whatsapp.map((l) => (
+                <span key={l.id}>
+                  {dict.contact.places[l.id]}{" "}
+                  <a href={`tel:${l.tel}`} className={link}>{l.display}</a>
+                </span>
+              ))}
             </p>
             <div className="mt-8 grid gap-6 text-sm sm:grid-cols-2">
               {site.offices.map((o) => (

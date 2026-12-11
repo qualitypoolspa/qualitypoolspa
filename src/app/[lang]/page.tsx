@@ -264,7 +264,12 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <div>
               <dt className="eyebrow">{dict.contact.phone}</dt>
               <dd className="mt-2">
-                <a href={`tel:${site.phoneTel}`} className="link-line text-navy">{site.phoneDisplay}</a>
+                {site.whatsapp.map((l) => (
+                  <span key={l.id} className="block">
+                    {dict.contact.places[l.id]}:{" "}
+                    <a href={`tel:${l.tel}`} className="link-line text-navy">{l.display}</a>
+                  </span>
+                ))}
               </dd>
             </div>
             <div>

@@ -64,15 +64,23 @@ export function productNav(lang: Locale, dict: Dictionary, catalog: Catalog): Na
       };
     }
 
-    // Sauna: two options, indoor cabins (by family) and outdoor saunas.
+    // Sauna: indoor cabins (by family), then the options made on request: outdoor, custom made, hammam.
     if (g === "sauna") {
+      const t = dict.saunaOptions;
       return {
         key: g,
         name: groupLabel(g, dict),
         href: first,
         columns: [
-          { title: dict.saunaOptions.indoor, links: categoryLinks(cats[0], lang, dict, catalog) },
-          { title: dict.saunaOptions.outdoor, links: [{ name: dict.saunaOptions.outdoorTitle, href: `${first}#outdoor` }] },
+          { title: t.indoor, links: categoryLinks(cats[0], lang, dict, catalog) },
+          {
+            title: t.more,
+            links: [
+              { name: t.outdoor, href: `${first}#outdoor` },
+              { name: t.custom, href: `${first}#custom` },
+              { name: t.hammam, href: `${first}#hammam` },
+            ],
+          },
         ],
       };
     }

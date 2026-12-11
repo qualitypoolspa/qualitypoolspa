@@ -1,6 +1,5 @@
 // Central place for business details. Override with env vars (see .env.example).
-// TODO(client): confirm email, WhatsApp number, phone and locations.
-/** Spanish numbers given as bare digits get the usual "+34 951 17 38 06" spacing. */
+/** Spanish numbers given as bare digits get the usual "+34 638 95 91 11" spacing. */
 function formatPhone(raw: string) {
   const digits = raw.replace(/\D/g, "");
   if (/^\s*\+?\d+\s*$/.test(raw) && /^34\d{9}$/.test(digits)) {
@@ -28,18 +27,20 @@ export const site = {
   whatsapp: [
     { id: "estepona" as WhatsAppLine, number: process.env.NEXT_PUBLIC_WHATSAPP_ESTEPONA ?? "34638959111" },
     { id: "mallorca" as WhatsAppLine, number: process.env.NEXT_PUBLIC_WHATSAPP_MALLORCA ?? "34648448875" },
-  ].map((l) => ({ ...l, display: formatPhone(l.number) })),
-  // Main office line / switchboard, used for "Call us" (tel:) links.
-  // Accepts "+34 951 17 38 06" or plain digits like "34951173806".
-  phoneDisplay: formatPhone(process.env.NEXT_PUBLIC_PHONE ?? "+34 951 17 38 06"),
-  get phoneTel() {
-    return "+" + this.phoneDisplay.replace(/\D/g, "");
+  ].map((l) => ({ ...l, display: formatPhone(l.number), tel: `+${l.number}` })),
+  /**
+   * There is no switchboard: each office line above is called directly and is the same
+   * number on WhatsApp. The main number (search engines, terms) is the Estepona line.
+   */
+  get phoneDisplay() {
+    return this.whatsapp[0].display;
   },
   locations: ["Marbella", "Costa del Sol", "Mallorca"],
   /** Offices, shown on the contact page and in the footer. Names and addresses aren't translated. */
   offices: [
     {
       name: "Costa del Sol / Estepona",
+      line: "estepona" as WhatsAppLine,
       address: ["Av. Puerta del Mar, 59", "29680 Estepona, Málaga"],
       // The same address in parts, for search engines (src/lib/seo.ts).
       street: "Av. Puerta del Mar, 59",
@@ -49,6 +50,7 @@ export const site = {
     },
     {
       name: "Palma de Mallorca",
+      line: "mallorca" as WhatsAppLine,
       address: ["Carrer d'Anselm Turmeda, 9, Nord", "07010 Palma, Illes Balears"],
       street: "Carrer d'Anselm Turmeda, 9, Nord",
       postalCode: "07010",

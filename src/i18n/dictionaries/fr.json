@@ -88,8 +88,8 @@
       "blurb": "Jacuzzis et spas de nage pour se détendre, s’entraîner et partager des moments en famille."
     },
     "saunas-hammam": {
-      "name": "Saunas",
-      "blurb": "Saunas d’intérieur et d’extérieur pour un bien-être quotidien à la maison."
+      "name": "Saunas & hammam",
+      "blurb": "Saunas d’intérieur, d’extérieur et sur mesure, et hammams privés, pour un bien-être quotidien à la maison."
     },
     "ep-pools": {
       "name": "Piscines EP",
@@ -118,6 +118,10 @@
     "pool-accessories": {
       "name": "Échelles & douches",
       "blurb": "Échelles et mains courantes en inox et douches solaires pour parfaire votre piscine avec style."
+    },
+    "salt-chlorinators": {
+      "name": "Électrolyseurs au sel",
+      "blurb": "L’électrolyse au sel pour une eau de piscine plus douce et plus propre, avec moins de produits chimiques à manipuler."
     },
     "pool-renovation-liners": {
       "name": "Liners & rénovation",
@@ -429,7 +433,7 @@
     "onRequest": "Prix sur demande"
   },
   "saunaOptions": {
-    "title": "Intérieur ou extérieur ?",
+    "title": "Quel sauna vous correspond ?",
     "indoor": "Saunas d’intérieur",
     "indoorText": "Des cabines de sauna pour une pièce de la maison, un sous-sol ou un espace bien-être, de la cabine individuelle au sauna familial à façade vitrée.",
     "indoorCta": "Voir les {n} modèles",
@@ -438,7 +442,19 @@
     "outdoorCta": "Saunas d’extérieur",
     "outdoorTitle": "Un sauna au jardin",
     "outdoorBody": "Un sauna d’extérieur se dresse dans le jardin ou au bord de la piscine, à quelques pas d’une baignade rafraîchissante. Nous proposons les saunas d’extérieur Harvia, des saunas tonneau et cube compacts aux cabines dotées d’une grande façade vitrée panoramique, avec poêle électrique ou à bois. Parlez-nous de votre jardin et du nombre de personnes à accueillir : nous vous conseillerons le bon modèle avec une offre personnalisée, livraison et installation comprises.",
-    "outdoorPhoto": "Sauna d’extérieur Harvia dans un jardin"
+    "outdoorPhoto": "Sauna d’extérieur Harvia dans un jardin",
+    "more": "Plus d’options",
+    "custom": "Sur mesure",
+    "customText": "Un sauna conçu et construit pour votre espace : toute taille et toute forme, avec le bois, le verre, les banquettes et l’éclairage de votre choix.",
+    "customCta": "Saunas sur mesure",
+    "customTitle": "Un sauna sur mesure",
+    "customBody": "Quand une cabine standard ne convient pas, nous construisons le sauna sur place à vos dimensions : sous un escalier, au sous-sol, au bord de la piscine ou au cœur d’un spa privé. Vous choisissez le bois, la disposition des banquettes, le verre, l’éclairage et un poêle électrique ou à bois ; nous nous occupons de la conception, de la ventilation, de l’électricité et de l’installation. Parlez-nous de la pièce et de l’usage que vous souhaitez, et nous vous enverrons un plan et une offre personnalisée.",
+    "customPhoto": "Sauna construit sur mesure avec banquettes éclairées",
+    "hammam": "Hammam",
+    "hammamText": "Un bain de vapeur privé en marbre, pierre ou carrelage, conçu et construit pour votre maison ou votre spa.",
+    "hammamCta": "Hammam privé",
+    "hammamTitle": "Votre propre hammam",
+    "hammamBody": "Un hammam est un bain de vapeur chaud et humide avec des banquettes chauffées, une manière traditionnelle de se détendre et de se purifier. Nous concevons et construisons des hammams privés pour villas, maisons et spas : étanchéité, générateur de vapeur, banquettes chauffées, carrelage ou pierre, éclairage et porte vitrée étanche, pensés comme un seul projet. Parlez-nous de l’espace et de la finition souhaitée, et nous vous enverrons un plan et une offre personnalisée."
   },
   "concretePoolIntro": {
     "eyebrow": "Nouveau en Espagne",
