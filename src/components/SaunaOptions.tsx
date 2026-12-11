@@ -4,7 +4,10 @@ import type { Dictionary } from "@/i18n/dictionaries";
 
 const indoorPhoto = "/products/harvia/urban-black-medium/2.webp";
 const outdoorPhoto = "/site/outdoor-sauna.webp";
-const customPhoto = "/products/harvia/ventura-large/4.webp";
+// The client's own saunas (more in the gallery).
+const customPhoto = "/gallery/custom-sauna-arch.webp";
+const customMore = ["/gallery/custom-sauna-wave-bench.webp", "/gallery/custom-sauna-dark-benches.webp"];
+const outdoorMore = ["/gallery/outdoor-sauna-glass.webp", "/gallery/outdoor-sauna-garden.webp"];
 // The client's own hammams (more in the gallery).
 const hammamPhoto: string | undefined = "/gallery/hammam-pearl-interior.webp";
 const hammamSectionPhoto = "/gallery/hammam-pearl-bench.webp";
@@ -95,8 +98,8 @@ function OnRequest({
 export function SaunasOnRequest({ t, contact }: { t: Dictionary["saunaOptions"]; contact: Dictionary["contact"] }) {
   return (
     <>
-      <OnRequest id="outdoor" eyebrow={t.outdoor} title={t.outdoorTitle} body={t.outdoorBody} image={outdoorPhoto} alt={t.outdoorPhoto} contact={contact} dark />
-      <OnRequest id="custom" eyebrow={t.custom} title={t.customTitle} body={t.customBody} image={customPhoto} alt={t.customPhoto} contact={contact} flip />
+      <OnRequest id="outdoor" eyebrow={t.outdoor} title={t.outdoorTitle} body={t.outdoorBody} image={outdoorPhoto} alt={t.outdoorPhoto} more={outdoorMore} contact={contact} dark />
+      <OnRequest id="custom" eyebrow={t.custom} title={t.customTitle} body={t.customBody} image={customPhoto} alt={t.customPhoto} more={customMore} contact={contact} flip />
       <OnRequest id="hammam" eyebrow={t.hammam} title={t.hammamTitle} body={t.hammamBody} image={hammamSectionPhoto} alt={t.hammamPhoto} more={hammamMore} contact={contact} dark />
     </>
   );

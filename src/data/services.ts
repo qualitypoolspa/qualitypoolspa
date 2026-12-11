@@ -183,7 +183,7 @@ export const servicePages: ServicePage[] = [
     slug: "custom-sauna-marbella",
     service: "sauna",
     region: "costa-del-sol",
-    image: "/site/outdoor-sauna.webp",
+    image: "/gallery/custom-sauna-arch.webp",
     guides: ["custom-sauna-cost-mallorca", "build-sauna-villa-spain", "indoor-vs-outdoor-sauna-spain"],
     text: {
       en: {
@@ -529,7 +529,7 @@ export const servicePages: ServicePage[] = [
     slug: "custom-sauna-mallorca",
     service: "sauna",
     region: "mallorca",
-    image: "/products/harvia/utu-vision-medium/2.webp",
+    image: "/gallery/outdoor-sauna-glass.webp",
     guides: ["custom-sauna-cost-mallorca", "indoor-vs-outdoor-sauna-spain", "build-sauna-villa-spain"],
     text: {
       en: {
