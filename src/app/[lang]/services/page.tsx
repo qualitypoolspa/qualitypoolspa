@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/PageHero";
 import { ContactButtons } from "@/components/ContactButtons";
+import { MaintenancePlans } from "@/components/MaintenancePlans";
 import Image from "next/image";
 import Link from "next/link";
 import { hasContent, regions, servicePageFor, services, type Region } from "@/data/services";
@@ -66,6 +67,9 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
           ))}
         </div>
       </section>
+
+      {/* ---------- Pool & spa maintenance plans (src/data/maintenance.ts) ---------- */}
+      <MaintenancePlans lang={lang} dict={dict} />
 
       <section className="mx-auto max-w-[90rem] px-5 py-20 md:px-8 md:py-28">
         <p data-reveal="up" className="eyebrow mb-8">{pick(howWeWork, lang)}</p>

@@ -9,6 +9,7 @@ import { SaunasOnRequest, SaunaOptions } from "@/components/SaunaOptions";
 import { ConcretePoolIntro } from "@/components/ConcretePoolIntro";
 import { EpPoolsIntro } from "@/components/EpPoolsIntro";
 import { EpPoolsProjects } from "@/components/EpPoolsProjects";
+import { MaintenancePlans } from "@/components/MaintenancePlans";
 import { gallery } from "@/data/gallery";
 import { categories, getCategory } from "@/data/categories";
 import { categoryImages } from "@/data/home";
@@ -143,6 +144,8 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
         )}
       </section>
       {isSauna && <SaunasOnRequest t={dict.saunaOptions} contact={dict.contact} />}
+      {cat.slug === "spas" && <MaintenancePlans lang={lang} dict={dict} show="spa" />}
+      {cat.group === "pool" && <MaintenancePlans lang={lang} dict={dict} show="pool" />}
     </>
   );
 }
