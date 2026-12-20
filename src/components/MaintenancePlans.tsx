@@ -34,9 +34,9 @@ function PlanCard({ plan, lang }: { plan: Plan; lang: Locale }) {
   );
 }
 
-function PlanGroup({ name, title, intro, plans, lang, dict }: { name: string; title: string; intro: string; plans: Plan[]; lang: Locale; dict: Dictionary }) {
+function PlanGroup({ id, name, title, intro, plans, lang, dict }: { id: string; name: string; title: string; intro: string; plans: Plan[]; lang: Locale; dict: Dictionary }) {
   return (
-    <div className={title ? "mt-14" : "mt-6"}>
+    <div id={id} className={`scroll-mt-28 ${title ? "mt-14" : "mt-6"}`}>
       {title && <h3 data-reveal="up" className="font-serif text-3xl text-navy md:text-4xl">{title}</h3>}
       <p data-reveal="up" className={`max-w-xl leading-relaxed text-navy/70 ${title ? "mt-3" : ""}`}>{intro}</p>
       <div className={`mt-8 grid gap-6 ${plans.length > 1 ? "md:grid-cols-3" : "md:max-w-xl"}`}>
@@ -51,19 +51,24 @@ function PlanGroup({ name, title, intro, plans, lang, dict }: { name: string; ti
 
 /**
  * The pool and spa maintenance plans (src/data/maintenance.ts).
- * show="both" on the services page; "spa" or "pool" on the product pages, with a link to all plans.
+ * show="both" on the maintenance page (heading={false}: the page hero has it) and the services page; "spa" or "pool" on the product pages, with a link to all plans.
  */
-export function MaintenancePlans({ lang, dict, show = "both" }: { lang: Locale; dict: Dictionary; show?: "both" | "spa" | "pool" }) {
+export function MaintenancePlans({ lang, dict, show = "both", heading = true }: { lang: Locale; dict: Dictionary; show?: "both" | "spa" | "pool"; heading?: boolean }) {
   return (
     <section id="maintenance" className="mx-auto max-w-[90rem] scroll-mt-28 px-5 py-16 md:px-8 md:py-20">
-      <div className="border-t border-line pt-12">
-        <p data-reveal="up" className="eyebrow">{pick(t.eyebrow, lang)}</p>
-        <h2 data-reveal="up" className="mt-4 font-serif text-4xl leading-[1.05] text-navy md:text-6xl">
-          {show === "spa" ? pick(t.spaTitle, lang) : show === "pool" ? pick(t.poolTitle, lang) : pick(t.title, lang)}
-        </h2>
-        {show === "both" && <p data-reveal="up" className="mt-5 max-w-2xl leading-relaxed text-navy/70">{pick(t.intro, lang)}</p>}
+      <div className={heading ? "border-t border-line pt-12" : ""}>
+        {heading && (
+          <>
+            <p data-reveal="up" className="eyebrow">{pick(t.eyebrow, lang)}</p>
+            <h2 data-reveal="up" className="mt-4 font-serif text-4xl leading-[1.05] text-navy md:text-6xl">
+              {show === "spa" ? pick(t.spaTitle, lang) : show === "pool" ? pick(t.poolTitle, lang) : pick(t.title, lang)}
+            </h2>
+            {show === "both" && <p data-reveal="up" className="mt-5 max-w-2xl leading-relaxed text-navy/70">{pick(t.intro, lang)}</p>}
+          </>
+        )}
         {show !== "pool" && (
           <PlanGroup
+            id="spa"
             name={pick(t.spaTitle, lang)}
             title={show === "both" ? pick(t.spaTitle, lang) : ""}
             intro={pick(t.spaIntro, lang)}
@@ -74,6 +79,7 @@ export function MaintenancePlans({ lang, dict, show = "both" }: { lang: Locale; 
         )}
         {show !== "spa" && (
           <PlanGroup
+            id="pool"
             name={pick(t.poolTitle, lang)}
             title={show === "both" ? pick(t.poolTitle, lang) : ""}
             intro={pick(t.poolIntro, lang)}
@@ -84,7 +90,7 @@ export function MaintenancePlans({ lang, dict, show = "both" }: { lang: Locale; 
         )}
         {show !== "both" && (
           <Link
-            href={href(lang, "/services#maintenance")}
+            href={href(lang, "/maintenance")}
             className="link-line mt-10 inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-navy"
           >
             {pick(t.seeAll, lang)} →

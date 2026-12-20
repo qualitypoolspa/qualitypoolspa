@@ -6,7 +6,7 @@ import { categories } from "@/data/categories";
 import { allLocales } from "@/i18n/config";
 
 /** First path segments (after the language) that are real sections of this site. */
-const sections = new Set(["products", "gallery", "services", "about", "contact", "campaigns", "terms", "guides", "locations"]);
+const sections = new Set(["products", "gallery", "services", "maintenance", "about", "contact", "campaigns", "terms", "guides", "locations"]);
 const categorySlugs = new Set<string>(categories.map((c) => c.slug));
 
 /** Category addresses used by earlier versions of this site. */
@@ -19,6 +19,7 @@ const renamed: Record<string, string> = {
 const rules: [RegExp, string][] = [
   [/sauna|hammam|bastu|vapor|steam|infra/, "/products/saunas-hammam"],
   [/cubierta|cobertor|cover|lamas|persiana|manta|lona|skydd|abdeck|volet|bache|couverture|enrollador/, "/products/pool-covers"],
+  [/mantenimiento|maintenance|underhall|wartung|entretien|limpieza|cleaning/, "/maintenance"],
   [/(^|[^a-z])(swim-?)?spas?([^a-z]|$)|jacuzzi|hidromasaje|hydromassage|hot-?tub|whirlpool|bubbelpool|badtunna|minipiscina/, "/products/spas"],
   [/thermo|hormigon|betong|beton|concrete|de-obra/, "/products/concrete-pools"],
   [/(^|[^a-z])(eps?|epp|terrace-?pool|terraza|atico|rooftop|takterrass)([^a-z]|$)/, "/products/ep-pools"],
@@ -31,7 +32,7 @@ const rules: [RegExp, string][] = [
   [/piscina|(^|[^a-z])pools?([^a-z]|$)|pileta|schwimmbad|bassin|piscine/, "/products"],
   [/contact|kontakt|presupuesto|quote|offert|devis|angebot/, "/contact"],
   [/galer|gallery|proyecto|project|referen|realisation/, "/gallery"],
-  [/servicio|service|instala|montaje|mantenimiento|maintenance|tjanst/, "/services"],
+  [/servicio|service|instala|montaje|tjanst/, "/services"],
   [/sobre|about|nosotros|quienes|empresa|om-oss|uber-uns|qui-sommes/, "/about"],
   [/oferta|promo|campa|offer|kampanj|angebote|soldes/, "/campaigns"],
   [/condicion|terms|villkor|agb|cgv/, "/terms"],

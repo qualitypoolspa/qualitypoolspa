@@ -20,6 +20,21 @@ export type Campaign = {
 
 export const campaigns: Campaign[] = [
   {
+    slug: "heat-pumps-winter",
+    category: "heat-pumps",
+    title: { en: "Heat pumps: enjoy your pool in winter too", es: "Bombas de calor: disfruta de tu piscina también en invierno", sv: "Värmepumpar: njut av poolen även på vintern", de: "Wärmepumpen: Genießen Sie Ihren Pool auch im Winter", fr: "Pompes à chaleur : profitez de votre piscine même en hiver", ru: "Тепловые насосы: бассейн и зимой" },
+    text: { en: "Warm water all year round with Zodiac Eco Elyo heat pumps, from €1,650 + VAT with standard installation included. We also do a free heat study for your pool.", es: "Agua caliente todo el año con las bombas de calor Zodiac Eco Elyo, desde 1.650 € + IVA con instalación estándar incluida. Además, hacemos el estudio de calor de tu piscina gratis.", sv: "Varmt vatten året runt med Zodiac Eco Elyo värmepumpar, från 1 650 € + moms med standardinstallation. Vi gör också en kostnadsfri värmestudie för din pool.", de: "Warmes Wasser das ganze Jahr mit Zodiac-Eco-Elyo-Wärmepumpen, ab 1.650 € zzgl. MwSt. inklusive Standardinstallation. Dazu erstellen wir kostenlos eine Wärmestudie für Ihren Pool.", fr: "De l’eau chaude toute l’année avec les pompes à chaleur Zodiac Eco Elyo, à partir de 1 650 € HT, installation standard comprise. Nous réalisons aussi gratuitement l’étude thermique de votre piscine.", ru: "Тёплая вода круглый год с тепловыми насосами Zodiac Eco Elyo: от 1 650 € + НДС, стандартная установка включена. Также бесплатно рассчитаем теплопотери вашего бассейна." },
+    includes: [
+      { en: "Eco Elyo 7 kW: €1,650 + VAT", es: "Eco Elyo 7 kW: 1.650 € + IVA", sv: "Eco Elyo 7 kW: 1 650 € + moms", de: "Eco Elyo 7 kW: 1.650 € zzgl. MwSt.", fr: "Eco Elyo 7 kW : 1 650 € HT", ru: "Eco Elyo 7 кВт: 1 650 € + НДС" },
+      { en: "Eco Elyo 20 kW: €2,990 + VAT", es: "Eco Elyo 20 kW: 2.990 € + IVA", sv: "Eco Elyo 20 kW: 2 990 € + moms", de: "Eco Elyo 20 kW: 2.990 € zzgl. MwSt.", fr: "Eco Elyo 20 kW : 2 990 € HT", ru: "Eco Elyo 20 кВт: 2 990 € + НДС" },
+      { en: "Eco Elyo 24 kW: €3,990 + VAT", es: "Eco Elyo 24 kW: 3.990 € + IVA", sv: "Eco Elyo 24 kW: 3 990 € + moms", de: "Eco Elyo 24 kW: 3.990 € zzgl. MwSt.", fr: "Eco Elyo 24 kW : 3 990 € HT", ru: "Eco Elyo 24 кВт: 3 990 € + НДС" },
+      { en: "Standard installation included, no construction work, up to 10 m from the technical room", es: "Instalación estándar incluida, sin obras, hasta 10 m desde la sala técnica", sv: "Standardinstallation ingår, utan byggarbeten, upp till 10 m från teknikrummet", de: "Standardinstallation inklusive, ohne Bauarbeiten, bis 10 m vom Technikraum", fr: "Installation standard comprise, sans travaux, jusqu’à 10 m du local technique", ru: "Стандартная установка включена, без строительных работ, до 10 м от техпомещения" },
+      { en: "Free heat study for your pool", es: "Estudio de calor de tu piscina gratis", sv: "Kostnadsfri värmestudie för din pool", de: "Kostenlose Wärmestudie für Ihren Pool", fr: "Étude thermique de votre piscine offerte", ru: "Бесплатный тепловой расчёт для бассейна" },
+    ],
+    image: "/campaigns/heat-pumps.webp",
+    validUntil: "2026-12-31",
+  },
+  {
     slug: "hot-tubs",
     category: "spas",
     title: { en: "Luxury hot tubs, 10% off", es: "Hot tubs de lujo, 10 % de descuento", sv: "Lyxiga badtunnor, 10 % rabatt", de: "Luxus-Hot-Tubs, 10 % Rabatt", fr: "Hot tubs de luxe, -10 %", ru: "Роскошные хот-тубы, скидка 10 %" },

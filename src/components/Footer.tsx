@@ -2,7 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { mapsUrl, site } from "@/config/site";
 import { categories } from "@/data/categories";
-import { href, type Locale } from "@/i18n/config";
+import { maintenanceText } from "@/data/maintenance";
+import { href, pick, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 
 export function Footer({ lang, dict }: { lang: Locale; dict: Dictionary }) {
@@ -69,6 +70,7 @@ export function Footer({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             <ul className={`mt-5 space-y-2.5 ${col}`}>
               <li><Link href={href(lang, "/gallery")} className={link}>{dict.nav.gallery}</Link></li>
               <li><Link href={href(lang, "/services")} className={link}>{dict.nav.services}</Link></li>
+              <li><Link href={href(lang, "/maintenance")} className={link}>{pick(maintenanceText.nav, lang)}</Link></li>
               <li><Link href={href(lang, "/about")} className={link}>{dict.nav.about}</Link></li>
               <li><Link href={href(lang, "/campaigns")} className={link}>{dict.nav.campaigns}</Link></li>
               <li><Link href={href(lang, "/contact")} className={link}>{dict.nav.contact}</Link></li>

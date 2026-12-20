@@ -4,14 +4,16 @@ import { HeaderFrame } from "./HeaderFrame";
 import { LanguageMenu } from "./LanguageSwitcher";
 import { MobileMenu } from "./MobileMenu";
 import { NavDropdown } from "./NavDropdown";
+import { maintenanceText } from "@/data/maintenance";
 import { productNav } from "@/data/menu";
-import { href, type Locale } from "@/i18n/config";
+import { href, pick, type Locale } from "@/i18n/config";
 import { getCatalog } from "@/lib/catalog";
 import type { Dictionary } from "@/i18n/dictionaries";
 
 export async function Header({ lang, dict }: { lang: Locale; dict: Dictionary }) {
   const products = productNav(lang, dict, await getCatalog());
   const pages = [
+    { href: href(lang, "/maintenance"), name: pick(maintenanceText.nav, lang) },
     { href: href(lang, "/campaigns"), name: dict.nav.campaigns },
     { href: href(lang, "/about"), name: dict.nav.about },
   ];

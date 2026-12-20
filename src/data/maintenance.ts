@@ -1,5 +1,5 @@
 // Pool and spa maintenance plans (the client's price sheets, December 2026).
-// Shown on the services page (#maintenance), on the spa page and on the pool pages.
+// Shown on their own page (/maintenance, in the main menu), on the services page, the spa page and the pool pages.
 // Prices in euros; update here and every page follows.
 import type { Localized } from "@/i18n/config";
 
@@ -46,6 +46,11 @@ export const maintenanceText = {
     ru: "Ваш бассейн чистый, безопасный и кристально прозрачный круглый год.",
   },
   perVisit: { en: "Only {price} per visit", es: "Solo {price} por visita", sv: "Endast {price} per besök", de: "Nur {price} pro Besuch", fr: "Seulement {price} par visite", ru: "Всего {price} за визит" },
+  /** Menu label for the maintenance page. */
+  nav: { en: "Maintenance", es: "Mantenimiento", sv: "Underhåll", de: "Wartung", fr: "Entretien", ru: "Обслуживание" },
+  /** Link near the top of the spa and pool pages. */
+  spaLink: { en: "Spa service & water changes", es: "Servicio de spa y cambio de agua", sv: "Service och vattenbyte för spabad", de: "Whirlpool-Service und Wasserwechsel", fr: "Service spa et changement d’eau", ru: "Обслуживание спа и замена воды" },
+  poolLink: { en: "Pool cleaning & service", es: "Limpieza y mantenimiento de piscinas", sv: "Poolrengöring och service", de: "Poolreinigung und Service", fr: "Nettoyage et entretien de piscine", ru: "Чистка и обслуживание бассейна" },
   seeAll: { en: "All maintenance plans", es: "Todos los planes de mantenimiento", sv: "Alla serviceavtal", de: "Alle Wartungspläne", fr: "Toutes les formules d’entretien", ru: "Все планы обслуживания" },
 } satisfies Record<string, Localized>;
 

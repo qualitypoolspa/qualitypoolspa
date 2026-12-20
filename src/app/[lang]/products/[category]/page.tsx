@@ -11,6 +11,7 @@ import { EpPoolsIntro } from "@/components/EpPoolsIntro";
 import { EpPoolsProjects } from "@/components/EpPoolsProjects";
 import { MaintenancePlans } from "@/components/MaintenancePlans";
 import { gallery } from "@/data/gallery";
+import { maintenanceText } from "@/data/maintenance";
 import { categories, getCategory } from "@/data/categories";
 import { categoryImages } from "@/data/home";
 import { builders } from "@/data/poolBuilder";
@@ -90,6 +91,16 @@ export default async function CategoryPage({ params }: PageProps<"/[lang]/produc
           <p className="fade-in mt-5 max-w-xl text-white/75" style={{ "--d": "500ms" } as React.CSSProperties}>
             {dict.categories[cat.slug].blurb}
           </p>
+          {/* Maintenance is easy to miss at the bottom of the page, so it is linked from the top too. */}
+          {(cat.slug === "spas" || cat.group === "pool") && (
+            <Link
+              href="#maintenance"
+              className="fade-in mt-7 inline-flex items-center gap-3 border border-white/40 px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-white transition-colors duration-300 hover:bg-white hover:text-navy"
+              style={{ "--d": "650ms" } as React.CSSProperties}
+            >
+              {pick(cat.slug === "spas" ? maintenanceText.spaLink : maintenanceText.poolLink, lang)} <span aria-hidden="true">↓</span>
+            </Link>
+          )}
         </div>
       </section>
 
