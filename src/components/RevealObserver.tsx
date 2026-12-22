@@ -24,6 +24,8 @@ export function RevealObserver() {
     );
     const watch = () => document.querySelectorAll("[data-reveal]:not(.is-in)").forEach((el) => io.observe(el));
     watch();
+    // Tells the safety timer in the layout's inline script that reveals are working.
+    (window as Window & { __revealReady?: boolean }).__revealReady = true;
     // Content that appears later (filters, client components) is picked up too.
     const mo = new MutationObserver(watch);
     mo.observe(document.body, { childList: true, subtree: true });

@@ -50,7 +50,14 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     <html lang={lang} className={`${display.variable} ${body.variable} antialiased`} suppressHydrationWarning>
       <head>
         {/* Enables the scroll animations only when JavaScript runs. */}
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        {/* `js` hides text until it scrolls into view. If RevealObserver has not started within 3 s
+            (scripts blocked or very slow), the class is taken off again so everything shows. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(c){c.add('js');setTimeout(function(){if(!window.__revealReady)c.remove('js')},3000)})(document.documentElement.classList)",
+          }}
+        />
       </head>
       <body className="flex min-h-screen flex-col">
         <RevealObserver />
